@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 02:55",
+ "updated": "2026-11-30 09:23",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -30,43 +30,32 @@
  ],
  "items": [
   {
-   "id": "lk-365248",
+   "id": "lk-367559",
    "source": "linkareer",
-   "company": "파마리서치",
-   "title": "[파마리서치] [현장전문인턴십] 제품 (학력무관)",
-   "url": "https://linkareer.com/activity/365248",
-   "apply_url": "https://pharmaresearch.com/",
-   "start": "2026-11-17",
-   "end": "2026-11-30",
+   "company": "주식회사 세코아",
+   "title": "2027년 반도체 기술영업 인턴 채용",
+   "url": "https://linkareer.com/activity/367559",
+   "apply_url": "https://semiconductorkorea.com/",
+   "start": "2026-11-27",
+   "end": "2027-02-25",
    "fields": [
-    "생산직/조립/가공",
-    "설비/기계유지보수"
+    "B2B영업",
+    "기술영업",
+    "해외영업",
+    "영업관리/기획"
    ],
    "auto": "",
    "jobs": [
-    "설비/기계유지보수"
+    "반도체"
    ],
-   "intern_type": "채용연계형 인턴",
+   "intern_type": "체험형 인턴",
    "status": "ok",
    "reason": "재학생 지원 가능",
-   "evidence": "[파마리서치] [현장전문인턴십] 제품 (학력무관) [파마리서치] [현장전문인턴십] 제품 (학력무관",
+   "evidence": "• 반도체 관련 학과(전자·재료·기계·화학 등) 재학생 • 반도체 장비·공정 관련 수업 또는 연구 경험",
    "basis": "본문",
    "source_name": "링커리어",
-   "first_seen": "2026-11-18 01:07",
-   "also": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/365247"
-    },
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/365246"
-    },
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/365236"
-    }
-   ]
+   "first_seen": "2026-11-30 09:23",
+   "also": []
   },
   {
    "id": "school-skku-142418",
@@ -457,32 +446,6 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-12 20:23",
-   "also": []
-  },
-  {
-   "id": "lk-365291",
-   "source": "linkareer",
-   "company": "그리드위즈",
-   "title": "[그리드위즈] 글로벌 에너지 솔루션 사업개발 인턴 (Tech)",
-   "url": "https://linkareer.com/activity/365291",
-   "apply_url": "https://www.gridwiz.com/kr/",
-   "start": "2026-11-18",
-   "end": "2027-02-16",
-   "fields": [
-    "전기/전자/반도체",
-    "화학/에너지/환경"
-   ],
-   "auto": "",
-   "jobs": [
-    "전기/전자/반도체"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
-   "evidence": "ㅣ 지원 자격 ㅣ 필수 요건 4년제 대학 졸업 예정자 우대 사항 전기·전자·기계·화학·에너지·",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-18 20:51",
    "also": []
   },
   {
