@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 14:51",
+ "updated": "2026-12-01 17:16",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -28,8 +28,16 @@
    "ok": true
   }
  ],
+ "areas": {
+  "auto": "자동차",
+  "prod": "생산기술",
+  "power": "전력",
+  "hw": "HW",
+  "emb": "임베디드"
+ },
  "items": [
   {
+   "general": false,
    "id": "lk-367559",
    "source": "linkareer",
    "company": "주식회사 세코아",
@@ -45,6 +53,7 @@
     "영업관리/기획"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "반도체"
    ],
@@ -58,6 +67,7 @@
    "also": []
   },
   {
+   "general": true,
    "id": "school-skku-142418",
    "source": "school",
    "company": "학교 공지",
@@ -68,6 +78,7 @@
    "end": "",
    "fields": [],
    "auto": "",
+   "areas": [],
    "jobs": [],
    "intern_type": "학교 공지",
    "status": "ok",
@@ -79,6 +90,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-348881",
    "source": "linkareer",
    "company": "도루코",
@@ -91,6 +103,7 @@
     "품질관리(QC/QA)"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질관리(QC/QA)",
     "품질"
@@ -105,6 +118,35 @@
    "also": []
   },
   {
+   "general": false,
+   "id": "jss-107412",
+   "source": "jasoseol",
+   "company": "hy(한국야쿠르트)",
+   "title": "2027년 상반기 채용연계형 인턴채용",
+   "url": "https://jasoseol.com/recruit/107412",
+   "apply_url": "https://recruit.incruit.com/hyrecruit",
+   "start": "2026-11-30",
+   "end": "2026-12-08",
+   "fields": [
+    "영업 관리",
+    "생산 관리"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [],
+   "intern_type": "",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "통지원자격 - 4년제대학교(대학원) 기졸업자 및 졸업 예정자(졸업 이수학점 충족자에 한함) - 해외여행에 결",
+   "basis": "OCR",
+   "source_name": "자소설닷컴",
+   "first_seen": "2026-12-01 17:16",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-367972",
    "source": "linkareer",
    "company": "엘지마그나이파워트레인",
@@ -122,6 +164,10 @@
     "물류/SCM관리"
    ],
    "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "hw"
+   ],
    "jobs": [
     "전기/전자/반도체",
     "구매/자재관리",
@@ -137,6 +183,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-350669",
    "source": "linkareer",
    "company": "인피니언테크놀로지스코리아",
@@ -149,6 +196,9 @@
     "품질관리(QC/QA)"
    ],
    "auto": "",
+   "areas": [
+    "auto"
+   ],
    "jobs": [
     "품질관리(QC/QA)"
    ],
@@ -162,6 +212,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-353255",
    "source": "linkareer",
    "company": "경창산업",
@@ -173,7 +224,10 @@
    "fields": [
     "품질관리(QC/QA)"
    ],
-   "auto": "",
+   "auto": "기타 자동차",
+   "areas": [
+    "auto"
+   ],
    "jobs": [
     "품질관리(QC/QA)",
     "품질"
@@ -188,6 +242,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-353393",
    "source": "linkareer",
    "company": "크몽",
@@ -200,6 +255,7 @@
     "IT기획/PM/PO"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질"
    ],
@@ -213,6 +269,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-365699",
    "source": "linkareer",
    "company": "케이시크릿",
@@ -227,6 +284,7 @@
     "배송/운송/화물"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "구매/자재관리"
    ],
@@ -240,6 +298,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-355055",
    "source": "linkareer",
    "company": "카카오스타일",
@@ -253,6 +312,7 @@
     "IT기획/PM/PO"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질"
    ],
@@ -266,6 +326,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-355370",
    "source": "linkareer",
    "company": "주식회사 라포랩스",
@@ -281,6 +342,7 @@
     "MD/상품기획"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "구매/자재관리"
    ],
@@ -294,6 +356,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "jss-107219",
    "source": "jasoseol",
    "company": "에이피알",
@@ -306,6 +369,7 @@
     "뷰티디바이스 수입검사 담당"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질"
    ],
@@ -319,6 +383,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-358036",
    "source": "linkareer",
    "company": "인피니언테크놀로지스코리아",
@@ -331,6 +396,9 @@
     "AI/ML엔지니어"
    ],
    "auto": "",
+   "areas": [
+    "emb"
+   ],
    "jobs": [
     "embedded"
    ],
@@ -344,6 +412,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-361716",
    "source": "linkareer",
    "company": "와이즐리컴퍼니",
@@ -356,6 +425,7 @@
     "전체"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "scm"
    ],
@@ -369,6 +439,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-363314",
    "source": "linkareer",
    "company": "Finetech US, Inc. ",
@@ -387,6 +458,7 @@
     "전체"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "반도체",
     "품질",
@@ -402,6 +474,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-363687",
    "source": "linkareer",
    "company": "카카오스타일",
@@ -414,6 +487,7 @@
     "데이터분석"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질"
    ],
@@ -427,6 +501,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-364052",
    "source": "linkareer",
    "company": "주식회사 에이피알",
@@ -439,6 +514,7 @@
     "전체"
    ],
    "auto": "",
+   "areas": [],
    "jobs": [
     "품질"
    ],
@@ -452,34 +528,7 @@
    "also": []
   },
   {
-   "id": "lk-366934",
-   "source": "linkareer",
-   "company": "씨드앤",
-   "title": "[씨드앤] R&D 인턴",
-   "url": "https://linkareer.com/activity/366934",
-   "apply_url": "https://www.seedn.co.kr/",
-   "start": "2026-11-25",
-   "end": "2027-02-23",
-   "fields": [
-    "AI/ML엔지니어",
-    "전기/전자/반도체",
-    "화학/에너지/환경",
-    "기계설계/CAD"
-   ],
-   "auto": "",
-   "jobs": [
-    "전기/전자/반도체"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
-   "evidence": "자 하시는 분 ㆍ2년제 이상 대학을 졸업하셨거나 졸업 예정이신 분 ㆍ도메인 지식 및 논리적 사고와 데이터",
-   "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-25 17:43",
-   "also": []
-  },
-  {
+   "general": false,
    "id": "lk-366567",
    "source": "linkareer",
    "company": "엘앤에프",
@@ -493,6 +542,9 @@
     "기계설계/CAD"
    ],
    "auto": "",
+   "areas": [
+    "prod"
+   ],
    "jobs": [
     "생산/공정관리",
     "생산기술",
@@ -513,6 +565,7 @@
    ]
   },
   {
+   "general": false,
    "id": "jss-107202",
    "source": "jasoseol",
    "company": "화신",
@@ -528,7 +581,11 @@
     "설비보전 (채용연계형 인턴)",
     "안전보건 (채용연계형 인턴)"
    ],
-   "auto": "",
+   "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "prod"
+   ],
    "jobs": [
     "생산기술",
     "설비",
@@ -544,6 +601,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-365379",
    "source": "linkareer",
    "company": "SK가스",
@@ -557,6 +615,9 @@
     "화학/에너지/환경"
    ],
    "auto": "",
+   "areas": [
+    "prod"
+   ],
    "jobs": [
     "설비"
    ],
@@ -570,6 +631,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-364846",
    "source": "linkareer",
    "company": "화신",
@@ -585,7 +647,11 @@
     "설비/기계유지보수",
     "전체"
    ],
-   "auto": "",
+   "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "prod"
+   ],
    "jobs": [
     "생산/공정관리",
     "품질관리(QC/QA)",
@@ -601,6 +667,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-357245",
    "source": "linkareer",
    "company": "이노션",
@@ -613,6 +680,7 @@
     "전체"
    ],
    "auto": "현대자동차그룹",
+   "areas": [],
    "jobs": [],
    "intern_type": "채용연계형 인턴",
    "status": "no",
@@ -653,6 +721,7 @@
    ]
   },
   {
+   "general": false,
    "id": "lk-357933",
    "source": "linkareer",
    "company": "경창산업",
@@ -665,7 +734,11 @@
     "생산/공정관리",
     "생산직/조립/가공"
    ],
-   "auto": "",
+   "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "prod"
+   ],
    "jobs": [
     "생산/공정관리"
    ],
@@ -679,6 +752,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-360282",
    "source": "linkareer",
    "company": "경창산업",
@@ -691,7 +765,11 @@
     "기계/자동차/조선",
     "전기/전자/반도체"
    ],
-   "auto": "",
+   "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "hw"
+   ],
    "jobs": [
     "전기/전자/반도체",
     "전자",
@@ -707,6 +785,7 @@
    "also": []
   },
   {
+   "general": false,
    "id": "lk-363846",
    "source": "linkareer",
    "company": "오비맥주",
@@ -722,6 +801,9 @@
     "배송/운송/화물"
    ],
    "auto": "",
+   "areas": [
+    "prod"
+   ],
    "jobs": [
     "품질관리(QC/QA)",
     "설비/기계유지보수"
