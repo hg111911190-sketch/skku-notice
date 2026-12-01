@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>학부생 공모전</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9; --card: #fff; --text: #1b1f24; --muted: #626b77;
+    --line: #dce1e7; --accent: #1f6f43; --urgent: #b42335;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111316; --card: #1a1d21; --text: #e8eaed; --muted: #a8b0ba;
+      --line: #343a42; --accent: #79d6a4; --urgent: #f5969e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; line-height: 1.5; }
+  a { color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -.02em; }
+  nav { display: flex; gap: 12px; margin-left: auto; font-size: 13.5px; }
+  .updated, .note, .result, .meta { color: var(--muted); font-size: 13px; }
+  .updated { width: 100%; }
+  .updated.error, .deadline.urgent { color: var(--urgent); }
+  .note { margin: 14px 0 0; }
+  .filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 165px) minmax(0, 145px);
+    gap: 8px; margin: 16px 0 10px; }
+  input, select { min-width: 0; width: 100%; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--card); color: var(--text); padding: 9px 11px; font: inherit; font-size: 14px; }
+  .result { margin: 0 0 7px; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list:not(:empty) { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+  .list li + li { border-top: 1px solid var(--line); }
+  .list a { display: block; padding: 12px 14px; color: inherit; text-decoration: none; }
+  .list a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 9px; }
+  .list a:hover .title { text-decoration: underline; }
+  .entry { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 2px 12px; }
+  .title { flex: 1 1 230px; min-width: 0; font-weight: 600; word-break: keep-all; overflow-wrap: anywhere; }
+  .deadline { font-size: 13px; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .meta { margin-top: 3px; overflow-wrap: anywhere; }
+  .empty { text-align: center; color: var(--muted); padding: 30px 0; }
+  @media (max-width: 580px) {
+    .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters input { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>학부생 공모전</h1>
+    <nav aria-label="공고 종류">
+      <a href="index.html">학교 공지</a>
+      <a href="jobs.html">인턴 공고</a>
+    </nav>
+    <div class="updated" id="updated"></div>
+  </header>
+  <main>
+    <p class="note"><a href="https://linkareer.com/list/contest" target="_blank" rel="noopener">링커리어</a>의 응모 대상 분류를 기준으로 모았습니다. 세부 자격과 마감 시각은 원문에서 확인하세요.</p>
+    <div class="filters">
+      <input id="search" type="search" aria-label="공모전 검색" placeholder="제목·주최 기관·분야 검색" autocomplete="off">
+      <select id="category" aria-label="공모 분야">
+        <option value="">전체 분야</option>
+      </select>
+      <select id="target" aria-label="응모 대상">
+        <option value="">전체 대상</option>
+        <option>대학생</option>
+        <option>대상 제한 없음</option>
+      </select>
+    </div>
+    <p class="result" id="result" aria-live="polite"></p>
+    <ul class="list" id="list" aria-label="접수 중인 공모전"></ul>
+    <p class="empty" id="empty" hidden></p>
+    <noscript>공모전 목록을 보려면 자바스크립트를 켜 주세요.</noscript>
+  </main>
+</div>
+<script src="contests.js"></script>
+<script>
+(function () {
+  const data = window.CONTESTS;
+  const updated = document.getElementById("updated");
+  const search = document.getElementById("search");
+  const category = document.getElementById("category");
+  const target = document.getElementById("target");
+  const result = document.getElementById("result");
+  const list = document.getElementById("list");
+  const empty = document.getElementById("empty");
+
+  if (!data || !data.updated) {
+    empty.textContent = "공모전 목록을 불러오지 못했습니다.";
+    empty.hidden = false;
+    [search, category, target].forEach(control => { control.disabled = true; });
+    return;
+  }
+  updated.textContent = "마지막 갱신 " + data.updated + " (KST)";
+  if (!data.source_ok) {
+    updated.textContent += " · 수집 실패로 이전 목록 표시";
+    updated.classList.add("error");
+  }
+
+  const dayMs = 86_400_000;
+  const stillOpen = (item, now) => !item.close_at || item.close_at > now;
+  const openItems = data.items.filter(item => stillOpen(item, Date.now()));
+  const categories = new Set(openItems.flatMap(item => item.categories));
+  Array.from(categories).sort((a, b) => a.localeCompare(b, "ko")).forEach(name => {
+    category.add(new Option(name, name));
+  });
+
+  function entry(item, midnight) {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+
+    const heading = document.createElement("div");
+    heading.className = "entry";
+    const title = document.createElement("span");
+    title.className = "title";
+    title.textContent = item.title;
+    const deadline = document.createElement("span");
+    deadline.className = "deadline";
+    deadline.textContent = "마감일 미정";
+    if (item.deadline) {
+      const days = (Date.parse(item.deadline) - midnight) / dayMs;
+      deadline.textContent = item.deadline + (days === 0 ? " · 오늘 마감" : " · D-" + days);
+      deadline.classList.toggle("urgent", days <= 3);
+    }
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = [item.organizer, item.targets.join(", "), item.categories.join(", ")].filter(Boolean).join(" · ");
+    heading.append(title, deadline);
+    link.append(heading, meta);
+    li.append(link);
+    return li;
+  }
+
+  function render() {
+    const now = Date.now();
+    const midnight = Math.floor((now + 9 * 3_600_000) / dayMs) * dayMs;
+    const query = search.value.trim().toLowerCase();
+    const items = openItems.filter(item => {
+      if (!stillOpen(item, now) || (category.value && !item.categories.includes(category.value))) return false;
+      if (target.value && !item.targets.includes(target.value)) return false;
+      return [item.title, item.organizer, ...item.categories].join(" ").toLowerCase().includes(query);
+    });
+    result.textContent = "접수 중 " + items.length.toLocaleString("ko-KR") + "건 · 마감 임박순";
+    empty.textContent = "조건에 맞는 공모전이 없습니다.";
+    empty.hidden = items.length > 0;
+    const rows = document.createDocumentFragment();
+    items.forEach(item => rows.append(entry(item, midnight)));
+    list.replaceChildren(rows);
+  }
+
+  search.addEventListener("input", render);
+  category.addEventListener("change", render);
+  target.addEventListener("change", render);
+  render();
+})();
+</script>
+</body>
+</html>
