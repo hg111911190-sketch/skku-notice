@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 22:51",
+ "updated": "2026-12-01 14:51",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -79,35 +79,6 @@
    "also": []
   },
   {
-   "id": "lk-348210",
-   "source": "linkareer",
-   "company": "인터엑스",
-   "title": "[서울/울산/대구/창원] AX PM 인턴",
-   "url": "https://linkareer.com/activity/348210",
-   "apply_url": "https://interxlab.com/",
-   "start": "2026-09-01",
-   "end": "2026-11-30",
-   "fields": [
-    "IT기획/PM/PO",
-    "기술영업",
-    "전체",
-    "기계/자동차/조선",
-    "전기/전자/반도체"
-   ],
-   "auto": "",
-   "jobs": [
-    "전기/전자/반도체"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-01 13:38",
-   "also": []
-  },
-  {
    "id": "lk-348881",
    "source": "linkareer",
    "company": "도루코",
@@ -131,6 +102,38 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "id": "lk-367972",
+   "source": "linkareer",
+   "company": "엘지마그나이파워트레인",
+   "title": "[엘지마그나이파워트레인] 채용비연계형 인턴사원 모집 (R&D/구매/안전보건/HR)",
+   "url": "https://linkareer.com/activity/367972",
+   "apply_url": "https://lgmagna.com/",
+   "start": "2026-11-30",
+   "end": "2026-12-13",
+   "fields": [
+    "인사/채용/노무",
+    "환경/안전관리",
+    "전기/전자/반도체",
+    "기계설계/CAD",
+    "구매/자재관리",
+    "물류/SCM관리"
+   ],
+   "auto": "기타 자동차",
+   "jobs": [
+    "전기/전자/반도체",
+    "구매/자재관리",
+    "구매"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-01 14:51",
    "also": []
   },
   {
@@ -474,90 +477,6 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-25 17:43",
-   "also": []
-  },
-  {
-   "id": "jss-107240",
-   "source": "jasoseol",
-   "company": "슈프리마",
-   "title": "2027년 채용연계형 인턴십",
-   "url": "https://jasoseol.com/recruit/107240",
-   "apply_url": "https://hr-suprema.career.greetinghr.com/ko/apply",
-   "start": "2026-11-16",
-   "end": "2026-11-30",
-   "fields": [
-    "SW개발",
-    "응용개발",
-    "BSP개발",
-    "회로설계(EE)",
-    "기구설계(ME)",
-    "AI 알고리즘 개발",
-    "SI영업",
-    "인사(HRM)"
-   ],
-   "auto": "",
-   "jobs": [
-    "회로"
-   ],
-   "intern_type": "",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "격 ㆍ국내/외 4년제 대학교(원) 기졸업자 또는 '27년 2월 졸업예정이신 분 + 202714 1월부터 풀타임",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-11-17 04:39",
-   "also": []
-  },
-  {
-   "id": "lk-364527",
-   "source": "linkareer",
-   "company": "한화모멘텀",
-   "title": "[한화모멘텀] 2026년 하반기 채용전제형 신입사원(인턴) 채용",
-   "url": "https://linkareer.com/activity/364527",
-   "apply_url": "",
-   "start": "2026-11-13",
-   "end": "2026-11-30",
-   "fields": [
-    "전체",
-    "해외영업",
-    "환경/안전관리",
-    "설비/기계유지보수",
-    "기계설계/CAD"
-   ],
-   "auto": "",
-   "jobs": [
-    "설비/기계유지보수"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "정규 4년제 대학 학사/석사(박사) 기졸업자 또는 2027년 2월 졸업 예정자 (단, 제어설계는 전문학사 대상 전형",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-16 15:39",
-   "also": []
-  },
-  {
-   "id": "jss-107154",
-   "source": "jasoseol",
-   "company": "현대자동차",
-   "title": "2027 서비스엔지니어 채용전환형 인턴십 High-Tech Talent Track",
-   "url": "https://jasoseol.com/recruit/107154",
-   "apply_url": "https://www.hightech-talent-hyundai.com/",
-   "start": "2026-11-11",
-   "end": "2026-11-30",
-   "fields": [
-    "하이테크 진단/정비 서비스엔지니어"
-   ],
-   "auto": "현대자동차그룹",
-   "jobs": [],
-   "intern_type": "",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "학사학위를 기 취득하셨거나 '27년 2월 졸업 예정이신 분 *단,진단/정비우수역량보유자의",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-11-30 22:51",
    "also": []
   },
   {
