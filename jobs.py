@@ -116,8 +116,9 @@ def collect_linkareer(ctx):
             continue
         cats = [c["name"] for c in a.get("categories") or []]
         group = R.auto_group(company)
+        areas = R.areas_of(R.strip_company(title, company), companies=[company], categories=cats)
         jobs = R.job_matches(R.strip_company(title, company), categories=cats)
-        if not group and not jobs:
+        if not group and not areas and not jobs:
             continue
         key = f"lk-{a['id']}"
         d = ctx.detail(key, lambda: linkareer_detail(a["id"]))
@@ -129,7 +130,7 @@ def collect_linkareer(ctx):
         out.append(ctx.item(
             id=key, source="linkareer", company=company, title=title,
             url=f"https://linkareer.com/activity/{a['id']}", apply_url=a.get("homepageURL") or "",
-            start=ms_to_date(a.get("recruitStartAt")), end=end, fields=cats, auto=group, jobs=jobs,
+            start=ms_to_date(a.get("recruitStartAt")), end=end, fields=cats, auto=group, areas=areas, jobs=jobs,
             intern_type=", ".join(t["name"] for t in a.get("distinctInternTypes") or [] if t["name"] != "기타"),
             text=text if d is not None else None, basis=basis,
             no_text_reason="공고가 이미지라 자격 미확인 (OCR 대기)",
@@ -167,12 +168,14 @@ def collect_jasoseol(ctx):
                 or (end and end < ctx.today_s) or R.title_excluded(title)):
             continue
         seen.add(e["id"])
-        group = R.auto_group(company) or R.auto_group((e.get("company_group") or {}).get("name"))
+        group_name = (e.get("company_group") or {}).get("name")
+        group = R.auto_group(company) or R.auto_group(group_name)
         key = f"jss-{e['id']}"
         d = ctx.detail(key, lambda: jasoseol_detail(e["id"]))
         fields = d["fields"] if d else []
+        areas = R.areas_of(R.strip_company(title, company), *fields, companies=[company, group_name])
         jobs = R.job_matches(R.strip_company(title, company), *fields)
-        if not group and not jobs:
+        if not group and not areas and not jobs:
             continue
         text, basis = (d or {}).get("text") or "", "본문"
         if d is not None and not text.strip():
@@ -180,7 +183,8 @@ def collect_jasoseol(ctx):
         out.append(ctx.item(
             id=key, source="jasoseol", company=company, title=title, url=f"https://jasoseol.com/recruit/{e['id']}",
             apply_url=(d or {}).get("apply_url", ""), start=(e.get("start_time") or "")[:10], end=end,
-            fields=fields, auto=group, jobs=jobs, intern_type="", text=text if d is not None else None, basis=basis,
+            fields=fields, auto=group, areas=areas, jobs=jobs, intern_type="",
+            text=text if d is not None else None, basis=basis,
             no_text_reason="공고가 이미지라 자격 미확인 (OCR 대기)",
         ))
     return out
@@ -272,8 +276,9 @@ def collect_school(ctx):
         seen.add(dedupe)
         company = (re.match(r"\s*\[([^\]]+)\]", title) or [None, ""])[1]
         group = R.auto_group(company)
+        areas = R.areas_of(R.strip_company(title, company), companies=[company])
         jobs = R.job_matches(R.strip_company(title, company))
-        if not group and not jobs and "현장실습" not in title:
+        if not group and not areas and not jobs and "현장실습" not in title:
             continue
         end = school_deadline(title, n.get("date"))
         if end and end < ctx.today_s:
@@ -282,7 +287,8 @@ def collect_school(ctx):
         d = ctx.detail(key, lambda: {"text": school_text(n["url"])})
         out.append(ctx.item(
             id=key, source="school", company=company or boards.get(n["source"], "학교"), title=title,
-            url=n["url"], apply_url="", start=n.get("date") or "", end=end, fields=[], auto=group, jobs=jobs,
+            url=n["url"], apply_url="", start=n.get("date") or "", end=end, fields=[], auto=group, areas=areas,
+            general="현장실습" in title and not tollgate_company(title), jobs=jobs,
             intern_type=boards.get(n["source"], ""), text=d.get("text") if d else None, basis="본문",
         ))
     return out
@@ -362,13 +368,15 @@ def collect_tollgate(ctx):
             d = ctx.detail(key, lambda: {"text": tollgate_text(enc)})
             company = tollgate_company(title)
             group = R.auto_group(company)
-            jobs = R.job_matches(without_company(title, company), without_company((d or {}).get("text", ""), company))
-            if company and not group and not jobs:  # 기관 공고는 직무가 맞을 때만
+            texts = without_company(title, company), without_company((d or {}).get("text", ""), company)
+            areas = R.areas_of(*texts, companies=[company]) if company else []
+            jobs = R.job_matches(*texts)
+            if company and not group and not areas and not jobs:  # 기관 공고는 분야·직무가 맞을 때만
                 continue
             out.append(ctx.item(
                 id=key, source="tollgate", company=company or TG_GENERIC, title=title,
                 url=f"{TG_BOARD}view.do?encBbsSeq={enc}", apply_url="", start=posted, end=end, fields=[],
-                auto=group, jobs=jobs if company else [], intern_type="학점연계 현장실습",
+                auto=group, areas=areas, general=not company, jobs=jobs if company else [], intern_type="학점연계 현장실습",
                 text=d.get("text") if d else None, basis="본문",
             ))
         time.sleep(0.5)
@@ -420,7 +428,7 @@ class Context:
                 if c["reason"] == "지원 자격 정보 없음":
                     c["reason"] = no_text_reason
         prev = self.prev.get(it["id"], {})
-        return {**it, **c, "basis": basis, "source_name": SOURCES[it["source"]],
+        return {"general": False, **it, **c, "basis": basis, "source_name": SOURCES[it["source"]],
                 "first_seen": prev.get("first_seen") or self.now.strftime("%Y-%m-%d %H:%M"), "also": []}
 
 
@@ -439,7 +447,18 @@ def merge_duplicates(items):
         if base["basis"] in ("", "제목") and it["basis"] not in ("", "제목"):
             base.update({k: it[k] for k in ("status", "reason", "evidence", "basis")})
         base["fields"] = base["fields"] or it["fields"]
+        base["areas"] = [a for a in R.AREAS if a in base["areas"] or a in it["areas"]]
     return out
+
+
+def fill_areas(it):
+    """분야 정보가 없는 예전 데이터(수집에 실패해 이전 목록을 쓰는 경우)에 분야를 채운다."""
+    if "areas" not in it:
+        lk = it["source"] == "linkareer"
+        it["areas"] = R.areas_of(R.strip_company(it["title"], it["company"]), *([] if lk else it["fields"]),
+                                 companies=[it["company"]], categories=it["fields"] if lk else ())
+        it["general"] = it["source"] in ("school", "tollgate") and not tollgate_company(it["title"])
+    return it
 
 
 # ── 내보내기 ─────────────────────────────────────────────────────────
@@ -467,7 +486,7 @@ def ics_text(items, now):
              "X-WR-CALNAME:인턴 공고 마감", "X-WR-TIMEZONE:Asia/Seoul"]
     stamp = now.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     for it in items:
-        if it["status"] == "no" or not it["end"]:
+        if it["status"] == "no" or not it["end"] or not R.in_focus(it):
             continue
         d = date.fromisoformat(it["end"])
         summary = "[마감] " + ("" if it["status"] == "ok" else "(확인) ") + it["company"] + " - " + it["title"]
@@ -491,7 +510,8 @@ def site_url():
 
 
 def describe(it, today):
-    tag = it["auto"] or ", ".join(it["jobs"][:3])
+    tag = "/".join(R.AREAS[a] for a in it.get("areas") or []) or ", ".join(it["jobs"][:3])
+    tag = " · ".join(x for x in (tag, it["auto"]) if x)
     end = f"마감 {it['end'][5:].replace('-', '/')} ({d_day(it['end'], today)})" if it["end"] else "마감 미기재"
     meta = " · ".join(x for x in (tag, end, it["reason"]) if x)
     return f"• {it['company']} — {it['title']}\n  {meta}\n  {it['url']}"
@@ -513,8 +533,8 @@ def send(subject, body):
 
 
 def notify(items, cache, today, label="인턴"):
-    """새 공고(조건 충족·확인 필요)와 마감 임박 공고를 알린다. 보낸 것은 cache 에 기록한다."""
-    live = [it for it in items if it["status"] != "no"]
+    """관심 분야의 새 공고(조건 충족·확인 필요)와 마감 임박 공고를 알린다. 보낸 것은 cache 에 기록한다."""
+    live = [it for it in items if it["status"] != "no" and R.in_focus(it)]
     fresh = [it for it in live if it["id"] not in cache["notified"]]
     upgraded = [it for it in live if cache["notified"].get(it["id"]) == "check" and it["status"] == "ok"]
     soon = [it for it in live if it["status"] == "ok" and it["end"] and it["id"] not in cache["reminded"]
@@ -586,10 +606,12 @@ def main():
         items += got
         sources.append({"id": sid, "name": SOURCES[sid], "ok": ok})
 
-    items = merge_duplicates(items)
+    items = merge_duplicates([fill_areas(it) for it in items])
     items.sort(key=lambda it: (STATUS_ORDER[it["status"]], it["end"] or "9999", it["company"]))
     counts = {s: sum(it["status"] == s for it in items) for s in STATUS_ORDER}
     print(f"조건 충족 {counts['ok']} · 확인 필요 {counts['check']} · 불일치 {counts['no']}")
+    print("관심 분야: " + " · ".join(f"{name} {sum(a in it['areas'] for it in items)}" for a, name in R.AREAS.items())
+          + f" (기타 직무 {sum(not R.in_focus(it) for it in items)})")
 
     notify(items, cache, ctx.today)
 
@@ -605,6 +627,7 @@ def main():
                     "semesters_done": R.semesters_done(ctx.today)},
         "ocr": bool(ctx.ocr_exe),
         "sources": sources,
+        "areas": R.AREAS,
         "items": items,
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

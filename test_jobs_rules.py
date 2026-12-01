@@ -6,7 +6,8 @@
 import unittest
 from datetime import date
 
-from jobs_rules import auto_group, classify, grade_on, job_matches, semesters_done, strip_company, title_excluded
+from jobs_rules import (areas_of, auto_group, classify, grade_on, in_focus, job_matches, semesters_done, strip_company,
+                        title_excluded)
 
 TODAY = date(2026, 11, 1)
 
@@ -108,6 +109,61 @@ class Matching(unittest.TestCase):
         self.assertTrue(title_excluded("2026년 [캐나다] Ski-Resort 호텔 취업(인턴) 프로그램"))
         self.assertFalse(title_excluded("[서울/울산/대구/창원] AX PM 인턴"))
         self.assertFalse(title_excluded("[현대자동차] 2027 하계 인턴십"))
+
+
+class Areas(unittest.TestCase):
+    """관심 5분야 분류."""
+
+    def test_each_area(self):
+        cases = {
+            "auto": ["[R&D] 차량용 소프트웨어 개발", "자율주행 인식 인턴", "전동화생산팀", "Internship - Automotive Quality",
+                     "자동차 부품 개발", "전장설계 인턴"],
+            "prod": ["생산기술 (채용연계형 인턴)", "생산 기술직 인턴", "양산개발 인턴", "반도체 공정기술 인턴", "제조기술 인턴",
+                     "설비보전", "설비운영", "영업 관리 / 생산 관리", "Process Engineer Intern", "제조공정 혁신"],
+            "power": ["전력변환 연구 인턴", "인버터 개발", "송배전 설계", "발전설비 운영", "전기설계 인턴", "Power Electronics Intern",
+                      "전력계통", "기술직(전기)", "발전운전 - 교대근무"],
+            "hw": ["회로설계 인턴", "HW 개발", "선행 전장품 개발 (S/W, H/W, Motor)", "FPGA 설계", "PCB Artwork",
+                   "전기/전자 R&D", "Hardware Engineer Intern", "Electronic Engineer Intern", "SoC RTL Design",
+                   "반도체 첨단패키징 신뢰성평가"],
+            "emb": ["임베디드SW 개발", "Internship - Engineering (AI & Embedded Solutions)", "펌웨어 인턴", "MCU F/W 개발"],
+        }
+        for area, titles in cases.items():
+            for title in titles:
+                self.assertIn(area, areas_of(title), title)
+
+    def test_false_positives(self):
+        for title in ("서비스 품질 담당자 (1년 인턴십)", "글로벌 화장품 유통 구매 인턴", "2027년 반도체 기술영업 인턴 채용",
+                      "좋은 기회로 성장할 마케팅 인턴", "사회로 첫걸음 인턴", "항공정비 인턴", "공공정책 연구 인턴", "개인정보 제공정책 담당",
+                      "공정거래 법무 인턴", "공정한 채용 안내", "[양산] 영업 인턴", "방송전문 인턴", "회사의 발전에 기여할 인재",
+                      "전력투구할 영업 인턴", "직원전용 몰 운영", "건설비용 관리", "충전장치 고객상담", "임베디드 금융 서비스 기획",
+                      "26 F/W 시즌 패션 마케팅", "Autonomous Agent Engineer", "Performance marketing intern", "전자상거래 MD",
+                      "Business Development (Emerging High Power)", "R&D Packaging Intern", "T주차사업기획파트 업무 보조",
+                      "위협대응플랫폼 개발(SOC)", "AI 사이버보안·SOC 스페셜리스트", "데이터센터 설비 운영 관리", "시설관리팀(설비파트)",
+                      "전자전기공학부 졸업평가 안내"):
+            self.assertEqual(areas_of(title), [], title)
+
+    def test_companies_and_categories(self):
+        self.assertEqual(areas_of("사무 인턴", companies=["현대모비스"]), ["auto"])
+        self.assertEqual(areas_of("마케팅 (채용연계형 인턴)", companies=["화신"]), ["auto"])
+        for name in ("한국전력공사", "한전KPS(주)", "LS일렉트릭", "HD현대일렉트릭"):
+            self.assertEqual(areas_of("청년인턴", companies=[name]), ["power"], name)
+        for name in ("한전산업개발", "HD현대", "화신폴리텍학원", "대한전선공업고등학교 아님"):
+            self.assertNotIn("auto", areas_of("청년인턴", companies=[name]), name)
+        self.assertEqual(areas_of("R&D 인턴", categories=["전기/전자/반도체"]), ["hw"])
+        self.assertEqual(areas_of("신입", categories=["생산/공정관리", "품질관리(QC/QA)"]), ["prod"])
+        self.assertEqual(areas_of("MD 인턴", categories=["구매/자재관리"]), [])
+        for name in ("이노션", "현대카드/현대커머셜", "현대캐피탈"):
+            self.assertEqual(areas_of("서비스 기획 인턴", companies=[name]), [], name)
+        self.assertEqual(areas_of("SoC 설계 인턴"), ["hw"])
+
+    def test_company_name_is_not_an_area(self):
+        self.assertEqual(areas_of(strip_company("[한국전기안전공사 전력기술교육원] 사무 인턴", "한국전기안전공사 전력기술교육원")), [])
+        self.assertEqual(areas_of(strip_company("[자동차부품연구원] 총무 인턴", "자동차부품연구원")), [])
+
+    def test_focus(self):
+        self.assertTrue(in_focus({"areas": ["hw"]}))
+        self.assertTrue(in_focus({"areas": [], "general": True}))
+        self.assertFalse(in_focus({"areas": [], "general": False}))
 
 
 class TollgateTitles(unittest.TestCase):

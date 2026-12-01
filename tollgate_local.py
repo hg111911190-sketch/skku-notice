@@ -300,8 +300,9 @@ def build_items(s, rows, cache, now):
         role = d.get("직무명", "")
         group = R.auto_group(r["company"])
         # 직무개요·교육목표 같은 긴 글에서 찾으면 '공정', '품질' 같은 말이 우연히 걸려서 부서·직무명만 본다
+        areas = R.areas_of(without_company(f"{r['dept']} {role}", r["company"]), companies=[r["company"]])
         jobs = R.job_matches(without_company(f"{r['dept']} {role}", r["company"]))
-        if not (ee or group or jobs):  # 전체학과 모집은 직무가 맞을 때만
+        if not (ee or group or areas or jobs):  # 전체학과 모집은 분야·직무가 맞을 때만
             continue
         title = r["dept"] + (f" · {role}" if role and role not in r["dept"] else "")
         if (r["company"], title, end) in seen:  # 같은 공고가 두 번 등록된 경우
@@ -319,7 +320,8 @@ def build_items(s, rows, cache, now):
             "id": f"tgl-{r['jid']}", "source": "tollgate_login", "source_name": "현장실습 시스템",
             "company": r["company"], "title": title, "url": SEARCH, "apply_url": "",
             "start": "", "end": end, "fields": [r["industry"], r["comp_type"], r["location"]],
-            "auto": group, "jobs": (["전자전기 학과 모집"] if ee else []) + jobs,
+            "auto": group, "areas": areas, "general": ee,  # 전자전기를 콕 집어 뽑는 곳은 분야 밖이어도 알린다
+            "jobs": (["전자전기 학과 모집"] if ee else []) + jobs,
             "intern_type": f"{state} · {r['period']} · {r['pay']}",
             **c, "basis": "학생요건", "first_seen": cache["first_seen"].setdefault(r["jid"], now.strftime("%Y-%m-%d %H:%M")),
             "also": [], "can_apply": r["can_apply"],
@@ -427,7 +429,9 @@ def run(dry=False):
     if mail_env():
         jobs.notify(items, cache, now.date(), label="현장실습")
     else:
-        fresh = [it for it in items if it["status"] != "no" and f"{it['id']}" not in cache["notified"]]
+        import jobs_rules as R
+        fresh = [it for it in items
+                 if it["status"] != "no" and R.in_focus(it) and f"{it['id']}" not in cache["notified"]]
         if fresh:
             toast(f"현장실습: 새 실습처 {len(fresh)}곳", ", ".join(f"{it['company']}" for it in fresh[:4])
                   + (" 외" if len(fresh) > 4 else ""))

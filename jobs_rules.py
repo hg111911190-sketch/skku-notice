@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""인턴 공고 필터 규칙: 내 학적 정보, 직무 키워드, 자동차 회사 목록, 지원 자격 판정.
+"""인턴 공고 필터 규칙: 내 학적 정보, 관심 분야, 직무 키워드, 자동차·전력 회사 목록, 지원 자격 판정.
 
 조건을 바꾸고 싶으면 이 파일만 고치면 된다.
 `python test_jobs_rules.py` 로 판정 예시가 그대로 맞는지 확인할 수 있다.
@@ -11,7 +11,67 @@ from datetime import date
 GRAD = (2028, 2)      # 졸업 예정 (년, 월)
 ENTER_YEAR = 2024     # 입학 연도. 휴학 없이 2026년 2학기 = 3학년 6학기
 
-# ── 직무 키워드: 제목·모집 직무·카테고리에 하나라도 있으면 통과 ─────────
+# ── 관심 분야: 사이트 기본 화면·메일 알림·캘린더에는 여기 걸린 공고가 나온다 ──
+AREAS = {"auto": "자동차", "prod": "생산기술", "power": "전력", "hw": "HW", "emb": "임베디드"}
+
+
+def _word(w):
+    """영문 약어는 단어 경계로만 ('rf' 가 'performance' 에 걸리지 않게)."""
+    return rf"(?<![a-z0-9])(?:{w})(?![a-z0-9])"
+
+
+# 소문자로 바꾼 제목·모집 직무에서 찾는 정규식
+AREA_PATTERNS = {
+    "auto": [
+        r"미래\s*자동차|미래차|완성차|전기차|전동화|자율주행|라이다|차량용",
+        r"자동차\s*(?:부품|공학|설계|제어|전장)", r"차량\s*(?:개발|설계|제어)",
+        # '충전장치', '발전장비' 는 전장이 아니다
+        r"(?<![가-힣])전장|(?:차량|자동차)전장",
+        _word("adas|automotive|lidar"), r"autonomous\s*(?:driving|vehicle)",
+    ],
+    "prod": [
+        r"생산\s*(?:기술|관리|공정|설비|엔지니어)",
+        r"양산\s*(?:기술|개발|설계|관리|준비|이관|라인|공정|엔지니어)",   # '양산' 만 쓰면 경남 양산에 걸린다
+        r"제조\s*(?:기술|공정|혁신|엔지니어)",
+        # '항공정비', '공공정책', '제공정보', '공정거래', '공정한' 은 공정 직무가 아니다
+        r"(?<![항공인성제])공정(?!한|성|위|\s*(?:거래|무역|채용|경쟁|보상|평가))",
+        # '설비' 만 쓰면 건물 시설관리·데이터센터 설비까지 걸린다 ('건설비' 도 제외)
+        r"(?<!건)설비\s*(?:기술|보전|개발|설계|엔지니어|보수|제어)|설비운영",
+        _word("manufacturing"), r"(?:process|production)\s*engineer",
+    ],
+    "power": [
+        r"(?<![회실])전력(?!투구|질주)", r"인버터|컨버터|변압기|고전압",
+        r"송배전|송변전|수배전|배전반|배전\s*(?:설비|계통|망)|송전\s*(?:선|망|설비|계통)|변전\s*(?:소|설비)",
+        r"발전\s*(?:소|설비|운전)|원자력\s*발전|(?<![가-힣])원전",      # '발전' 만 쓰면 '성장·발전'에 걸린다
+        r"전기\s*(?:설계|엔지니어|기술|안전|공사|설비|제어|계통|기사)|전기직|\(전기\)",
+        r"모터\s*(?:제어|설계|개발|구동)", _word("ess"),
+        r"power\s*(?:electronic|system|conversion|semiconductor|grid)|electrical\s*engineer",
+    ],
+    "hw": [
+        r"하드웨어|회로|안테나|신호\s*처리|전장품",
+        r"(?<![가-힣])전장\s*(?:설계|회로|개발|제어)",
+        r"전자\s*(?:회로|설계|제어)|전력\s*전자",
+        r"전기\s*[/·,&]?\s*전자|전자\s*[/·,&]?\s*전기",
+        r"반도체\s*(?:설계|소자|(?:첨단\s*)?패키(?:징|지))",           # '반도체' 만 있으면 영업 등도 걸려서 뺀다
+        r"electronics?\s*engineer",
+        _word("hardware|h/w|hw|circuit|pcb|fpga|asic|rtl|analog|rf|bms"),
+        _word(r"soc\s*(?:설계|검증|design|verification)"),          # 'SOC' 만 있으면 보안관제(SOC)에 걸린다
+    ],
+    "emb": [
+        r"임베디드|펌웨어|오토사|디바이스\s*드라이버|device\s*driver", r"제어기\s*(?:sw|s/w|소프트웨어)",
+        _word("embedded|firmware|f/w|fw|mcu|rtos|bsp|autosar"),
+    ],
+}
+# 키워드처럼 보이지만 다른 뜻인 말 (먼저 지운 뒤 찾는다)
+AREA_EXCLUDE_RE = re.compile(
+    r"임베디드\s*(?:금융|보험|결제)|embedded\s*(?:finance|insurance|payment)"   # 핀테크 용어
+    r"|f/?w\s*(?:시즌|season|컬렉션|collection|패션)"                          # 패션 가을·겨울 시즌
+    r"|전자\s*전기\s*(?:컴퓨터\s*)?공학(?:부|과)"                              # 학과 이름
+)
+# 링커리어 직무 카테고리 → 관심 분야
+AREA_CATEGORIES = {"전기/전자/반도체": "hw", "생산/공정관리": "prod", "설비/기계유지보수": "prod"}
+
+# ── 직무 키워드: 관심 분야 밖의 관련 직무 ('기타 직무' 칸에 모으고 알림은 보내지 않는다) ──
 # 영문은 단어 경계로, 한글은 부분 문자열로 찾는다.
 JOB_KEYWORDS = [
     # 전자전기·하드웨어
@@ -29,6 +89,7 @@ JOB_KEYWORDS = [
 JOB_EXCLUDE = [
     "전자상거래", "전자결재", "전자책", "전자문서", "전자신문", "전기신문", "공정거래", "공정무역", "유전자",
     "삼성전자", "lg전자", "엘지전자", "전자랜드",
+    "기회로", "사회로", "국회로", "대회로", "교회로", "협회로",   # '회로' 오인
 ]
 # 제목이 이렇게 생기면 아예 뺀다. 해외 J-1 인턴 알선(12~18개월 풀타임, 휴학 필요)과 생산직.
 # 해외 인턴도 보고 싶으면 첫 줄을 지운다.
@@ -41,7 +102,7 @@ LINKAREER_CATEGORIES = {
     "전기/전자/반도체", "생산/공정관리", "품질관리(QC/QA)", "설비/기계유지보수", "구매/자재관리",
 }
 
-# ── 자동차 회사: 여기 속하면 직무와 상관없이 학년·졸업 조건만 본다 ──────
+# ── 자동차 회사: 여기 속하면 직무와 상관없이 '자동차' 분야 ─────────────
 # 이름은 공백·(주)를 뺀 소문자로 비교한다. 4글자 이상은 앞부분 일치도 인정
 # (예: '현대자동차남양연구소'), 짧은 이름은 정확히 같아야 한다 ('기아대책' 오인 방지).
 AUTO_COMPANIES = {
@@ -59,9 +120,22 @@ AUTO_COMPANIES = {
     "기타 자동차": [
         "한온시스템", "한국지엠", "한국gm", "gm한국사업장", "르노코리아", "kg모빌리티", "에스엘",
         "서연이화", "덴소코리아", "한국로버트보쉬", "보쉬코리아", "콘티넨탈오토모티브", "엘지마그나",
-        "lg마그나이파워트레인",
+        "lg마그나이파워트레인", "화신", "경창산업", "성우하이텍", "평화정공", "아진산업", "대원강업",
+        "snt모티브", "모트라스", "유니투스", "우리산업", "한국타이어앤테크놀로지", "금호타이어", "넥센타이어",
+        "타타대우모빌리티", "발레오모빌리티코리아",
     ],
 }
+
+# 위 목록 중 자동차 일이 아닌 계열사: 회사 이름만으로는 '자동차' 분야에 넣지 않는다 ('기타 직무'에는 보인다)
+NOT_CAR_AFFILIATES = ["이노션", "현대카드", "현대커머셜", "현대캐피탈", "현대차증권", "해비치호텔앤드리조트"]
+
+# ── 전력 회사: 여기 속하면 직무와 상관없이 '전력' 분야 (이름 비교 방식은 위와 같다) ──
+POWER_COMPANIES = [
+    "한국전력공사", "한국전력", "한전", "한전kps", "한전kdn", "한전원자력연료", "한국전력거래소", "전력거래소",
+    "한국수력원자력", "한수원", "한국남동발전", "한국중부발전", "한국서부발전", "한국남부발전", "한국동서발전",
+    "한국전기안전공사", "한국전기연구원", "효성중공업", "ls일렉트릭", "hd현대일렉트릭", "ls전선", "대한전선",
+    "가온전선", "일진전기", "산일전기", "제룡전기",
+]
 
 INTERN_TITLE_RE = re.compile(r"인턴|intern|현장실습", re.I)
 
@@ -76,17 +150,45 @@ def norm_company(name):
     return s.replace("에이치엘", "hl")
 
 
-def auto_group(company):
-    """자동차 회사면 그룹 이름, 아니면 ''."""
+def _company_in(company, names):
     for part in re.split(r"[/,·]", company or ""):
         n = norm_company(part)
-        if not n:
-            continue
-        for group, names in AUTO_COMPANIES.items():
-            for nm in names:
-                if n == nm or (len(nm) >= 4 and n.startswith(nm)):
-                    return group
-    return ""
+        if n and any(n == nm or (len(nm) >= 4 and n.startswith(nm)) for nm in names):
+            return True
+    return False
+
+
+def auto_group(company):
+    """자동차 회사면 그룹 이름, 아니면 ''."""
+    return next((group for group, names in AUTO_COMPANIES.items() if _company_in(company, names)), "")
+
+
+def is_car_company(company):
+    return any(auto_group(p) and not _company_in(p, NOT_CAR_AFFILIATES) for p in re.split(r"[/,·]", company or ""))
+
+
+_AREA_RES = {area: re.compile("|".join(p)) for area, p in AREA_PATTERNS.items()}
+
+
+def areas_of(*texts, companies=(), categories=()):
+    """공고가 속하는 관심 분야 키 목록 (AREAS 순서). 어디에도 안 속하면 []."""
+    hits = {AREA_CATEGORIES[c] for c in categories if c in AREA_CATEGORIES}
+    if any(is_car_company(c) for c in companies):
+        hits.add("auto")
+    if any(_company_in(c, POWER_COMPANIES) for c in companies):
+        hits.add("power")
+    for text in texts:  # 모집 직무를 하나씩 본다 (이어 붙이면 서로 다른 직무의 낱말이 합쳐진다)
+        s = (text or "").lower()
+        for ex in JOB_EXCLUDE:
+            s = s.replace(ex, " ")
+        s = AREA_EXCLUDE_RE.sub(" ", s)
+        hits.update(area for area, rx in _AREA_RES.items() if rx.search(s))
+    return [a for a in AREAS if a in hits]
+
+
+def in_focus(item):
+    """기본 화면·알림·캘린더에 넣을 공고인지: 관심 분야이거나, 특정 기관이 없는 학교 현장실습 안내."""
+    return bool(item.get("areas") or item.get("general"))
 
 
 _KW_RES = [
