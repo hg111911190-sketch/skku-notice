@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:29",
+ "updated": "2026-12-02 11:50",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -209,6 +209,80 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-368278",
+   "source": "linkareer",
+   "company": "KATRI시험연구원",
+   "title": "[KATRI시험연구원] (정규직전환형 인턴직) 2027년 신입직원 채용공고",
+   "url": "https://linkareer.com/activity/368278",
+   "apply_url": "https://www.katri.re.kr/kr/main/index.do",
+   "start": "2026-12-01",
+   "end": "2026-12-14",
+   "fields": [
+    "재무/IR",
+    "전기/전자/반도체",
+    "화학/에너지/환경",
+    "바이오/제약연구개발",
+    "식품/화장품"
+   ],
+   "auto": "",
+   "areas": [
+    "hw"
+   ],
+   "jobs": [
+    "전기/전자/반도체"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-02 11:50",
+   "also": [
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107427"
+    }
+   ]
+  },
+  {
+   "general": false,
+   "id": "jss-107416",
+   "source": "jasoseol",
+   "company": "롯데그룹",
+   "title": "3·6·9·12 예측가능한 채용(12월)",
+   "url": "https://jasoseol.com/recruit/107416",
+   "apply_url": "https://lotte-36912recruit.com/",
+   "start": "2026-12-01",
+   "end": "2026-12-18",
+   "fields": [
+    "롯데글로벌로지스 - 물류운영(SCM)",
+    "롯데글로벌로지스 - 물류운영(Lastmile)",
+    "롯데글로벌로지스 - 법무",
+    "롯데글로벌로지스 - 인사(노무)",
+    "코리아세븐 - 영업관리",
+    "코리아세븐 - 점포개발",
+    "롯데GRS - 노무",
+    "롯데GRS - 상품개발",
+    "롯데홈쇼핑 - MD",
+    "롯데홈쇼핑 - 경영지원"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "scm"
+   ],
+   "intern_type": "",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "자소설닷컴",
+   "first_seen": "2026-12-02 11:50",
    "also": []
   },
   {
