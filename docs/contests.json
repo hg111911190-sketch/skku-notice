@@ -1,140 +1,7 @@
 {
- "updated": "2026-12-02 20:25",
+ "updated": "2026-12-03 23:01",
  "source_ok": true,
  "items": [
-  {
-   "id": "367535",
-   "title": "Google Gemini Tasks 우수 활용사례 공모전",
-   "organizer": "#TeamGemini",
-   "url": "https://linkareer.com/activity/367535",
-   "categories": [
-    "기획/아이디어",
-    "광고/마케팅"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "367498",
-   "title": "2026 대한건축사협회 대학(원)생 모듈러건축 공모전",
-   "organizer": "대한건축사협회",
-   "url": "https://linkareer.com/activity/367498",
-   "categories": [
-    "건축/건설/인테리어"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "367102",
-   "title": "효사랑 가족하모니 노래자랑",
-   "organizer": "화성신문",
-   "url": "https://linkareer.com/activity/367102",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "366086",
-   "title": "2026 원씬(One-Scene) 루키 페스티벌",
-   "organizer": "청주대학교 앵커사업단 충북생활연구소",
-   "url": "https://linkareer.com/activity/366086",
-   "categories": [
-    "사진/영상/UCC",
-    "예체능/패션"
-   ],
-   "targets": [
-    "청소년",
-    "대학생"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "364804",
-   "title": "인천서해구시설관리공단 제19회 고객 공모전",
-   "organizer": "인천서해구시설관리공단",
-   "url": "https://linkareer.com/activity/364804",
-   "categories": [
-    "기획/아이디어",
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "364705",
-   "title": "문화일보 신춘문예",
-   "organizer": "문화일보",
-   "url": "https://linkareer.com/activity/364705",
-   "categories": [
-    "기획/아이디어",
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "362623",
-   "title": "제57회 경상북도 산업디자인 전람회",
-   "organizer": "경상북도",
-   "url": "https://linkareer.com/activity/362623",
-   "categories": [
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "356303",
-   "title": "2027 경상일보 신춘문예",
-   "organizer": "경상일보",
-   "url": "https://linkareer.com/activity/356303",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
-  {
-   "id": "344513",
-   "title": "제3회 긍정의힘 마라톤",
-   "organizer": "(사)한국유튜브방송협회",
-   "url": "https://linkareer.com/activity/344513",
-   "categories": [
-    "예체능/패션",
-    "기타"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-02",
-   "close_at": 1796223599999
-  },
   {
    "id": "367103",
    "title": "2026 한국가창지도자협회 전국 성악 콩쿨",
@@ -641,9 +508,24 @@
    "close_at": 1796482799999
   },
   {
+   "id": "368676",
+   "title": "2026년 대국민 경륜·경정 건전화 공모전",
+   "organizer": "국민체육진흥공단",
+   "url": "https://linkareer.com/activity/368676",
+   "categories": [
+    "디자인/순수미술/공예",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-06",
+   "close_at": 1796569199999
+  },
+  {
    "id": "368577",
    "title": "한국건강증진개발원 X 한국해양교통안전공단 음주폐해예방 공동캠페인",
-   "organizer": "링커리어",
+   "organizer": "한국건강증진개발원 X 한국해양교통안전공단",
    "url": "https://linkareer.com/activity/368577",
    "categories": [
     "기획/아이디어"
@@ -1108,6 +990,20 @@
    "close_at": 1796655599999
   },
   {
+   "id": "368833",
+   "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
+   "organizer": "조달청",
+   "url": "https://linkareer.com/activity/368833",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-08",
+   "close_at": 1796741999999
+  },
+  {
    "id": "368391",
    "title": "[전북연구원] 2026 전북특별자치도 도민정책 아이디어 공모전",
    "organizer": "전북연구원",
@@ -1269,6 +1165,20 @@
    "close_at": 1796828399999
   },
   {
+   "id": "368656",
+   "title": "내가 만난 경주, 나만의 이야기",
+   "organizer": "경주시시설관리공단",
+   "url": "https://linkareer.com/activity/368656",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-10",
+   "close_at": 1796914799999
+  },
+  {
    "id": "367319",
    "title": "26년 문학고을 계간지 상반기 등단 신인 문학상 공모 <제91회2차 공모> (엘리트 문학의 산실 / 등단의 길잡이)",
    "organizer": "문학고을/문학고을출판사",
@@ -1426,6 +1336,20 @@
    ],
    "deadline": "2026-12-10",
    "close_at": 1796914799999
+  },
+  {
+   "id": "368660",
+   "title": "호남권 반도체 첨단국가산업단지 브랜드 명칭 공모전",
+   "organizer": "(재)전남테크노파크",
+   "url": "https://linkareer.com/activity/368660",
+   "categories": [
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-11",
+   "close_at": 1797001199999
   },
   {
    "id": "368578",
@@ -1675,6 +1599,65 @@
    "close_at": 1797001199999
   },
   {
+   "id": "368794",
+   "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
+   "organizer": "해커온",
+   "url": "https://linkareer.com/activity/368794",
+   "categories": [
+    "과학/공학",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-12",
+   "close_at": 1797087599999
+  },
+  {
+   "id": "368766",
+   "title": "이상한 나라의 백설공주 챕터1 전투 BGM 공모전",
+   "organizer": "(주)레몬사운드",
+   "url": "https://linkareer.com/activity/368766",
+   "categories": [
+    "예체능/패션",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-12",
+   "close_at": 1797087599999
+  },
+  {
+   "id": "368765",
+   "title": "이상한 나라의 백설공주 챕터1 스토리 BGM 공모",
+   "organizer": "(주)레몬사운드",
+   "url": "https://linkareer.com/activity/368765",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-12",
+   "close_at": 1797087599999
+  },
+  {
+   "id": "367572",
+   "title": "[대상 100만원]   ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
+   "organizer": "theloginlab | 로그인 연구소",
+   "url": "https://linkareer.com/activity/367572",
+   "categories": [
+    "기획/아이디어",
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-12",
+   "close_at": 1797087599999
+  },
+  {
    "id": "366610",
    "title": "AI x Seoul 혁신 콘텐츠 공모전",
    "organizer": "성균관대",
@@ -1688,6 +1671,34 @@
    ],
    "deadline": "2026-12-13",
    "close_at": 1797119999999
+  },
+  {
+   "id": "368829",
+   "title": "[세븐일레븐] 사진공모전 '너의 곁에 세븐일레븐'",
+   "organizer": "세븐일레븐",
+   "url": "https://linkareer.com/activity/368829",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
+  },
+  {
+   "id": "368792",
+   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
+   "organizer": "AI게임·아트페스타 조직위원회",
+   "url": "https://linkareer.com/activity/368792",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
   },
   {
    "id": "368498",
@@ -1880,6 +1891,21 @@
    "close_at": 1797173999999
   },
   {
+   "id": "368742",
+   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
+   "organizer": "디지틀조선",
+   "url": "https://linkareer.com/activity/368742",
+   "categories": [
+    "사진/영상/UCC",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-14",
+   "close_at": 1797260399999
+  },
+  {
    "id": "368357",
    "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
    "organizer": "선봄(SEONBOM)",
@@ -1890,6 +1916,22 @@
    ],
    "targets": [
     "대상 제한 없음"
+   ],
+   "deadline": "2026-12-14",
+   "close_at": 1797260399999
+  },
+  {
+   "id": "368351",
+   "title": "[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)",
+   "organizer": "뉴키즈인베스트먼트",
+   "url": "https://linkareer.com/activity/368351",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
    ],
    "deadline": "2026-12-14",
    "close_at": 1797260399999
@@ -2008,6 +2050,20 @@
    ],
    "deadline": "2026-12-14",
    "close_at": 1797260399999
+  },
+  {
+   "id": "368673",
+   "title": "2026 통일미래준비사업 통일공감 창작노래 공모전",
+   "organizer": "한국융합예술심리학회",
+   "url": "https://linkareer.com/activity/368673",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-15",
+   "close_at": 1797346799999
   },
   {
    "id": "367864",
@@ -2155,6 +2211,20 @@
    "close_at": 1797519599999
   },
   {
+   "id": "368830",
+   "title": "㈜이오북스 로고 디자인 공모전",
+   "organizer": "이오북스",
+   "url": "https://linkareer.com/activity/368830",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-18",
+   "close_at": 1797605999999
+  },
+  {
    "id": "368003",
    "title": "제3회 공유숙박을 활용한 지역관광 활성화 방안 공모전",
    "organizer": "한국관광학회",
@@ -2269,6 +2339,35 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "368649",
+   "title": "더마드라이 AI디어 영상 광고 공모전",
+   "organizer": "(주)트루석세스헬스앤메디컬",
+   "url": "https://linkareer.com/activity/368649",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
+  },
+  {
+   "id": "368456",
+   "title": "더마드라이 AI디어 영상 광고 공모전",
+   "organizer": "(주)트루석세스헬스앤메디컬",
+   "url": "https://linkareer.com/activity/368456",
+   "categories": [
+    "사진/영상/UCC",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "368058",
@@ -2576,6 +2675,20 @@
    "close_at": 1798383599999
   },
   {
+   "id": "368655",
+   "title": "대구 평화시장 닭똥집명물거리 SNS 숏폼 공모전",
+   "organizer": "디즈마케팅",
+   "url": "https://linkareer.com/activity/368655",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-28",
+   "close_at": 1798469999999
+  },
+  {
    "id": "367508",
    "title": "2027년 메카이브 Y.Class 신규 청년작가 모집 안내",
    "organizer": "한국잡월드",
@@ -2676,6 +2789,36 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "368873",
+   "title": "[루프웍스] 그날, 무슨 일이 있었냐면 창작 스토리 공모전",
+   "organizer": "루프웍스",
+   "url": "https://linkareer.com/activity/368873",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "368657",
+   "title": "2027년 1월 시시한창작그림책 공모전",
+   "organizer": "시시한출판",
+   "url": "https://linkareer.com/activity/368657",
+   "categories": [
+    "디자인/순수미술/공예",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "368183",
@@ -3212,6 +3355,20 @@
    "close_at": 1798729199999
   },
   {
+   "id": "368834",
+   "title": "2027년 부동산경매 낙찰가 맞추기 전국경연대회",
+   "organizer": "태인경매",
+   "url": "https://linkareer.com/activity/368834",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-04",
+   "close_at": 1799074799999
+  },
+  {
    "id": "368430",
    "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
    "organizer": "데이콘 주식회사",
@@ -3664,6 +3821,21 @@
    "close_at": 1801321199999
   },
   {
+   "id": "368790",
+   "title": "[통일정책, 캠페인 아이디어 내고 해외 가자!] 2027 원코리아 유스챌린지 공모전",
+   "organizer": "GPY Korea",
+   "url": "https://linkareer.com/activity/368790",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "청소년",
+    "대학생"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
    "id": "368355",
    "title": "국민추천제 개편 누리집 탐정단 모집",
    "organizer": "인사혁신처",
@@ -3698,21 +3870,6 @@
    "url": "https://linkareer.com/activity/367998",
    "categories": [
     "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2027-01-31",
-   "close_at": 1801407599999
-  },
-  {
-   "id": "367578",
-   "title": "닭도리탕은 도리당 콘텐츠 공모전",
-   "organizer": "주식회사 도리당",
-   "url": "https://linkareer.com/activity/367578",
-   "categories": [
-    "사진/영상/UCC",
-    "광고/마케팅"
    ],
    "targets": [
     "대상 제한 없음"
@@ -3864,6 +4021,20 @@
    "close_at": 1801925999999
   },
   {
+   "id": "368664",
+   "title": "Scientific Figure 학생상 과학 논문 그림 공모",
+   "organizer": "Scientific Figure",
+   "url": "https://linkareer.com/activity/368664",
+   "categories": [
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-02-15",
+   "close_at": 1802703599999
+  },
+  {
    "id": "368258",
    "title": "제22회 생활문예대상 공모전",
    "organizer": "좋은생각사람들",
@@ -3890,6 +4061,20 @@
    ],
    "deadline": "2027-02-17",
    "close_at": 1802876399999
+  },
+  {
+   "id": "368648",
+   "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+   "organizer": "개똥이네 놀이터",
+   "url": "https://linkareer.com/activity/368648",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-26",
+   "close_at": 1803653999999
   },
   {
    "id": "367983",
