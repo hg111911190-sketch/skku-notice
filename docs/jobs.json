@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 13:26",
+ "updated": "2026-12-04 23:57",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -449,6 +449,40 @@
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
    "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-369149",
+   "source": "linkareer",
+   "company": "딥다이브",
+   "title": "[베시리] SCM 운영 지원 인턴",
+   "url": "https://linkareer.com/activity/369149",
+   "apply_url": "",
+   "start": "2026-12-04",
+   "end": "2026-12-31",
+   "fields": [
+    "물류/SCM관리"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "scm"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "OCR",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-04 23:57",
+   "also": [
+    {
+     "name": "링커리어",
+     "url": "https://linkareer.com/activity/369107"
+    }
+   ]
   },
   {
    "general": false,
