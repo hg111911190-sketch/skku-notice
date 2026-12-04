@@ -1,95 +1,7 @@
 {
- "updated": "2026-12-03 23:01",
+ "updated": "2026-12-04 17:28",
  "source_ok": true,
  "items": [
-  {
-   "id": "367103",
-   "title": "2026 한국가창지도자협회 전국 성악 콩쿨",
-   "organizer": "한국가창지도자협회",
-   "url": "https://linkareer.com/activity/367103",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
-  {
-   "id": "365518",
-   "title": "제 11 회 김해시 전국국악경연대회",
-   "organizer": "(사)한국국악협회 김해시지부",
-   "url": "https://linkareer.com/activity/365518",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
-  {
-   "id": "364702",
-   "title": "2027 국제신문 신춘문예 공모",
-   "organizer": "국제신문",
-   "url": "https://linkareer.com/activity/364702",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
-  {
-   "id": "361808",
-   "title": "[상금 30만 원] 2027 PnR TOUR 메달 아이디어·디자인 공모전",
-   "organizer": "픽앤런",
-   "url": "https://linkareer.com/activity/361808",
-   "categories": [
-    "기획/아이디어",
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
-  {
-   "id": "361499",
-   "title": "제1회 도봉 민간기록물 수집 공모전",
-   "organizer": "도봉문화원",
-   "url": "https://linkareer.com/activity/361499",
-   "categories": [
-    "기타",
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
-  {
-   "id": "348415",
-   "title": "2026 브릴리언트 뮤직 아카데미 콩쿠르",
-   "organizer": "브릴리언트 뮤직 아카데미 콩쿠르",
-   "url": "https://linkareer.com/activity/348415",
-   "categories": [
-    "예체능/패션"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-03",
-   "close_at": 1796309999999
-  },
   {
    "id": "368359",
    "title": "2026년『여성창업 change-up 피칭 데이』참가자 모집 공고",
@@ -990,6 +902,21 @@
    "close_at": 1796655599999
   },
   {
+   "id": "369045",
+   "title": "이것도 부산제품이야 시민참여 공모",
+   "organizer": "부산광역시",
+   "url": "https://linkareer.com/activity/369045",
+   "categories": [
+    "기타",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-08",
+   "close_at": 1796741999999
+  },
+  {
    "id": "368833",
    "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
    "organizer": "조달청",
@@ -1118,6 +1045,20 @@
    ],
    "deadline": "2026-12-08",
    "close_at": 1796741999999
+  },
+  {
+   "id": "369046",
+   "title": "생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+   "organizer": "사립학교교직원연금공단",
+   "url": "https://linkareer.com/activity/369046",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-09",
+   "close_at": 1796828399999
   },
   {
    "id": "368068",
@@ -1336,6 +1277,21 @@
    ],
    "deadline": "2026-12-10",
    "close_at": 1796914799999
+  },
+  {
+   "id": "368977",
+   "title": "<2027 문화가 있는 날: 예감> 지원 모집공고",
+   "organizer": "부산예술문화단체총연합회",
+   "url": "https://linkareer.com/activity/368977",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-11",
+   "close_at": 1797001199999
   },
   {
    "id": "368660",
@@ -2216,7 +2172,7 @@
    "organizer": "이오북스",
    "url": "https://linkareer.com/activity/368830",
    "categories": [
-    "기획/아이디어"
+    "디자인/순수미술/공예"
    ],
    "targets": [
     "대상 제한 없음"
@@ -2602,6 +2558,20 @@
    "close_at": 1798124399999
   },
   {
+   "id": "369085",
+   "title": "월간 「삶의 온기」 27. 2월 호 원고 모집",
+   "organizer": "도서출판 하영인",
+   "url": "https://linkareer.com/activity/369085",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-25",
+   "close_at": 1798210799999
+  },
+  {
    "id": "365709",
    "title": "[한국소비자원] KCA 글로벌 어린이 삼킴사고 예방 캠페인",
    "organizer": "한국소비자원",
@@ -2789,6 +2759,78 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "369200",
+   "title": "통합 진에어 항공기 디자인 & 음원 공모전",
+   "organizer": "진에어",
+   "url": "https://linkareer.com/activity/369200",
+   "categories": [
+    "디자인/순수미술/공예",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "369186",
+   "title": "제3회 더블하트 백일장 공모전",
+   "organizer": "더블하트",
+   "url": "https://linkareer.com/activity/369186",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "369088",
+   "title": "제2회 달리 그림책&동화책 공모전",
+   "organizer": "달리출판사",
+   "url": "https://linkareer.com/activity/369088",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "369051",
+   "title": "2027 빛의소리 영아티스트 오디션 장학생 모집 (~12/31)",
+   "organizer": "사회복지법인 함께걷는아이들",
+   "url": "https://linkareer.com/activity/369051",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "청소년",
+    "대학생"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "368916",
+   "title": "닭도리탕은 도리당, 사진리뷰 공모전",
+   "organizer": "주식회사 도리당",
+   "url": "https://linkareer.com/activity/368916",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "368873",

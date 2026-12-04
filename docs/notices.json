@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 23:01",
+ "updated": "2026-12-04 17:28",
  "sources": [
   {
    "id": "skku",
@@ -29,57 +29,310 @@
  "items": [
   {
    "source": "skku",
+   "id": "skku-142633",
+   "title": "✨(성균인성교육센터) 2026-2학기 성균리더캠프 참여자 선착순 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142633",
+   "category": "행사/세미나",
+   "dept": "이재규",
+   "date": "2026-12-04",
+   "views": 2209,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142646",
+   "title": "고려대학교 안암병원 대학생 자원봉사자 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142646",
+   "category": "일반",
+   "dept": "학생지원팀",
+   "date": "2026-12-04",
+   "views": 425,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142313",
+   "title": "[재공지] 사회과학/예술대학행정실 행정조교 모집[~12. 7.(월) 16:00까지]",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142313",
+   "category": "채용/모집",
+   "dept": "사회과학대학",
+   "date": "2026-12-04",
+   "views": 17158,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142637",
+   "title": "[입학처] 2027학년도 수험생 대상 정시 전화상담 단기근로 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142637",
+   "category": "채용/모집",
+   "dept": "박성철",
+   "date": "2026-12-04",
+   "views": 4538,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142644",
+   "title": "2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 ~12월 11일(금)까지",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142644",
+   "category": "채용/모집",
+   "dept": "방소연",
+   "date": "2026-12-04",
+   "views": 921,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142496",
+   "title": "홍보팀 촉탁직원 채용",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142496",
+   "category": "채용/모집",
+   "dept": "총괄지원팀",
+   "date": "2026-12-04",
+   "views": 52042,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142631",
+   "title": "문과대학 유학/문과대학행정실 행정조교 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142631",
+   "category": "채용/모집",
+   "dept": "박상준",
+   "date": "2026-12-04",
+   "views": 4973,
+   "pinned": false
+  },
+  {
+   "source": "skku",
    "id": "skku-142612",
    "title": "디지털교육혁신원 교육혁신팀 자체계약직원(PD 및 디자이너) 채용 공고 (3차)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142612",
    "category": "채용/모집",
    "dept": "디지털교육혁신원",
-   "date": "2026-12-03",
-   "views": 4145,
-   "pinned": true
+   "date": "2026-12-04",
+   "views": 15004,
+   "pinned": false
   },
   {
    "source": "skku",
-   "id": "skku-142622",
-   "title": "2027년도 농협장학관 생활생 모집 공고",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142622",
+   "id": "skku-142583",
+   "title": "[학생지원팀] 2026학년도 2학기 겨울방학 기간 인문사회과학캠퍼스 운동장 사용 신청 안내 [26년 12월 10일(목) 오전 10시부터 신청 가능]",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142583",
+   "category": "일반",
+   "dept": "전윤",
+   "date": "2026-12-04",
+   "views": 27892,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142570",
+   "title": "2026년도 하반기 2차 창업보육센터 신규 입주기업 모집(~12/17)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142570",
+   "category": "채용/모집",
+   "dept": "김지석",
+   "date": "2026-12-04",
+   "views": 27180,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142555",
+   "title": "문과대학 프랑스어문학과 행정조교 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142555",
+   "category": "취업",
+   "dept": "박상준",
+   "date": "2026-12-04",
+   "views": 31438,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142551",
+   "title": "[성균관대학교 화학과] 카이랄 소재 핵심연구지원센터 전담연구원 채용 공고 (2026.12.02. – 채용시까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142551",
+   "category": "채용/모집",
+   "dept": "배한용",
+   "date": "2026-12-04",
+   "views": 33222,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142521",
+   "title": "[학생성공센터] 2026 학생성공멘토링 참여사례 공모전 개최",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142521",
+   "category": "일반",
+   "dept": "학생성공센터행정실",
+   "date": "2026-12-04",
+   "views": 48398,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142519",
+   "title": "구종민 교수님 연구실 행정 직원 채용 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142519",
+   "category": "채용/모집",
+   "dept": "나혜원",
+   "date": "2026-12-04",
+   "views": 50890,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142489",
+   "title": "공과대학(산업공학과) 박사 후 연구원(연구원) 채용 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142489",
+   "category": "채용/모집",
+   "dept": "시스템경영공학과_산업공학과 학과사무실",
+   "date": "2026-12-04",
+   "views": 67571,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142483",
+   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142483",
+   "category": "일반",
+   "dept": "인권센터",
+   "date": "2026-12-04",
+   "views": 70370,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142417",
+   "title": "[채용/모집] 탄소중립연구소 행정인력 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142417",
+   "category": "채용/모집",
+   "dept": "탄소중립 에너지복지 연구센터",
+   "date": "2026-12-04",
+   "views": 135241,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142385",
+   "title": "성균관대학교 AI반도체혁신연구소 행정직원 모집(~12/08(화)까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142385",
+   "category": "채용/모집",
+   "dept": "AI반도체혁신연구소",
+   "date": "2026-12-04",
+   "views": 137536,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142643",
+   "title": "2026년 하반기 서울사회복지공동모금회 바로바로론 사랑나눔장학생 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142643",
+   "category": "장학",
+   "dept": "성균관대학교 장학담당",
+   "date": "2026-12-04",
+   "views": 778,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142523",
+   "title": "2027년도 운해장학재단 제14기 장학생 선발 안내(~12.14(월) 09:00까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142523",
+   "category": "장학",
+   "dept": "성균관대학교 장학담당",
+   "date": "2026-12-04",
+   "views": 8938,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142642",
+   "title": "필전 2026 – 조선 백일장 대회 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142642",
    "category": "일반",
    "dept": "학생지원팀",
-   "date": "2026-12-03",
-   "views": 1223,
+   "date": "2026-12-04",
+   "views": 1056,
    "pinned": false
   },
   {
    "source": "skku",
-   "id": "skku-142621",
-   "title": "[실감미디어공학과] 보고서 작성 지원 근로장학생 모집 (지원마감:~12/7)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142621",
-   "category": "채용/모집",
-   "dept": "유소희",
-   "date": "2026-12-03",
-   "views": 1357,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142460",
-   "title": "[재공지] (마감) [발전협력팀]2026학년도 수원지역동문회 장학생 선발 안내(~12/3)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142460",
-   "category": "장학",
-   "dept": "윤지훈",
-   "date": "2026-12-03",
-   "views": 6208,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142617",
-   "title": "2026학년도 제2회 연구성과 경진대회 (SKKU Research Matters Plus) 개최",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142617",
+   "id": "skku-142636",
+   "title": "2026 삼정KPMG 자립준비청년 IT 미래인재 성장지원 프로그램 3기 참가자 모집 안내 (~12.23)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142636",
    "category": "일반",
-   "dept": "대학원",
-   "date": "2026-12-03",
-   "views": 1473,
+   "dept": "학생지원팀",
+   "date": "2026-12-04",
+   "views": 1038,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142082",
+   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142082",
+   "category": "채용/모집",
+   "dept": "대학혁신과공유센터",
+   "date": "2026-12-04",
+   "views": 34239,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-137103",
+   "title": "[모집] 바이노럴 사운드 실험 참여자 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=137103",
+   "category": "채용/모집",
+   "dept": "원명주",
+   "date": "2026-12-04",
+   "views": 18244,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142181",
+   "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142181",
+   "category": "채용/모집",
+   "dept": "교수학습혁신센터",
+   "date": "2026-12-04",
+   "views": 31668,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142632",
+   "title": "✅2026-2학기 \"문제해결과컴퓨팅사고\" 온라인 Learning Fair 개최✅",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142632",
+   "category": "행사/세미나",
+   "dept": "안지운",
+   "date": "2026-12-04",
+   "views": 1433,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-140482",
+   "title": "[인공지능혁신융합대학사업] 2026학년도 인공지능혁신융합대학사업 겨울 계절학기 학점교류 수강 안내 (상시 업데이트)",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
+   "category": "학사",
+   "dept": "인공지능혁신공유대학사업단",
+   "date": "2026-12-04",
+   "views": 57423,
+   "pinned": false
+  },
+  {
+   "source": "skku",
+   "id": "skku-142176",
+   "title": "사회과학대학 제42회 수선포럼 개최 안내: 2026.12.16.(수) 16:00~17:30",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142176",
+   "category": "행사/세미나",
+   "dept": "사회과학연구원",
+   "date": "2026-12-04",
+   "views": 17417,
    "pinned": false
   },
   {
@@ -90,382 +343,19 @@
    "category": "채용/모집",
    "dept": "민효원",
    "date": "2026-12-03",
-   "views": 1484,
+   "views": 3518,
    "pinned": false
   },
   {
    "source": "skku",
-   "id": "skku-141723",
-   "title": "AI응용공학과 2027학년도 전기 수시 1차 대학원 신입생 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141723",
-   "category": "입학",
-   "dept": "인공지능혁신대학원",
-   "date": "2026-12-03",
-   "views": 31726,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142613",
-   "title": "[학생성공센터 대학원] 학생성공 프로그램 수요 및 인지도 설문조사(~12/31)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142613",
-   "category": "행사/세미나",
-   "dept": "학생성공센터행정실",
-   "date": "2026-12-03",
-   "views": 929,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142185",
-   "title": "성균관대학교 소프트웨어융합대학장 비서 채용(~12/08(화) 15시)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142185",
-   "category": "채용/모집",
-   "dept": "정보통신/소프트웨어/공과대학행정실",
-   "date": "2026-12-03",
-   "views": 16409,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142376",
-   "title": "[마감 임박 D-8] KCI 등재지 『TRANS』 2026 전통의례와 디지털 현전 논문공모전 안내 (12/3 마감)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142376",
-   "category": "채용/모집",
-   "dept": "트랜스미디어연구소",
-   "date": "2026-12-03",
-   "views": 133193,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142229",
-   "title": "[인공지능혁신융합대학사업단] 2026 서울과학기술대학교 동계 인공지능 SCI 부트캠프 개최 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142229",
-   "category": "채용/모집",
-   "dept": "이준석",
-   "date": "2026-12-03",
-   "views": 151071,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142223",
-   "title": "(연장) 2027년도 세아해암학술장학재단 제35기 장학생 선발 안내(~12.07(월) 09:00까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142223",
-   "category": "장학",
-   "dept": "성균관대학교 장학담당",
-   "date": "2026-12-03",
-   "views": 51968,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142082",
-   "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142082",
-   "category": "채용/모집",
-   "dept": "대학혁신과공유센터",
-   "date": "2026-12-03",
-   "views": 31633,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-140837",
-   "title": "성균관대학교 전자전기공학부 자체계약직원 채용(~ 2026.12.10.(목) 14시 까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140837",
-   "category": "채용/모집",
-   "dept": "정보통신/소프트웨어/공과대학행정실",
-   "date": "2026-12-03",
-   "views": 24446,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142604",
-   "title": "메타바이오헬스학과 첨단재생줄기세포 연구실 대학원생/박사후연구원 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142604",
-   "category": "채용/모집",
-   "dept": "김요한",
-   "date": "2026-12-03",
-   "views": 1479,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142603",
-   "title": "2026년 DB김준기문화재단 제 17회 DB보험금융공모전(IFC) 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142603",
-   "category": "장학",
-   "dept": "성균관대학교 장학담당",
-   "date": "2026-12-03",
-   "views": 1981,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142595",
-   "title": "2026학년도 국제동계학기(WISE) 본교생 수강신청 추가 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595",
-   "category": "학사",
-   "dept": "국제교류팀",
-   "date": "2026-12-03",
-   "views": 2269,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142592",
-   "title": "2027학년도 재일한국인본국투자협회 재일동포장학생 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142592",
-   "category": "장학",
-   "dept": "성균관대학교 장학담당",
-   "date": "2026-12-03",
-   "views": 1498,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142587",
-   "title": "2027. 천천청소년청년센터 자치기구 및 동아리 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142587",
-   "category": "채용/모집",
-   "dept": "학생지원팀",
-   "date": "2026-12-03",
-   "views": 1507,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142586",
-   "title": "2027. 수원시청소년청년재단 '홍보 기자단' 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142586",
-   "category": "채용/모집",
-   "dept": "학생지원팀",
-   "date": "2026-12-03",
-   "views": 1337,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142201",
-   "title": "<<< 산학협력 학생 성과 공유 행사 참여 학생 모집 / 인공지능혁신융합대학사업단 >>>",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142201",
-   "category": "행사/세미나",
-   "dept": "이승원",
-   "date": "2026-12-03",
-   "views": 139328,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-140482",
-   "title": "[인공지능혁신융합대학사업] 2026학년도 인공지능혁신융합대학사업 겨울 계절학기 학점교류 수강 안내 (상시 업데이트)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
-   "category": "학사",
-   "dept": "인공지능혁신공유대학사업단",
-   "date": "2026-12-03",
-   "views": 56435,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142583",
-   "title": "[학생지원팀] 2026학년도 2학기 겨울방학 기간 인문사회과학캠퍼스 운동장 사용 신청 안내 [26년 12월 10일(목) 오전 10시부터 신청 가능]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142583",
+   "id": "skku-142622",
+   "title": "2027년도 농협장학관 생활생 모집 공고",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142622",
    "category": "일반",
-   "dept": "전윤",
-   "date": "2026-12-02",
-   "views": 17156,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142570",
-   "title": "2026년도 하반기 2차 창업보육센터 신규 입주기업 모집(~12/17)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142570",
-   "category": "채용/모집",
-   "dept": "김지석",
-   "date": "2026-12-02",
-   "views": 17288,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142555",
-   "title": "문과대학 프랑스어문학과 행정조교 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142555",
-   "category": "취업",
-   "dept": "박상준",
-   "date": "2026-12-02",
-   "views": 20259,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142551",
-   "title": "[성균관대학교 화학과] 카이랄 소재 핵심연구지원센터 전담연구원 채용 공고 (2026.12.02. – 채용시까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142551",
-   "category": "채용/모집",
-   "dept": "배한용",
-   "date": "2026-12-02",
-   "views": 21705,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142582",
-   "title": "[삼성드림클래스] 2027년 대학생멘토 선발",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142582",
-   "category": "채용/모집",
    "dept": "학생지원팀",
-   "date": "2026-12-02",
-   "views": 6880,
+   "date": "2026-12-03",
+   "views": 3482,
    "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142181",
-   "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142181",
-   "category": "채용/모집",
-   "dept": "교수학습혁신센터",
-   "date": "2026-12-02",
-   "views": 29009,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142574",
-   "title": "2027년도 엔젤루트장학회 일본 어학연수 장학생 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142574",
-   "category": "장학",
-   "dept": "성균관대학교 장학담당",
-   "date": "2026-12-02",
-   "views": 5294,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142571",
-   "title": "2026년 MG희망나눔 사회연대경제조직 육성지원사업 청년 금융교육 참여자 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142571",
-   "category": "채용/모집",
-   "dept": "학생지원팀",
-   "date": "2026-12-02",
-   "views": 2997,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142567",
-   "title": "화합물 전력반도체 종류 및 기본 동작 원리 세미나",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142567",
-   "category": "행사/세미나",
-   "dept": "임소영",
-   "date": "2026-12-02",
-   "views": 2944,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142313",
-   "title": "[재공지] 사회과학/예술대학행정실 행정조교 모집[~12. 7.(월) 16:00까지]",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142313",
-   "category": "채용/모집",
-   "dept": "사회과학대학",
-   "date": "2026-12-02",
-   "views": 16160,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142564",
-   "title": "2027학년도 1학기 대계열 학과진입 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142564",
-   "category": "학사",
-   "dept": "학부대학",
-   "date": "2026-12-02",
-   "views": 8457,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142561",
-   "title": "[에디티지] 에디티지 12월 무료 웨비나 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142561",
-   "category": "행사/세미나",
-   "dept": "연구기획팀",
-   "date": "2026-12-02",
-   "views": 2587,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-141781",
-   "title": "2026학년도 동계 학부생 연구학점제[URP 1형] 신청 안내(11/25~12/2) ( * 추가 안내)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141781",
-   "category": "학사",
-   "dept": "서영창",
-   "date": "2026-12-02",
-   "views": 66735,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142521",
-   "title": "[학생성공센터] 2026 학생성공멘토링 참여사례 공모전 개최",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142521",
-   "category": "일반",
-   "dept": "학생성공센터행정실",
-   "date": "2026-12-01",
-   "views": 35606,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142519",
-   "title": "구종민 교수님 연구실 행정 직원 채용 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142519",
-   "category": "채용/모집",
-   "dept": "나혜원",
-   "date": "2026-12-01",
-   "views": 37716,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142496",
-   "title": "홍보팀 촉탁직원 채용",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142496",
-   "category": "채용/모집",
-   "dept": "총괄지원팀",
-   "date": "2026-12-01",
-   "views": 39077,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142489",
-   "title": "공과대학(산업공학과) 박사 후 연구원(연구원) 채용 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142489",
-   "category": "채용/모집",
-   "dept": "시스템경영공학과_산업공학과 학과사무실",
-   "date": "2026-12-01",
-   "views": 52397,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142483",
-   "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142483",
-   "category": "일반",
-   "dept": "인권센터",
-   "date": "2026-11-30",
-   "views": 55288,
-   "pinned": true
   },
   {
    "source": "eee",
@@ -475,19 +365,8 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-11-30",
-   "views": 508,
+   "views": 565,
    "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142417",
-   "title": "[채용/모집] 탄소중립연구소 행정인력 모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142417",
-   "category": "채용/모집",
-   "dept": "탄소중립 에너지복지 연구센터",
-   "date": "2026-11-26",
-   "views": 121765,
-   "pinned": true
   },
   {
    "source": "eee",
@@ -497,18 +376,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-26",
-   "views": 1731,
-   "pinned": true
-  },
-  {
-   "source": "skku",
-   "id": "skku-142385",
-   "title": "성균관대학교 AI반도체혁신연구소 행정직원 모집(~12/08(화)까지)",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142385",
-   "category": "채용/모집",
-   "dept": "AI반도체혁신연구소",
-   "date": "2026-11-25",
-   "views": 123895,
+   "views": 1853,
    "pinned": true
   },
   {
@@ -519,7 +387,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 1520,
+   "views": 1599,
    "pinned": false
   },
   {
@@ -530,7 +398,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 984,
+   "views": 1047,
    "pinned": false
   },
   {
@@ -541,7 +409,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-25",
-   "views": 2050,
+   "views": 2205,
    "pinned": true
   },
   {
@@ -552,7 +420,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-25",
-   "views": 1857,
+   "views": 1969,
    "pinned": false
   },
   {
@@ -563,7 +431,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-24",
-   "views": 1839,
+   "views": 2078,
    "pinned": true
   },
   {
@@ -574,7 +442,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-18",
-   "views": 1366,
+   "views": 1429,
    "pinned": false
   },
   {
@@ -585,7 +453,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-16",
-   "views": 4591,
+   "views": 4661,
    "pinned": false
   },
   {
@@ -596,7 +464,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-11-12",
-   "views": 1269,
+   "views": 1318,
    "pinned": false
   },
   {
@@ -607,7 +475,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-12",
-   "views": 522,
+   "views": 525,
    "pinned": false
   },
   {
@@ -618,7 +486,7 @@
    "category": "장학",
    "dept": "admin",
    "date": "2026-11-11",
-   "views": 3102,
+   "views": 3160,
    "pinned": false
   },
   {
@@ -629,7 +497,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-11",
-   "views": 2960,
+   "views": 3018,
    "pinned": false
   },
   {
@@ -640,7 +508,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-10",
-   "views": 1040,
+   "views": 1089,
    "pinned": false
   },
   {
@@ -651,7 +519,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-10",
-   "views": 6040,
+   "views": 6143,
    "pinned": false
   },
   {
@@ -662,7 +530,7 @@
    "category": "일반",
    "dept": "학생지원팀",
    "date": "2026-11-09",
-   "views": 549567,
+   "views": 564991,
    "pinned": true
   },
   {
@@ -673,7 +541,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-09",
-   "views": 1323,
+   "views": 1377,
    "pinned": false
   },
   {
@@ -684,7 +552,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-09",
-   "views": 680,
+   "views": 686,
    "pinned": false
   },
   {
@@ -695,7 +563,7 @@
    "category": "",
    "dept": "미래차부트캠프사업",
    "date": "2026-11-04",
-   "views": 228,
+   "views": 229,
    "pinned": false
   },
   {
@@ -706,7 +574,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-04",
-   "views": 220,
+   "views": 222,
    "pinned": false
   },
   {
@@ -717,7 +585,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-11-03",
-   "views": 1976,
+   "views": 2022,
    "pinned": false
   },
   {
@@ -728,7 +596,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-30",
-   "views": 4176,
+   "views": 4232,
    "pinned": false
   },
   {
@@ -739,7 +607,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-10-30",
-   "views": 3027,
+   "views": 3107,
    "pinned": false
   },
   {
@@ -761,7 +629,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-29",
-   "views": 2118,
+   "views": 2189,
    "pinned": false
   },
   {
@@ -772,7 +640,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-23",
-   "views": 5661,
+   "views": 5866,
    "pinned": true
   },
   {
@@ -783,7 +651,7 @@
    "category": "취업",
    "dept": "전자전기공학부",
    "date": "2026-10-23",
-   "views": 2835,
+   "views": 2908,
    "pinned": false
   },
   {
@@ -794,7 +662,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-22",
-   "views": 504,
+   "views": 506,
    "pinned": false
   },
   {
@@ -805,7 +673,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-22",
-   "views": 317,
+   "views": 321,
    "pinned": false
   },
   {
@@ -816,7 +684,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-10-19",
-   "views": 4057,
+   "views": 4222,
    "pinned": false
   },
   {
@@ -827,7 +695,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-19",
-   "views": 5987,
+   "views": 6074,
    "pinned": false
   },
   {
@@ -838,7 +706,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-16",
-   "views": 9890,
+   "views": 10076,
    "pinned": true
   },
   {
@@ -849,7 +717,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-16",
-   "views": 9641,
+   "views": 9868,
    "pinned": true
   },
   {
@@ -860,7 +728,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-13",
-   "views": 1080,
+   "views": 1083,
    "pinned": false
   },
   {
@@ -871,7 +739,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-12",
-   "views": 1817,
+   "views": 1820,
    "pinned": false
   },
   {
@@ -882,7 +750,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-12",
-   "views": 1863,
+   "views": 1870,
    "pinned": false
   },
   {
@@ -893,7 +761,7 @@
    "category": "",
    "dept": "IT융합연구원",
    "date": "2026-10-07",
-   "views": 313,
+   "views": 315,
    "pinned": false
   },
   {
@@ -904,7 +772,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-09-23",
-   "views": 7247,
+   "views": 7408,
    "pinned": false
   },
   {
@@ -915,7 +783,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-23",
-   "views": 2501,
+   "views": 2508,
    "pinned": false
   },
   {
@@ -926,7 +794,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-09-22",
-   "views": 645,
+   "views": 647,
    "pinned": false
   },
   {
@@ -937,7 +805,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 1944,
+   "views": 1952,
    "pinned": false
   },
   {
@@ -948,7 +816,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 2176,
+   "views": 2207,
    "pinned": false
   },
   {
@@ -959,7 +827,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 1799,
+   "views": 1827,
    "pinned": false
   },
   {
@@ -970,7 +838,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 6431,
+   "views": 6512,
    "pinned": false
   },
   {
@@ -981,7 +849,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-09-16",
-   "views": 3035,
+   "views": 3055,
    "pinned": false
   },
   {
@@ -992,7 +860,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 13551,
+   "views": 13721,
    "pinned": true
   },
   {
@@ -1003,7 +871,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 11855,
+   "views": 12062,
    "pinned": true
   },
   {
@@ -1014,7 +882,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 11331,
+   "views": 11470,
    "pinned": true
   },
   {
@@ -1025,7 +893,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 1570,
+   "views": 1588,
    "pinned": false
   },
   {
@@ -1036,7 +904,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 2808,
+   "views": 2819,
    "pinned": false
   },
   {
@@ -1047,7 +915,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-09-15",
-   "views": 7486,
+   "views": 7654,
    "pinned": false
   },
   {
@@ -1058,7 +926,7 @@
    "category": "취업",
    "dept": "전자전기공학부",
    "date": "2026-09-15",
-   "views": 2350,
+   "views": 2378,
    "pinned": false
   },
   {
@@ -1069,7 +937,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-09-14",
-   "views": 3923,
+   "views": 3939,
    "pinned": false
   },
   {
@@ -1091,7 +959,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-10",
-   "views": 10954,
+   "views": 11123,
    "pinned": true
   },
   {
@@ -1102,7 +970,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-09-10",
-   "views": 1141,
+   "views": 1151,
    "pinned": false
   },
   {
@@ -1113,7 +981,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-09-09",
-   "views": 11232,
+   "views": 11394,
    "pinned": true
   },
   {
@@ -1124,7 +992,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-08",
-   "views": 2166,
+   "views": 2173,
    "pinned": false
   },
   {
@@ -1135,7 +1003,7 @@
    "category": "취업",
    "dept": "전자전기공학부",
    "date": "2026-09-08",
-   "views": 3402,
+   "views": 3439,
    "pinned": false
   },
   {
@@ -1146,7 +1014,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-09-08",
-   "views": 3161,
+   "views": 3185,
    "pinned": false
   },
   {
@@ -1157,7 +1025,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-08",
-   "views": 1427,
+   "views": 1435,
    "pinned": false
   },
   {
@@ -1190,7 +1058,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-09-07",
-   "views": 4904,
+   "views": 4936,
    "pinned": false
   },
   {
@@ -1201,7 +1069,7 @@
    "category": "",
    "dept": "IT융합연구원",
    "date": "2026-09-04",
-   "views": 1199,
+   "views": 1201,
    "pinned": false
   },
   {
@@ -1223,7 +1091,7 @@
    "category": "학사",
    "dept": "ice",
    "date": "2026-08-27",
-   "views": 3247,
+   "views": 3267,
    "pinned": false
   },
   {
@@ -1234,7 +1102,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-08-24",
-   "views": 765,
+   "views": 767,
    "pinned": false
   },
   {
@@ -1267,7 +1135,7 @@
    "category": "채용/모집",
    "dept": "ice",
    "date": "2026-08-18",
-   "views": 9580,
+   "views": 9619,
    "pinned": false
   },
   {
@@ -1289,7 +1157,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-08-14",
-   "views": 3467,
+   "views": 3482,
    "pinned": false
   },
   {
@@ -1300,7 +1168,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-08-14",
-   "views": 785,
+   "views": 789,
    "pinned": false
   },
   {
@@ -1311,7 +1179,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-08-13",
-   "views": 464,
+   "views": 466,
    "pinned": false
   },
   {
@@ -1322,7 +1190,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-08-12",
-   "views": 636,
+   "views": 638,
    "pinned": false
   },
   {
@@ -1333,7 +1201,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-08-11",
-   "views": 3485,
+   "views": 3489,
    "pinned": false
   },
   {
@@ -1355,7 +1223,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-07-20",
-   "views": 2227,
+   "views": 2231,
    "pinned": false
   },
   {
@@ -1377,7 +1245,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-07-02",
-   "views": 1121,
+   "views": 1123,
    "pinned": false
   },
   {
@@ -1388,7 +1256,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-06-02",
-   "views": 4726,
+   "views": 4754,
    "pinned": false
   },
   {
@@ -1399,7 +1267,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-29",
-   "views": 2623,
+   "views": 2643,
    "pinned": false
   },
   {
@@ -1410,7 +1278,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-22",
-   "views": 3578,
+   "views": 3594,
    "pinned": false
   },
   {
@@ -1421,7 +1289,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-05-21",
-   "views": 1719,
+   "views": 1723,
    "pinned": false
   },
   {
@@ -1432,7 +1300,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-05-21",
-   "views": 511,
+   "views": 513,
    "pinned": false
   },
   {
@@ -1443,7 +1311,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-05-15",
-   "views": 878,
+   "views": 879,
    "pinned": false
   },
   {
@@ -1454,7 +1322,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-05-13",
-   "views": 1009,
+   "views": 1012,
    "pinned": false
   },
   {
@@ -1476,7 +1344,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-04",
-   "views": 4045,
+   "views": 4057,
    "pinned": false
   },
   {
@@ -1487,7 +1355,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-04-09",
-   "views": 5641,
+   "views": 5653,
    "pinned": false
   },
   {
@@ -1498,7 +1366,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-04-07",
-   "views": 11041,
+   "views": 11068,
    "pinned": false
   },
   {
@@ -1509,7 +1377,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-04-01",
-   "views": 4886,
+   "views": 4897,
    "pinned": false
   },
   {
@@ -1520,7 +1388,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-03-30",
-   "views": 7032,
+   "views": 7048,
    "pinned": false
   },
   {
@@ -1531,7 +1399,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-03-19",
-   "views": 3246,
+   "views": 3249,
    "pinned": false
   },
   {
@@ -1542,7 +1410,7 @@
    "category": "채용/모집",
    "dept": "ice",
    "date": "2026-03-19",
-   "views": 3226,
+   "views": 3230,
    "pinned": false
   },
   {
@@ -1553,7 +1421,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-03-04",
-   "views": 3439,
+   "views": 3455,
    "pinned": false
   },
   {
@@ -1564,7 +1432,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-02-27",
-   "views": 2561,
+   "views": 2569,
    "pinned": false
   },
   {
@@ -1575,7 +1443,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-02-27",
-   "views": 1987,
+   "views": 1991,
    "pinned": false
   },
   {
@@ -1586,7 +1454,7 @@
    "category": "채용/모집",
    "dept": "ice",
    "date": "2026-02-23",
-   "views": 7613,
+   "views": 7614,
    "pinned": false
   },
   {
@@ -1608,7 +1476,7 @@
    "category": "일반",
    "dept": "ice",
    "date": "2026-02-05",
-   "views": 5380,
+   "views": 5384,
    "pinned": false
   }
  ]
