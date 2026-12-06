@@ -1,269 +1,7 @@
 {
- "updated": "2026-12-06 23:04",
+ "updated": "2026-12-07 07:08",
  "source_ok": true,
  "items": [
-  {
-   "id": "368676",
-   "title": "2026년 대국민 경륜·경정 건전화 공모전",
-   "organizer": "국민체육진흥공단",
-   "url": "https://linkareer.com/activity/368676",
-   "categories": [
-    "디자인/순수미술/공예",
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "368577",
-   "title": "한국건강증진개발원 X 한국해양교통안전공단 음주폐해예방 공동캠페인",
-   "organizer": "한국건강증진개발원 X 한국해양교통안전공단",
-   "url": "https://linkareer.com/activity/368577",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "368354",
-   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-   "organizer": "KISTI 한국과학기술정보연구원",
-   "url": "https://linkareer.com/activity/368354",
-   "categories": [
-    "기획/아이디어",
-    "과학/공학"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "368061",
-   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
-   "organizer": "서울사이버대학교",
-   "url": "https://linkareer.com/activity/368061",
-   "categories": [
-    "사진/영상/UCC",
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "367829",
-   "title": "[외로움없는서울X알라딘] 책읽는 기쁨 서로를 위로하는 독서 기록",
-   "organizer": "알라딘",
-   "url": "https://linkareer.com/activity/367829",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "367204",
-   "title": "식품진흥원 영문 명칭 대국민 공모전",
-   "organizer": "한국식품산업클러스터진흥원",
-   "url": "https://linkareer.com/activity/367204",
-   "categories": [
-    "기획/아이디어",
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "367086",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "organizer": "한국수자원공사",
-   "url": "https://linkareer.com/activity/367086",
-   "categories": [
-    "과학/공학"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "366888",
-   "title": "[한전KPS] AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "organizer": "한전KPS",
-   "url": "https://linkareer.com/activity/366888",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "366569",
-   "title": "[서민금융진흥원] 제4회 서민금융진흥원 숏폼 영상제",
-   "organizer": "서민금융진흥원",
-   "url": "https://linkareer.com/activity/366569",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "366231",
-   "title": "2027 레벨업 공모전",
-   "organizer": "RESSO",
-   "url": "https://linkareer.com/activity/366231",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "365528",
-   "title": "유니스터디 '제1회 대학생활 신춘문예' 공모전",
-   "organizer": "메가스터디교육",
-   "url": "https://linkareer.com/activity/365528",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "365363",
-   "title": "[넥슨] 애드(AD)립 공모전",
-   "organizer": "넥슨",
-   "url": "https://linkareer.com/activity/365363",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "365093",
-   "title": "2026 경남 3D 웹툰 배경 활용 사례 공모전",
-   "organizer": "경상남도·경남문화예술진흥원 / 경상남도·경남문화예술진흥원·알리",
-   "url": "https://linkareer.com/activity/365093",
-   "categories": [
-    "캐릭터/만화/게임"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "365055",
-   "title": "[메가스터디교육] 유니스터디 '제1회 대학생활 신춘문예' 공모전 개최",
-   "organizer": "메가스터디교육(주)",
-   "url": "https://linkareer.com/activity/365055",
-   "categories": [
-    "기획/아이디어",
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "364627",
-   "title": "2026년 대국민 경륜·경정 건전화 공모전",
-   "organizer": "인투인미디어",
-   "url": "https://linkareer.com/activity/364627",
-   "categories": [
-    "사진/영상/UCC",
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "362669",
-   "title": "2026 피부건설 Skin Cons 글로벌 패키지 디자인 공모전",
-   "organizer": "주식회사 유엠코스메틱",
-   "url": "https://linkareer.com/activity/362669",
-   "categories": [
-    "디자인/순수미술/공예",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "360521",
-   "title": "The 6th NN Arts 전국 입시생 성악 콩쿠르",
-   "organizer": "엔엔아츠(NN Arts)",
-   "url": "https://linkareer.com/activity/360521",
-   "categories": [
-    "예체능/패션"
-   ],
-   "targets": [
-    "청소년",
-    "대학생"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
-  {
-   "id": "343281",
-   "title": "제5회 밤섬 마라톤",
-   "organizer": "(사)대한생활체육연맹",
-   "url": "https://linkareer.com/activity/343281",
-   "categories": [
-    "전시/페스티벌",
-    "예체능/패션"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-06",
-   "close_at": 1796569199999
-  },
   {
    "id": "367303",
    "title": "지역사회 문제해결 아이디어 경진대회",
@@ -620,6 +358,20 @@
    "title": "「시흥 RE100, 빛나는 한컷」시화방조제 자전거길 디자인 태양광 사진공모전",
    "organizer": "시흥시",
    "url": "https://linkareer.com/activity/365364",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-08",
+   "close_at": 1796741999999
+  },
+  {
+   "id": "347593",
+   "title": "2026 경기도한의사회 한의약 컨텐츠 공모전",
+   "organizer": "경기도한의사회",
+   "url": "https://linkareer.com/activity/347593",
    "categories": [
     "사진/영상/UCC"
    ],
@@ -1950,6 +1702,20 @@
    "close_at": 1797605999999
   },
   {
+   "id": "347546",
+   "title": "2026 경기도한의사회 한의약 컨텐츠 공모전",
+   "organizer": "경기도한의사회",
+   "url": "https://linkareer.com/activity/347546",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-18",
+   "close_at": 1797605999999
+  },
+  {
    "id": "369275",
    "title": "장편영화 <너의 뒤에서> 주연 배우 모집",
    "organizer": "모쿠슈라",
@@ -2122,6 +1888,21 @@
    ],
    "deadline": "2026-12-20",
    "close_at": 1797778799999
+  },
+  {
+   "id": "369171",
+   "title": "2026 LangChain Personal Agent Hackathon",
+   "organizer": "(주)인공지능팩토리",
+   "url": "https://linkareer.com/activity/369171",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-21",
+   "close_at": 1797865199999
   },
   {
    "id": "367813",
@@ -3167,6 +2948,20 @@
    ],
    "deadline": "2027-01-04",
    "close_at": 1799074799999
+  },
+  {
+   "id": "367286",
+   "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+   "organizer": "뉴테이크",
+   "url": "https://linkareer.com/activity/367286",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-05",
+   "close_at": 1799161199999
   },
   {
    "id": "366459",
