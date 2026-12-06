@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 16:42",
+ "updated": "2026-12-07 02:57",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -741,79 +741,6 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-12 20:23",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-366567",
-   "source": "linkareer",
-   "company": "엘앤에프",
-   "title": "[엘앤에프] 생산기술원(설비개발) 신입/경력사원 채용",
-   "url": "https://linkareer.com/activity/366567",
-   "apply_url": "https://www.landf.co.kr/",
-   "start": "2026-11-24",
-   "end": "2026-12-06",
-   "fields": [
-    "생산/공정관리",
-    "기계설계/CAD"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [
-    "생산/공정관리",
-    "생산기술",
-    "설비"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "졸업자 대상",
-   "evidence": "[지원 자격] · 학력 : 대졸(4년제) 학사 이상 · 전공 : 기계공학 계열 학과 · 경력",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-24 22:50",
-   "also": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/366291"
-    }
-   ]
-  },
-  {
-   "general": false,
-   "id": "jss-107202",
-   "source": "jasoseol",
-   "company": "화신",
-   "title": "2026 하반기 신입(채용연계형인턴) & 경력 채용",
-   "url": "https://jasoseol.com/recruit/107202",
-   "apply_url": "https://hwashin.ninehire.site/",
-   "start": "2026-11-16",
-   "end": "2026-12-06",
-   "fields": [
-    "국내외 마케팅 (채용연계형 인턴)",
-    "생산기술 (채용연계형 인턴)",
-    "품질관리 (채용연계형 인턴)",
-    "설비보전 (채용연계형 인턴)",
-    "안전보건 (채용연계형 인턴)"
-   ],
-   "auto": "기타 자동차",
-   "areas": [
-    "auto",
-    "prod"
-   ],
-   "jobs": [
-    "생산기술",
-    "설비",
-    "품질"
-   ],
-   "intern_type": "",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "별도, 군필 기준 “AB 자격 : 졸업자 또는 '27년 2월 졸업예정자), 또는 면제자, 해외여행에 결격사유",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-11-17 04:39",
    "also": []
   },
   {
