@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 12:54",
+ "updated": "2026-12-07 23:22",
  "source_ok": true,
  "items": [
   {
@@ -1399,6 +1399,20 @@
    "close_at": 1797260399999
   },
   {
+   "id": "369547",
+   "title": "해양안전 마일리지앱 서비스기획 공모전",
+   "organizer": "해양수산부",
+   "url": "https://linkareer.com/activity/369547",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-15",
+   "close_at": 1797346799999
+  },
+  {
    "id": "368673",
    "title": "2026 통일미래준비사업 통일공감 창작노래 공모전",
    "organizer": "한국융합예술심리학회",
@@ -1933,6 +1947,21 @@
    "close_at": 1797865199999
   },
   {
+   "id": "369682",
+   "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
+   "organizer": "전남대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/369682",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-22",
+   "close_at": 1797951599999
+  },
+  {
    "id": "367813",
    "title": "CICA 미술관 국제전 “Nature 202CICA 미술관 국제전 “Nature 2027” 공모7” 공모",
    "organizer": "CICA 미술관",
@@ -2034,6 +2063,20 @@
    "close_at": 1798037999999
   },
   {
+   "id": "369474",
+   "title": "2026 지역 중소기업 숏폼 영상 공모전",
+   "organizer": "중소벤처기업부",
+   "url": "https://linkareer.com/activity/369474",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-24",
+   "close_at": 1798124399999
+  },
+  {
    "id": "365700",
    "title": "제 3회 스마트그리드 아이디어 공모전",
    "organizer": "한국스마트그리드협회",
@@ -2047,6 +2090,34 @@
    ],
    "deadline": "2026-12-24",
    "close_at": 1798124399999
+  },
+  {
+   "id": "369478",
+   "title": "짧게 찍고 길게 남기자! YCU 숏폼 공모전",
+   "organizer": "영진사이버대학교",
+   "url": "https://linkareer.com/activity/369478",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-25",
+   "close_at": 1798210799999
+  },
+  {
+   "id": "369421",
+   "title": "짧게 찍고 길게 남기자! YCU 숏폼 공모전",
+   "organizer": "영진사이버대학교",
+   "url": "https://linkareer.com/activity/369421",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-25",
+   "close_at": 1798210799999
   },
   {
    "id": "369085",
@@ -2077,6 +2148,49 @@
    ],
    "deadline": "2026-12-25",
    "close_at": 1798210799999
+  },
+  {
+   "id": "369622",
+   "title": "제2회 모두의 보스 온라인 가요제",
+   "organizer": "모두의 보스",
+   "url": "https://linkareer.com/activity/369622",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-26",
+   "close_at": 1798297199999
+  },
+  {
+   "id": "369548",
+   "title": "2026 자뎅 까페모리 숏폼 공모전",
+   "organizer": "쟈뎅",
+   "url": "https://linkareer.com/activity/369548",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
+  },
+  {
+   "id": "369499",
+   "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전 (대상 아이폰 듀오·총 33명 시상)",
+   "organizer": "주식회사 쟈뎅",
+   "url": "https://linkareer.com/activity/369499",
+   "categories": [
+    "기획/아이디어",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
   },
   {
    "id": "367190",
@@ -2250,6 +2364,21 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "369625",
+   "title": "통합 진에어 항공기 디자인 & 음원 공모전",
+   "organizer": "진에어",
+   "url": "https://linkareer.com/activity/369625",
+   "categories": [
+    "사진/영상/UCC",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "369278",
@@ -2628,6 +2757,21 @@
    "close_at": 1798729199999
   },
   {
+   "id": "366316",
+   "title": "'울산항 해상 벙커링 솔루션' 아이디어 공모전 개최",
+   "organizer": "울산항만공사",
+   "url": "https://linkareer.com/activity/366316",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
    "id": "366104",
    "title": "2026 비웨이브 엔터테인먼트 오디션",
    "organizer": "비웨이브 엔터테인먼트",
@@ -2976,6 +3120,21 @@
    ],
    "deadline": "2027-01-04",
    "close_at": 1799074799999
+  },
+  {
+   "id": "367347",
+   "title": "[Newtake x AI-Kive] 뉴테이크 AI 영상 공모전 ― NEW TAKE ON AI",
+   "organizer": "(주)스튜디오프리윌루전",
+   "url": "https://linkareer.com/activity/367347",
+   "categories": [
+    "광고/마케팅",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-05",
+   "close_at": 1799161199999
   },
   {
    "id": "367286",
