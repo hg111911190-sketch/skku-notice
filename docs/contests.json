@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:08",
+ "updated": "2026-12-07 12:54",
  "source_ok": true,
  "items": [
   {
@@ -454,6 +454,20 @@
    ],
    "deadline": "2026-12-09",
    "close_at": 1796828399999
+  },
+  {
+   "id": "369394",
+   "title": "2026 대한민국 청년정책 어워즈",
+   "organizer": "대한민국 청년정책 어워즈 추진위원회",
+   "url": "https://linkareer.com/activity/369394",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-10",
+   "close_at": 1796914799999
   },
   {
    "id": "368656",
@@ -1556,6 +1570,20 @@
    ],
    "deadline": "2026-12-17",
    "close_at": 1797519599999
+  },
+  {
+   "id": "369403",
+   "title": "2026 경기도한의사회 한의약 컨텐츠 공모전",
+   "organizer": "경기도한의사회",
+   "url": "https://linkareer.com/activity/369403",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-18",
+   "close_at": 1797605999999
   },
   {
    "id": "369283",
