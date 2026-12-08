@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 22:39",
+ "updated": "2026-12-08 13:26",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -93,34 +93,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-30 09:23",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-348881",
-   "source": "linkareer",
-   "company": "도루코",
-   "title": "[도루코] (상시) 품질보증 채용전환형 인턴/경력사원 상시채용",
-   "url": "https://linkareer.com/activity/348881",
-   "apply_url": "https://www.dorco.co.kr/kor/main/",
-   "start": "2026-09-08",
-   "end": "2026-12-07",
-   "fields": [
-    "품질관리(QC/QA)"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질관리(QC/QA)",
-    "품질"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-01 13:38",
    "also": []
   },
   {
@@ -748,32 +720,34 @@
   },
   {
    "general": false,
-   "id": "lk-365379",
+   "id": "lk-369638",
    "source": "linkareer",
-   "company": "SK가스",
-   "title": "[SK가스] 2027년 상반기 SK가스 기술엔지니어(설비기술) 채용연계형 인턴 모집",
-   "url": "https://linkareer.com/activity/365379",
-   "apply_url": "https://skgas.co.kr/main/index.html",
-   "start": "2026-11-17",
-   "end": "2026-12-07",
+   "company": "고레로보틱스 주식회사",
+   "title": "2027 동계 체험형 개발 인턴 채용",
+   "url": "https://linkareer.com/activity/369638",
+   "apply_url": "https://golerobotics.com/",
+   "start": "2026-12-07",
+   "end": "2027-03-07",
    "fields": [
-    "생산직/조립/가공",
-    "화학/에너지/환경"
+    "전체",
+    "기계/자동차/조선",
+    "전기/전자/반도체",
+    "기계설계/CAD"
    ],
    "auto": "",
    "areas": [
-    "prod"
+    "hw"
    ],
    "jobs": [
-    "설비"
+    "전기/전자/반도체"
    ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "· 4년제 정규 대학(원) 이상 (기 졸업 또는 '27년 2월 졸업 예정) · '27년 1~3월 중 8주간",
-   "basis": "본문",
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "OCR",
    "source_name": "링커리어",
-   "first_seen": "2026-11-18 20:51",
+   "first_seen": "2026-12-08 13:26",
    "also": []
   },
   {
