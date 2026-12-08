@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 13:26",
+ "updated": "2026-12-09 03:38",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -93,34 +93,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-30 09:23",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "jss-107412",
-   "source": "jasoseol",
-   "company": "hy(한국야쿠르트)",
-   "title": "2027년 상반기 채용연계형 인턴채용",
-   "url": "https://jasoseol.com/recruit/107412",
-   "apply_url": "https://recruit.incruit.com/hyrecruit",
-   "start": "2026-11-30",
-   "end": "2026-12-08",
-   "fields": [
-    "영업 관리",
-    "생산 관리"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [],
-   "intern_type": "",
-   "status": "check",
-   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
-   "evidence": "통지원자격 - 4년제대학교(대학원) 기졸업자 및 졸업 예정자(졸업 이수학점 충족자에 한함) - 해외여행에 결",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-12-01 17:16",
    "also": []
   },
   {
