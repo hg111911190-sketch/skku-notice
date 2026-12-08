@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 12:53",
+ "updated": "2026-12-08 23:59",
  "source_ok": true,
  "items": [
   {
@@ -801,6 +801,20 @@
    "close_at": 1797119999999
   },
   {
+   "id": "369880",
+   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지",
+   "organizer": "크리에이터클럽",
+   "url": "https://linkareer.com/activity/369880",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
+  },
+  {
    "id": "369713",
    "title": "너의 곁에 세븐일레븐 사진공모전",
    "organizer": "코리아세븐",
@@ -1436,6 +1450,21 @@
    ],
    "deadline": "2026-12-17",
    "close_at": 1797519599999
+  },
+  {
+   "id": "369864",
+   "title": "[우리밀당지도] 국산밀 맛집을 찾아라!",
+   "organizer": "한국농수산식품유통공사",
+   "url": "https://linkareer.com/activity/369864",
+   "categories": [
+    "기타",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-18",
+   "close_at": 1797605999999
   },
   {
    "id": "369403",
@@ -2131,6 +2160,20 @@
    "close_at": 1798383599999
   },
   {
+   "id": "369897",
+   "title": "[원광대학교 앵커사업단] 곤충요리 숏폼 공모전",
+   "organizer": "원광대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/369897",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-28",
+   "close_at": 1798469999999
+  },
+  {
    "id": "368655",
    "title": "대구 평화시장 닭똥집명물거리 SNS 숏폼 공모전",
    "organizer": "디즈마케팅",
@@ -2216,6 +2259,20 @@
    ],
    "deadline": "2026-12-29",
    "close_at": 1798556399999
+  },
+  {
+   "id": "369904",
+   "title": "2026년 디지털새싹 수기 공모전",
+   "organizer": "한국과학창의재단",
+   "url": "https://linkareer.com/activity/369904",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-30",
+   "close_at": 1798642799999
   },
   {
    "id": "367088",
@@ -2974,6 +3031,20 @@
    "close_at": 1798901999999
   },
   {
+   "id": "369866",
+   "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
+   "organizer": "모두출판",
+   "url": "https://linkareer.com/activity/369866",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-04",
+   "close_at": 1799074799999
+  },
+  {
    "id": "368834",
    "title": "2027년 부동산경매 낙찰가 맞추기 전국경연대회",
    "organizer": "태인경매",
@@ -3439,6 +3510,20 @@
    ],
    "deadline": "2027-01-24",
    "close_at": 1800802799999
+  },
+  {
+   "id": "369910",
+   "title": "전국건축작품자랑 공모전 2026-2027",
+   "organizer": "전건작 / 출판사 감도",
+   "url": "https://linkareer.com/activity/369910",
+   "categories": [
+    "건축/건설/인테리어"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-26",
+   "close_at": 1800975599999
   },
   {
    "id": "366578",
