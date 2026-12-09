@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 14:52",
+ "updated": "2026-12-10 06:13",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -63,6 +63,35 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-12-04 13:26",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370297",
+   "source": "linkareer",
+   "company": "LG전자",
+   "title": "[LG전자] [생산기술원] 체험형 HR 인턴 모집",
+   "url": "https://linkareer.com/activity/370297",
+   "apply_url": "https://www.lge.co.kr/home",
+   "start": "2026-12-07",
+   "end": "2026-12-16",
+   "fields": [
+    "인사/채용/노무"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "생산기술"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "ok",
+   "reason": "재학생 지원 가능",
+   "evidence": "능하신 분께서 지원 바랍니다. [담당업무] 대학생의 새로운 시선으로 생산기술원의 채용 브랜딩 콘텐츠",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-10 06:13",
    "also": []
   },
   {
@@ -394,6 +423,39 @@
    "basis": "본문",
    "source_name": "자소설닷컴",
    "first_seen": "2026-12-02 11:50",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370291",
+   "source": "linkareer",
+   "company": "엘지마그나이파워트레인",
+   "title": "[엘지마그나이파워트레인] 채용비연계형 인턴사원 모집 (R&D_모터 전자기설계)",
+   "url": "https://linkareer.com/activity/370291",
+   "apply_url": "https://lgmagna.com/",
+   "start": "2026-12-09",
+   "end": "2026-12-20",
+   "fields": [
+    "기계/자동차/조선",
+    "전기/전자/반도체"
+   ],
+   "auto": "기타 자동차",
+   "areas": [
+    "auto",
+    "hw"
+   ],
+   "jobs": [
+    "전기/전자/반도체",
+    "전자",
+    "모터"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-10 06:13",
    "also": []
   },
   {

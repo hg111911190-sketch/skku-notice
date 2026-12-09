@@ -200,6 +200,18 @@
     "https://media-cdn.linkareer.com/se2editor/image/1008205",
     "https://media-cdn.linkareer.com/se2editor/image/1008204"
    ]
+  },
+  "lk-370297": {
+   "text": "[LG전자] [생산기술원] 체험형 HR 인턴 모집 \n [지원대상] \n 본 전형은 채용비연계형 인턴으로 정규직 전환과 관련 없는 '체험형 인턴십' 전형입니다. \n 4년제 대학의 학부 3학년 (4학년 진학 전) 대상으로만 모집 진행하며, HR 업무 관심 있는 분들은 지원 가능합니다. (전공 무관) \n 채용 확정 이후 즉시 출근이 가능하신 분께서 지원 바랍니다. \n [담당업무] \n 대학생의 새로운 시선으로 생산기술원의 채용 브랜딩 콘텐츠와 채용 행사를 직접 기획하고 운영해요. \n 우수인재 발굴부터 입사까지 실제 채용 프로세스에 참여하며 현업 구성원, 지원자 등 다양한 사람들과 소통해요. \n 생성형 AI를 활용해 채용 업무를 새로운 관점에서 살펴보고, 실제 업무에 적용할 수 있는 아이디어를 구체화해요. \n [ 접수기간 ] \n 12월 07일 ~ 12월 16일 \n [채용공고]",
+   "imgs": [
+    "https://media-cdn.linkareer.com/se2editor/image/1009116"
+   ]
+  },
+  "lk-370291": {
+   "text": "[엘지마그나이파워트레인] 채용비연계형 인턴사원 모집 (R&D_모터 전자기설계) \n [담당업무] \n - xEV 구동모터(Traction Motor) 전자기 설계 및 개발 업무 지원 \n - 모터 주요 구성요소(Rotor, Stator, Winding, Magnet)의 구조 및 설계 특성 분석 \n - FEM 기반 모터 성능(Torque, Power, Efficiency 등) 해석 및 결과 분석 지원 \n - 모터 설계변수에 따른 성능 변화 분석 및 설계 개선 업무 지원 \n - 모터 시제품(Prototype) 시험 데이터 분석 지원 \n [접수기간] \n 12월 09일 ~ 12월 20일 \n [채용공고]",
+   "imgs": [
+    "https://media-cdn.linkareer.com/se2editor/image/1009096"
+   ]
   }
  },
  "notified": {
@@ -225,7 +237,9 @@
   "lk-369149": "check",
   "lk-369674": "check",
   "lk-369638": "check",
-  "lk-370162": "check"
+  "lk-370162": "check",
+  "lk-370297": "ok",
+  "lk-370291": "check"
  },
  "reminded": {},
  "announced": true
