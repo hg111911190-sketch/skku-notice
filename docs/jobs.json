@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 03:38",
+ "updated": "2026-12-09 14:52",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -193,6 +193,35 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370162",
+   "source": "linkareer",
+   "company": "코오롱생명과학",
+   "title": "[코오롱생명과학] 충주공장 의약생산(API) 직무 채용",
+   "url": "https://linkareer.com/activity/370162",
+   "apply_url": "https://www.kolonls.co.kr/main",
+   "start": "2026-12-08",
+   "end": "2026-12-13",
+   "fields": [
+    "생산/공정관리"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "생산/공정관리"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "고등학교, 전문대 졸업자 - 인턴의 경우 전문대 졸업 예정자 - 4조 3교대 근무 가능자 ※ 4조 3교대",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-09 14:52",
    "also": []
   },
   {
@@ -688,6 +717,34 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-12 20:23",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370054",
+   "source": "linkareer",
+   "company": "지디케이화장품",
+   "title": "[지디케이화장품] 품질보증팀 - 인턴 채용",
+   "url": "https://linkareer.com/activity/370054",
+   "apply_url": "",
+   "start": "2026-12-01",
+   "end": "2027-03-01",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)",
+    "품질"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-09 14:52",
    "also": []
   },
   {
