@@ -1,166 +1,7 @@
 {
- "updated": "2026-12-08 23:59",
+ "updated": "2026-12-09 10:09",
  "source_ok": true,
  "items": [
-  {
-   "id": "369045",
-   "title": "이것도 부산제품이야 시민참여 공모",
-   "organizer": "부산광역시",
-   "url": "https://linkareer.com/activity/369045",
-   "categories": [
-    "기타",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "368833",
-   "title": "[조달청] 2026년 3차 혁신제품 스카우터 데모데이 국민평가단(대면) 모집",
-   "organizer": "조달청",
-   "url": "https://linkareer.com/activity/368833",
-   "categories": [
-    "기타"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "368391",
-   "title": "[전북연구원] 2026 전북특별자치도 도민정책 아이디어 공모전",
-   "organizer": "전북연구원",
-   "url": "https://linkareer.com/activity/368391",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "367580",
-   "title": "[2026서울한국춤페스티벌]  무신사 상품권부터 배달의민족 상품권까지! 다양한 상품이 가득한 숏폼 공모전 개최",
-   "organizer": "(주)예술숲",
-   "url": "https://linkareer.com/activity/367580",
-   "categories": [
-    "사진/영상/UCC",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "367368",
-   "title": "[스팟워크] SPOT PITCH 2026 – 한 장으로 승부하는 홍보 기획안 공모전",
-   "organizer": "주식회사 밸류아이콘",
-   "url": "https://linkareer.com/activity/367368",
-   "categories": [
-    "기획/아이디어",
-    "광고/마케팅"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "367083",
-   "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
-   "organizer": "삼색이수상권상인 협동조합",
-   "url": "https://linkareer.com/activity/367083",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "365606",
-   "title": "종근당 깨노니 가요제",
-   "organizer": "종근당",
-   "url": "https://linkareer.com/activity/365606",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "365526",
-   "title": "「시흥 RE100, 빛나는 한컷」시화방조제 자전거길 디자인 태양광 사진공모전",
-   "organizer": "시흥시",
-   "url": "https://linkareer.com/activity/365526",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "365431",
-   "title": "[종근당] 깨노니 CM송 가요제",
-   "organizer": "종근당",
-   "url": "https://linkareer.com/activity/365431",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "365364",
-   "title": "「시흥 RE100, 빛나는 한컷」시화방조제 자전거길 디자인 태양광 사진공모전",
-   "organizer": "시흥시",
-   "url": "https://linkareer.com/activity/365364",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
-  {
-   "id": "347593",
-   "title": "2026 경기도한의사회 한의약 컨텐츠 공모전",
-   "organizer": "경기도한의사회",
-   "url": "https://linkareer.com/activity/347593",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-08",
-   "close_at": 1796741999999
-  },
   {
    "id": "369279",
    "title": "DG Festival",
@@ -535,6 +376,21 @@
    ],
    "targets": [
     "대상 제한 없음"
+   ],
+   "deadline": "2026-12-11",
+   "close_at": 1797001199999
+  },
+  {
+   "id": "367809",
+   "title": "2026년 제30회 KVMD 한국비주얼머천다이징협회 디자인 공모전",
+   "organizer": "사단법인 한국비주얼머천다이징협회",
+   "url": "https://linkareer.com/activity/367809",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
    ],
    "deadline": "2026-12-11",
    "close_at": 1797001199999
@@ -3201,6 +3057,21 @@
    ],
    "deadline": "2027-01-07",
    "close_at": 1799333999999
+  },
+  {
+   "id": "369646",
+   "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+   "organizer": "아도바 주식회사",
+   "url": "https://linkareer.com/activity/369646",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
   },
   {
    "id": "366624",
