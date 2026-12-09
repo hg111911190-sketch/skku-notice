@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 10:09",
+ "updated": "2026-12-09 22:51",
  "source_ok": true,
  "items": [
   {
@@ -657,10 +657,38 @@
    "close_at": 1797119999999
   },
   {
-   "id": "369880",
-   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지",
-   "organizer": "크리에이터클럽",
-   "url": "https://linkareer.com/activity/369880",
+   "id": "370299",
+   "title": "[EVENT] 2026 경기콘텐츠진흥원 기관광고 영상 응원 이벤트",
+   "organizer": "경기콘텐츠진흥원",
+   "url": "https://linkareer.com/activity/370299",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
+  },
+  {
+   "id": "370126",
+   "title": "2026년 전남광주통합특별시 아름다운 특별시 숲 사진 공모전",
+   "organizer": "(사)숲속의 전남광주",
+   "url": "https://linkareer.com/activity/370126",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
+  },
+  {
+   "id": "370092",
+   "title": "[아모레퍼시픽] 비레디 언박싱 클럽 1기 모집",
+   "organizer": "아모레퍼시픽",
+   "url": "https://linkareer.com/activity/370092",
    "categories": [
     "사진/영상/UCC"
    ],
@@ -915,6 +943,21 @@
    ],
    "deadline": "2026-12-13",
    "close_at": 1797173999999
+  },
+  {
+   "id": "370292",
+   "title": "뮤즈월드음악 전국장학콩쿠르",
+   "organizer": "뮤즈월드음악",
+   "url": "https://linkareer.com/activity/370292",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-14",
+   "close_at": 1797260399999
   },
   {
    "id": "369704",
@@ -1237,6 +1280,34 @@
    "close_at": 1797346799999
   },
   {
+   "id": "370231",
+   "title": "2026 안성 아트굿즈 공모전",
+   "organizer": "안성시",
+   "url": "https://linkareer.com/activity/370231",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-16",
+   "close_at": 1797433199999
+  },
+  {
+   "id": "370216",
+   "title": "2026 안성 아트굿즈 공모전",
+   "organizer": "안성시",
+   "url": "https://linkareer.com/activity/370216",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-16",
+   "close_at": 1797433199999
+  },
+  {
    "id": "369280",
    "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
    "organizer": "수원시청소년청년재단",
@@ -1278,6 +1349,21 @@
    ],
    "deadline": "2026-12-16",
    "close_at": 1797433199999
+  },
+  {
+   "id": "370296",
+   "title": "HAIRSTRO 숏폼 챌린지 공모전",
+   "organizer": "한국테라케어",
+   "url": "https://linkareer.com/activity/370296",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-17",
+   "close_at": 1797519599999
   },
   {
    "id": "365510",
@@ -1493,6 +1579,36 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "370280",
+   "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+   "organizer": "교육부",
+   "url": "https://linkareer.com/activity/370280",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
+  },
+  {
+   "id": "370243",
+   "title": "[내셔널지오그래픽 어패럴] 신학기 백팩 고등학생 숏폼 공모전",
+   "organizer": "더네이쳐홀딩스",
+   "url": "https://linkareer.com/activity/370243",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "369275",
@@ -1755,6 +1871,20 @@
    ],
    "deadline": "2026-12-22",
    "close_at": 1797951599999
+  },
+  {
+   "id": "370298",
+   "title": "글링 캐릭터챗 시나리오 공모전",
+   "organizer": "글링",
+   "url": "https://linkareer.com/activity/370298",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
   },
   {
    "id": "369274",
@@ -2102,6 +2232,34 @@
    "close_at": 1798469999999
   },
   {
+   "id": "370288",
+   "title": "‘코로나 피해 소상공인 특별채무조정 프로그램’ 명칭 공모전",
+   "organizer": "캠코(한국자산관리공사)",
+   "url": "https://linkareer.com/activity/370288",
+   "categories": [
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-29",
+   "close_at": 1798556399999
+  },
+  {
+   "id": "370186",
+   "title": "소상공인 지식배움터 신규 수강생을 찾아라 이벤트",
+   "organizer": "소상공인 지식배움터",
+   "url": "https://linkareer.com/activity/370186",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-29",
+   "close_at": 1798556399999
+  },
+  {
    "id": "368502",
    "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
    "organizer": "한국벤처투자",
@@ -2158,6 +2316,35 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "370293",
+   "title": "2027 빈국제음악콩쿠르",
+   "organizer": "소리아트공연기획",
+   "url": "https://linkareer.com/activity/370293",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "370102",
+   "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
+   "organizer": "봄날엔",
+   "url": "https://linkareer.com/activity/370102",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "369708",
@@ -2871,6 +3058,21 @@
    "close_at": 1798729199999
   },
   {
+   "id": "370190",
+   "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+   "organizer": "한국기술교육대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/370190",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-02",
+   "close_at": 1798901999999
+  },
+  {
    "id": "369260",
    "title": "ZENprep Global AI Marketing Challenge",
    "organizer": "Zentryx",
@@ -3425,6 +3627,21 @@
    "close_at": 1801321199999
   },
   {
+   "id": "369880",
+   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지 - 매주 최대 20명 상품권 증정!",
+   "organizer": "크리에이터클럽",
+   "url": "https://linkareer.com/activity/369880",
+   "categories": [
+    "디자인/순수미술/공예",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
    "id": "369284",
    "title": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
    "organizer": "서울특별시의회",
@@ -3668,6 +3885,21 @@
    "close_at": 1802703599999
   },
   {
+   "id": "370294",
+   "title": "2027 뉴욕미래써밋 국제음악콩쿠르",
+   "organizer": "소리아트공연기획",
+   "url": "https://linkareer.com/activity/370294",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-17",
+   "close_at": 1802876399999
+  },
+  {
    "id": "364948",
    "title": "2026 아이디어스테이션 | 11.19.~20. 원광대학교",
    "organizer": "주식회사 아이디어파트너스",
@@ -3737,6 +3969,20 @@
    ],
    "deadline": "2027-03-01",
    "close_at": 1803913199999
+  },
+  {
+   "id": "370199",
+   "title": "제 8회 상하사진전",
+   "organizer": "상하농원",
+   "url": "https://linkareer.com/activity/370199",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-31",
+   "close_at": 1806505199999
   },
   {
    "id": "354558",
