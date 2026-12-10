@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:13",
+ "updated": "2026-12-10 18:44",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -427,6 +427,34 @@
   },
   {
    "general": false,
+   "id": "lk-370424",
+   "source": "linkareer",
+   "company": "lg마그나",
+   "title": "[LG마그나] 채용비연계형 인턴사원 모집 (R&D_모터 전자기설계)",
+   "url": "https://linkareer.com/activity/370424",
+   "apply_url": "",
+   "start": "2026-12-10",
+   "end": "2026-12-20",
+   "fields": [
+    "전체"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "전자",
+    "모터"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-10 18:44",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-370291",
    "source": "linkareer",
    "company": "엘지마그나이파워트레인",
@@ -839,6 +867,37 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-12-08 13:26",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370367",
+   "source": "linkareer",
+   "company": "지멘스인더스트리소프트웨어",
+   "title": "[지멘스인더스트리소프트웨어] 디지털 인더스트리 소프트웨어｜System Simulation Presales Intern : SSP Intern",
+   "url": "https://linkareer.com/activity/370367",
+   "apply_url": "https://www.siemens.com/ko-kr/",
+   "start": "2026-12-08",
+   "end": "2027-03-08",
+   "fields": [
+    "기계/자동차/조선",
+    "전기/전자/반도체",
+    "기계설계/CAD"
+   ],
+   "auto": "",
+   "areas": [
+    "hw"
+   ],
+   "jobs": [
+    "전기/전자/반도체"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "의지와 협업 역량을 갖춘 공학 분야의 학사·석사 졸업 예정자 또는 졸업생을 찾고 있습니다. • 6개월 계약",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-10 18:44",
    "also": []
   },
   {
