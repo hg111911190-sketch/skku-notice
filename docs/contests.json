@@ -1,81 +1,7 @@
 {
- "updated": "2026-12-09 22:51",
+ "updated": "2026-12-10 13:48",
  "source_ok": true,
  "items": [
-  {
-   "id": "369279",
-   "title": "DG Festival",
-   "organizer": "TDS ENTERTAINMENT",
-   "url": "https://linkareer.com/activity/369279",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-09",
-   "close_at": 1796828399999
-  },
-  {
-   "id": "369046",
-   "title": "생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-   "organizer": "사립학교교직원연금공단",
-   "url": "https://linkareer.com/activity/369046",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-09",
-   "close_at": 1796828399999
-  },
-  {
-   "id": "368068",
-   "title": "관광인 만족도조사 이벤트",
-   "organizer": "퐁당디자인",
-   "url": "https://linkareer.com/activity/368068",
-   "categories": [
-    "기타",
-    "광고/마케팅"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-09",
-   "close_at": 1796828399999
-  },
-  {
-   "id": "367037",
-   "title": "대구광역시 남구 AI 행정혁신 경진대회",
-   "organizer": "대구광역시 남구청, 계명대학교 창업지원단",
-   "url": "https://linkareer.com/activity/367037",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-09",
-   "close_at": 1796828399999
-  },
-  {
-   "id": "342955",
-   "title": "제2회 청춘 릴레이 마라톤",
-   "organizer": "(사)재한다문화총연합회",
-   "url": "https://linkareer.com/activity/342955",
-   "categories": [
-    "전시/페스티벌",
-    "예체능/패션"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-09",
-   "close_at": 1796828399999
-  },
   {
    "id": "369763",
    "title": "2026 대한민국 청년정책 컨퍼런스 참여자 모집 (~12/10)",
@@ -1294,20 +1220,6 @@
    "close_at": 1797433199999
   },
   {
-   "id": "370216",
-   "title": "2026 안성 아트굿즈 공모전",
-   "organizer": "안성시",
-   "url": "https://linkareer.com/activity/370216",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
    "id": "369280",
    "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
    "organizer": "수원시청소년청년재단",
@@ -1579,6 +1491,22 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "370362",
+   "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+   "organizer": "호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
+   "url": "https://linkareer.com/activity/370362",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "370280",
@@ -1871,6 +1799,20 @@
    ],
    "deadline": "2026-12-22",
    "close_at": 1797951599999
+  },
+  {
+   "id": "370450",
+   "title": "문화체육관광부 <내가 뽑은 정책소통 K>",
+   "organizer": "문화체육관광부",
+   "url": "https://linkareer.com/activity/370450",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
   },
   {
    "id": "370298",
@@ -3271,6 +3213,21 @@
    "targets": [
     "대학생",
     "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
+   "id": "369449",
+   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+   "organizer": "꽃사자",
+   "url": "https://linkareer.com/activity/369449",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대상 제한 없음"
    ],
    "deadline": "2027-01-10",
    "close_at": 1799593199999
