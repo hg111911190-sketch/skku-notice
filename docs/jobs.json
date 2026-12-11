@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 14:56",
+ "updated": "2026-12-12 08:39",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -357,6 +357,43 @@
   },
   {
    "general": false,
+   "id": "lk-370845",
+   "source": "linkareer",
+   "company": "한국생산기술연구원",
+   "title": "[한국생산기술연구원] 2026년 제39차 직원(체험형인턴) 공개채용",
+   "url": "https://linkareer.com/activity/370845",
+   "apply_url": "https://www.kitech.re.kr/",
+   "start": "2026-12-03",
+   "end": "2026-12-17",
+   "fields": [
+    "사무/문서관리",
+    "생산/공정관리",
+    "전체",
+    "전기/전자/반도체",
+    "화학/에너지/환경",
+    "바이오/제약연구개발",
+    "전체"
+   ],
+   "auto": "",
+   "areas": [
+    "prod",
+    "hw"
+   ],
+   "jobs": [
+    "생산/공정관리",
+    "전기/전자/반도체"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-12 08:39",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-368621",
    "source": "linkareer",
    "company": "한전원자력연료",
@@ -456,6 +493,36 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-10 18:44",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-370833",
+   "source": "linkareer",
+   "company": "셰플러코리아",
+   "title": "[셰플러코리아] 12월 수시 채용",
+   "url": "https://linkareer.com/activity/370833",
+   "apply_url": "https://www.vitesco-technologies.com/",
+   "start": "2026-12-11",
+   "end": "2026-12-20",
+   "fields": [
+    "인사/채용/노무",
+    "생산/공정관리"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "생산/공정관리"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "ts 기계/전기/전자공학 또는 관련학과 학사 이상 졸업예정자 지원 가능 MS OFFICE 및 CAD 활용능력",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-12 08:39",
    "also": []
   },
   {
@@ -907,6 +974,34 @@
   },
   {
    "general": false,
+   "id": "lk-370774",
+   "source": "linkareer",
+   "company": "아이벡스",
+   "title": "[아이벡스] SCM 구매자재 인턴 채용",
+   "url": "https://linkareer.com/activity/370774",
+   "apply_url": "",
+   "start": "2026-12-11",
+   "end": "2027-03-11",
+   "fields": [
+    "전체"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "구매",
+    "scm"
+   ],
+   "intern_type": "체험형 인턴, 채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-12 08:39",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-364846",
    "source": "linkareer",
    "company": "화신",
@@ -969,7 +1064,12 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-11 14:56",
-   "also": []
+   "also": [
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107647"
+    }
+   ]
   },
   {
    "general": false,
