@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 05:24",
+ "updated": "2026-12-11 19:42",
  "source_ok": true,
  "items": [
   {
@@ -379,6 +379,20 @@
    ],
    "deadline": "2026-12-13",
    "close_at": 1797119999999
+  },
+  {
+   "id": "370686",
+   "title": "2027 YG AUDITION TOUR",
+   "organizer": "YG엔터테인먼트",
+   "url": "https://linkareer.com/activity/370686",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-13",
+   "close_at": 1797173999999
   },
   {
    "id": "370299",
@@ -1004,6 +1018,34 @@
    "close_at": 1797346799999
   },
   {
+   "id": "370768",
+   "title": "[한국산림복지진흥원] 2026년 대국민 ESG 아이디어 공모전",
+   "organizer": "한국산림복지진흥원",
+   "url": "https://linkareer.com/activity/370768",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-16",
+   "close_at": 1797433199999
+  },
+  {
+   "id": "370691",
+   "title": "[오뚜기] 2027 컵라면 바닥 응원문구 공모전",
+   "organizer": "오뚜기",
+   "url": "https://linkareer.com/activity/370691",
+   "categories": [
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-16",
+   "close_at": 1797433199999
+  },
+  {
    "id": "370231",
    "title": "2026 안성 아트굿즈 공모전",
    "organizer": "안성시",
@@ -1291,6 +1333,37 @@
    "close_at": 1797605999999
   },
   {
+   "id": "370704",
+   "title": "제85회 CRAMONG WINTER 디자인 공모전",
+   "organizer": "끄라몽",
+   "url": "https://linkareer.com/activity/370704",
+   "categories": [
+    "디자인/순수미술/공예",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
+  },
+  {
+   "id": "370690",
+   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "organizer": "베이글코드",
+   "url": "https://linkareer.com/activity/370690",
+   "categories": [
+    "캐릭터/만화/게임",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
+  },
+  {
    "id": "370362",
    "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
    "organizer": "호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
@@ -1511,6 +1584,21 @@
    "close_at": 1797778799999
   },
   {
+   "id": "370751",
+   "title": "굿즈 창업 꿈나무 모집! 연무랑길 올빼미 굿즈 팝업",
+   "organizer": "맨땅에헤딩즈",
+   "url": "https://linkareer.com/activity/370751",
+   "categories": [
+    "기획/아이디어",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-21",
+   "close_at": 1797865199999
+  },
+  {
    "id": "369171",
    "title": "2026 LangChain Personal Agent Hackathon",
    "organizer": "(주)인공지능팩토리",
@@ -1524,6 +1612,22 @@
    ],
    "deadline": "2026-12-21",
    "close_at": 1797865199999
+  },
+  {
+   "id": "370716",
+   "title": "춘천시공연예술창업지원센터 4기 입주기업 모집",
+   "organizer": "춘천문화재단",
+   "url": "https://linkareer.com/activity/370716",
+   "categories": [
+    "창업",
+    "예체능/패션"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-22",
+   "close_at": 1797951599999
   },
   {
    "id": "369682",
@@ -1970,6 +2074,21 @@
    ],
    "deadline": "2026-12-28",
    "close_at": 1798469999999
+  },
+  {
+   "id": "370684",
+   "title": "종로구의회 홍보용 캐릭터 공모전",
+   "organizer": "종로구의회",
+   "url": "https://linkareer.com/activity/370684",
+   "categories": [
+    "캐릭터/만화/게임",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-29",
+   "close_at": 1798556399999
   },
   {
    "id": "370548",
@@ -3178,6 +3297,20 @@
    ],
    "deadline": "2027-01-10",
    "close_at": 1799593199999
+  },
+  {
+   "id": "370694",
+   "title": "[계란공룡] 계란공룡 동화 리메이크 스토리 공모전",
+   "organizer": "계란공룡",
+   "url": "https://linkareer.com/activity/370694",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
   },
   {
    "id": "364773",
