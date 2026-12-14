@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:17",
+ "updated": "2026-12-14 23:59",
  "source_ok": true,
  "items": [
   {
@@ -437,6 +437,20 @@
    "close_at": 1797433199999
   },
   {
+   "id": "370903",
+   "title": "ax해커톤 1기",
+   "organizer": "나무서원(홈그라운드247)",
+   "url": "https://linkareer.com/activity/370903",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-17",
+   "close_at": 1797519599999
+  },
+  {
    "id": "370296",
    "title": "HAIRSTRO 숏폼 챌린지 공모전",
    "organizer": "한국테라케어",
@@ -665,6 +679,20 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "371155",
+   "title": "한–스리랑카 수교 50주년 기념 로고 공모전",
+   "organizer": "외교부",
+   "url": "https://linkareer.com/activity/371155",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "370834",
@@ -974,6 +1002,21 @@
    ],
    "deadline": "2026-12-21",
    "close_at": 1797865199999
+  },
+  {
+   "id": "371038",
+   "title": "제16차 미래 건강전략 포럼",
+   "organizer": "(주)하이플라이어",
+   "url": "https://linkareer.com/activity/371038",
+   "categories": [
+    "학술",
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-22",
+   "close_at": 1797951599999
   },
   {
    "id": "370716",
@@ -1295,20 +1338,6 @@
    "close_at": 1798383599999
   },
   {
-   "id": "369548",
-   "title": "2026 자뎅 까페모리 숏폼 공모전",
-   "organizer": "쟈뎅",
-   "url": "https://linkareer.com/activity/369548",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-27",
-   "close_at": 1798383599999
-  },
-  {
    "id": "369499",
    "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전 (대상 아이폰 듀오·총 33명 시상)",
    "organizer": "주식회사 쟈뎅",
@@ -1465,6 +1494,21 @@
    ],
    "deadline": "2026-12-28",
    "close_at": 1798469999999
+  },
+  {
+   "id": "371143",
+   "title": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future",
+   "organizer": "한국영어말하기평가연구소 KESEL",
+   "url": "https://linkareer.com/activity/371143",
+   "categories": [
+    "전시/페스티벌",
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-29",
+   "close_at": 1798556399999
   },
   {
    "id": "370684",
@@ -2400,6 +2444,20 @@
    "close_at": 1798901999999
   },
   {
+   "id": "371152",
+   "title": "제22회 서울국제음악콩쿠르",
+   "organizer": "동아일보사",
+   "url": "https://linkareer.com/activity/371152",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
+  },
+  {
    "id": "369866",
    "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
    "organizer": "모두출판",
@@ -2557,6 +2615,49 @@
    "close_at": 1799161199999
   },
   {
+   "id": "371149",
+   "title": "2027 제2회 유스스타뮤지컬콩쿠르",
+   "organizer": "예술사회적협동조합그린나래",
+   "url": "https://linkareer.com/activity/371149",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-06",
+   "close_at": 1799247599999
+  },
+  {
+   "id": "371146",
+   "title": "CICA 미술관 국제전 “Text-ure 2027” 공모",
+   "organizer": "CICA Museum",
+   "url": "https://linkareer.com/activity/371146",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-07",
+   "close_at": 1799333999999
+  },
+  {
+   "id": "370965",
+   "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
+   "organizer": "과학기술정보통신부",
+   "url": "https://linkareer.com/activity/370965",
+   "categories": [
+    "과학/공학"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-07",
+   "close_at": 1799333999999
+  },
+  {
    "id": "366445",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "organizer": "(주)케이미디어진흥원",
@@ -2584,6 +2685,34 @@
    ],
    "deadline": "2027-01-08",
    "close_at": 1799420399999
+  },
+  {
+   "id": "371069",
+   "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+   "organizer": "청년장애인 창업공유대학(12개 대학) / 한경국립대학교, 충북대학교, 부산대학교",
+   "url": "https://linkareer.com/activity/371069",
+   "categories": [
+    "창업"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
+   "id": "371062",
+   "title": "제7회 계간 파란 신인상 공모",
+   "organizer": "계간 파란",
+   "url": "https://linkareer.com/activity/371062",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
   },
   {
    "id": "369646",
@@ -2749,6 +2878,21 @@
    "close_at": 1799593199999
   },
   {
+   "id": "370781",
+   "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+   "organizer": "무신사",
+   "url": "https://linkareer.com/activity/370781",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
    "id": "370694",
    "title": "[계란공룡] 계란공룡 동화 리메이크 스토리 공모전",
    "organizer": "계란공룡",
@@ -2835,6 +2979,21 @@
    "close_at": 1800025199999
   },
   {
+   "id": "371088",
+   "title": "제88회 시샘 송년 시낭송회 제15회 백석시노래말꽃놀이 최종회",
+   "organizer": "시샘시낭송협회",
+   "url": "https://linkareer.com/activity/371088",
+   "categories": [
+    "기타",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
+  },
+  {
    "id": "368021",
    "title": "[메타툰] 여성향 단편 노블코믹스 작화 모집 공모전",
    "organizer": "주식회사 메타툰",
@@ -2878,6 +3037,20 @@
    "close_at": 1800197999999
   },
   {
+   "id": "371158",
+   "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
+   "organizer": "재단법인 천만문화재단",
+   "url": "https://linkareer.com/activity/371158",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-18",
+   "close_at": 1800284399999
+  },
+  {
    "id": "359542",
    "title": "[씬메이커] 예의주시 스토리 소재 공모전",
    "organizer": "씬메이커",
@@ -2906,6 +3079,20 @@
    ],
    "deadline": "2027-01-20",
    "close_at": 1800457199999
+  },
+  {
+   "id": "371042",
+   "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
+   "organizer": "한국토지주택공사",
+   "url": "https://linkareer.com/activity/371042",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-22",
+   "close_at": 1800629999999
   },
   {
    "id": "363341",
@@ -2993,6 +3180,21 @@
    ],
    "deadline": "2027-01-30",
    "close_at": 1801321199999
+  },
+  {
+   "id": "371144",
+   "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+   "organizer": "첫선 by 실속플러스",
+   "url": "https://linkareer.com/activity/371144",
+   "categories": [
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
   },
   {
    "id": "369880",
@@ -3282,6 +3484,34 @@
    "close_at": 1802876399999
   },
   {
+   "id": "370766",
+   "title": "제4회 신인작가 출판공모전",
+   "organizer": "주식회사 구텐베르크",
+   "url": "https://linkareer.com/activity/370766",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-18",
+   "close_at": 1802962799999
+  },
+  {
+   "id": "371148",
+   "title": "56회 동백대상국제음악콩쿠르",
+   "organizer": "(사)한국문화예술진흥회",
+   "url": "https://linkareer.com/activity/371148",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-24",
+   "close_at": 1803481199999
+  },
+  {
    "id": "370578",
    "title": "(18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전",
    "organizer": "(주)스페이스피플",
@@ -3324,6 +3554,35 @@
    ],
    "deadline": "2027-02-26",
    "close_at": 1803653999999
+  },
+  {
+   "id": "371151",
+   "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
+   "organizer": "키위웹툰",
+   "url": "https://linkareer.com/activity/371151",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-28",
+   "close_at": 1803826799999
+  },
+  {
+   "id": "371009",
+   "title": "[진도군] 2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+   "organizer": "진도군",
+   "url": "https://linkareer.com/activity/371009",
+   "categories": [
+    "사진/영상/UCC",
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-28",
+   "close_at": 1803826799999
   },
   {
    "id": "367983",
@@ -3438,6 +3697,20 @@
    ],
    "deadline": "2027-03-31",
    "close_at": 1806505199999
+  },
+  {
+   "id": "371150",
+   "title": "2027 Seoul Classic Piano Competition (서울 클래식 피아노 콩쿠르)",
+   "organizer": "CMDI Events LLC",
+   "url": "https://linkareer.com/activity/371150",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-04-12",
+   "close_at": 1807541999999
   },
   {
    "id": "362567",
