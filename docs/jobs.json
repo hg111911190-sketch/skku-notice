@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:47",
+ "updated": "2026-12-14 23:19",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -38,37 +38,30 @@
  "items": [
   {
    "general": false,
-   "id": "lk-368596",
-   "source": "linkareer",
-   "company": "현대오토에버(주)",
-   "title": "Program BRIDGE 4기 - `27년 동계 인턴(장애인) 모집",
-   "url": "https://linkareer.com/activity/368596",
+   "id": "jss-107617",
+   "source": "jasoseol",
+   "company": "현대오토에버",
+   "title": "Program BRIDGE 4기 '27년 동계 인턴 모집",
+   "url": "https://jasoseol.com/recruit/107617",
    "apply_url": "https://career.hyundai-autoever.com/ko/o/247129",
-   "start": "2026-12-02",
+   "start": "2026-12-10",
    "end": "2026-12-14",
    "fields": [
-    "전체",
-    "전체",
-    "IT기획/PM/PO"
+    "BRIDGE 인턴"
    ],
    "auto": "현대자동차그룹",
    "areas": [
     "auto"
    ],
    "jobs": [],
-   "intern_type": "체험형 인턴",
+   "intern_type": "",
    "status": "ok",
    "reason": "재학생 지원 가능",
-   "evidence": "RIDGE 47| '27년 동계 인턴 모집 장애 대학생의 실질적 성장을 위한 a",
+   "evidence": "am BRIDGE '27년 동계 인턴 모집 장애 대학생의 실질적 성장을 위한 an 단계별 채용",
    "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-04 13:26",
-   "also": [
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107617"
-    }
-   ]
+   "source_name": "자소설닷컴",
+   "first_seen": "2026-12-14 23:19",
+   "also": []
   },
   {
    "general": false,
@@ -131,41 +124,37 @@
   },
   {
    "general": false,
-   "id": "lk-368278",
-   "source": "linkareer",
+   "id": "jss-107427",
+   "source": "jasoseol",
    "company": "KATRI시험연구원",
-   "title": "[KATRI시험연구원] (정규직전환형 인턴직) 2027년 신입직원 채용공고",
-   "url": "https://linkareer.com/activity/368278",
-   "apply_url": "https://www.katri.re.kr/kr/main/index.do",
+   "title": "2027년 신입직원 채용공고",
+   "url": "https://jasoseol.com/recruit/107427",
+   "apply_url": "https://katri.recruiter.co.kr/career/jobs/134891",
    "start": "2026-12-01",
    "end": "2026-12-14",
    "fields": [
-    "재무/IR",
-    "전기/전자/반도체",
-    "화학/에너지/환경",
-    "바이오/제약연구개발",
-    "식품/화장품"
+    "화학·환경",
+    "바이오·식품·생명",
+    "전기·전자·소재·부품",
+    "소비재·섬유패션·고분자",
+    "재무·회계·연구행정"
    ],
    "auto": "",
    "areas": [
     "hw"
    ],
    "jobs": [
-    "전기/전자/반도체"
+    "전자",
+    "전기"
    ],
-   "intern_type": "채용연계형 인턴",
+   "intern_type": "",
    "status": "check",
-   "reason": "지원 자격 정보 없음",
+   "reason": "공고가 이미지라 자격 미확인 (OCR 대기)",
    "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-02 11:50",
-   "also": [
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107427"
-    }
-   ]
+   "basis": "제목",
+   "source_name": "자소설닷컴",
+   "first_seen": "2026-12-14 23:19",
+   "also": []
   },
   {
    "general": false,
@@ -782,38 +771,6 @@
   },
   {
    "general": false,
-   "id": "lk-369638",
-   "source": "linkareer",
-   "company": "고레로보틱스 주식회사",
-   "title": "2027 동계 체험형 개발 인턴 채용",
-   "url": "https://linkareer.com/activity/369638",
-   "apply_url": "https://golerobotics.com/",
-   "start": "2026-12-07",
-   "end": "2027-03-07",
-   "fields": [
-    "전체",
-    "기계/자동차/조선",
-    "전기/전자/반도체",
-    "기계설계/CAD"
-   ],
-   "auto": "",
-   "areas": [
-    "hw"
-   ],
-   "jobs": [
-    "전기/전자/반도체"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-08 13:26",
-   "also": []
-  },
-  {
-   "general": false,
    "id": "lk-370367",
    "source": "linkareer",
    "company": "지멘스인더스트리소프트웨어",
@@ -869,6 +826,39 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-12 08:39",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-371015",
+   "source": "linkareer",
+   "company": "(주)이노서스",
+   "title": "[이노서스] 펌웨어(임베디드 SW) 개발 인턴",
+   "url": "https://linkareer.com/activity/371015",
+   "apply_url": "https://innoxus.career.greetinghr.com/ko/about-innoxus",
+   "start": "2026-12-14",
+   "end": "2027-03-14",
+   "fields": [
+    "시스템/ERP개발",
+    "전기/전자/반도체"
+   ],
+   "auto": "",
+   "areas": [
+    "hw",
+    "emb"
+   ],
+   "jobs": [
+    "전기/전자/반도체",
+    "임베디드",
+    "펌웨어"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-14 23:19",
    "also": []
   },
   {
