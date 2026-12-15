@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 23:19",
+ "updated": "2026-12-15 21:02",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -36,33 +36,6 @@
   "emb": "임베디드"
  },
  "items": [
-  {
-   "general": false,
-   "id": "jss-107617",
-   "source": "jasoseol",
-   "company": "현대오토에버",
-   "title": "Program BRIDGE 4기 '27년 동계 인턴 모집",
-   "url": "https://jasoseol.com/recruit/107617",
-   "apply_url": "https://career.hyundai-autoever.com/ko/o/247129",
-   "start": "2026-12-10",
-   "end": "2026-12-14",
-   "fields": [
-    "BRIDGE 인턴"
-   ],
-   "auto": "현대자동차그룹",
-   "areas": [
-    "auto"
-   ],
-   "jobs": [],
-   "intern_type": "",
-   "status": "ok",
-   "reason": "재학생 지원 가능",
-   "evidence": "am BRIDGE '27년 동계 인턴 모집 장애 대학생의 실질적 성장을 위한 an 단계별 채용",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-12-14 23:19",
-   "also": []
-  },
   {
    "general": false,
    "id": "lk-370297",
@@ -120,40 +93,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-30 09:23",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "jss-107427",
-   "source": "jasoseol",
-   "company": "KATRI시험연구원",
-   "title": "2027년 신입직원 채용공고",
-   "url": "https://jasoseol.com/recruit/107427",
-   "apply_url": "https://katri.recruiter.co.kr/career/jobs/134891",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "fields": [
-    "화학·환경",
-    "바이오·식품·생명",
-    "전기·전자·소재·부품",
-    "소비재·섬유패션·고분자",
-    "재무·회계·연구행정"
-   ],
-   "auto": "",
-   "areas": [
-    "hw"
-   ],
-   "jobs": [
-    "전자",
-    "전기"
-   ],
-   "intern_type": "",
-   "status": "check",
-   "reason": "공고가 이미지라 자격 미확인 (OCR 대기)",
-   "evidence": "",
-   "basis": "제목",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-12-14 23:19",
    "also": []
   },
   {
@@ -739,6 +678,36 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-12 20:23",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-364203",
+   "source": "linkareer",
+   "company": "주식회사 더파운더즈",
+   "title": "[ANUA] SCM 품질팀 단기인턴",
+   "url": "https://linkareer.com/activity/364203",
+   "apply_url": "",
+   "start": "2026-11-13",
+   "end": "2027-02-11",
+   "fields": [
+    "구매/자재관리",
+    "물류/SCM관리"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "구매/자재관리",
+    "품질",
+    "scm"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-15 21:02",
    "also": []
   },
   {
