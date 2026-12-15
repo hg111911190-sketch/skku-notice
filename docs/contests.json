@@ -1,226 +1,7 @@
 {
- "updated": "2026-12-14 23:59",
+ "updated": "2026-12-15 20:51",
  "source_ok": true,
  "items": [
-  {
-   "id": "370828",
-   "title": "일상 속 나의 혁신 경험 쇼츠 공모전「#나의_혁신순간 제주」",
-   "organizer": "제주특별자치도",
-   "url": "https://linkareer.com/activity/370828",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "370292",
-   "title": "뮤즈월드음악 전국장학콩쿠르",
-   "organizer": "뮤즈월드음악",
-   "url": "https://linkareer.com/activity/370292",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "369704",
-   "title": "우리 동네 무명(無名) 공간 명칭 공모",
-   "organizer": "가평군",
-   "url": "https://linkareer.com/activity/369704",
-   "categories": [
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "369648",
-   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-   "organizer": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/369648",
-   "categories": [
-    "과학/공학",
-    "학술"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "368742",
-   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
-   "organizer": "디지틀조선",
-   "url": "https://linkareer.com/activity/368742",
-   "categories": [
-    "사진/영상/UCC",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "368357",
-   "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
-   "organizer": "선봄(SEONBOM)",
-   "url": "https://linkareer.com/activity/368357",
-   "categories": [
-    "기획/아이디어",
-    "과학/공학"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "368351",
-   "title": "[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)",
-   "organizer": "뉴키즈인베스트먼트",
-   "url": "https://linkareer.com/activity/368351",
-   "categories": [
-    "기획/아이디어",
-    "창업"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "368053",
-   "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-   "organizer": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/368053",
-   "categories": [
-    "과학/공학"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "367722",
-   "title": "신용보증재단중앙회 캐릭터공모전",
-   "organizer": "신용보증재단중앙회",
-   "url": "https://linkareer.com/activity/367722",
-   "categories": [
-    "캐릭터/만화/게임",
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "367598",
-   "title": "신용보증재단중앙회 캐릭터공모전",
-   "organizer": "신용보증재단중앙회",
-   "url": "https://linkareer.com/activity/367598",
-   "categories": [
-    "캐릭터/만화/게임"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "366467",
-   "title": "2026년 건전한 낚시문화 콘텐츠 공모전",
-   "organizer": "해양수산부",
-   "url": "https://linkareer.com/activity/366467",
-   "categories": [
-    "사진/영상/UCC",
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "366096",
-   "title": "2027 광석이 다시 만나기 경연",
-   "organizer": "김광석추모사업사업회",
-   "url": "https://linkareer.com/activity/366096",
-   "categories": [
-    "예체능/패션"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "364817",
-   "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-   "organizer": "국토교통부",
-   "url": "https://linkareer.com/activity/364817",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "364060",
-   "title": "산돌구름 레터링 공모전 2 오픈!",
-   "organizer": "(주)산돌",
-   "url": "https://linkareer.com/activity/364060",
-   "categories": [
-    "디자인/순수미술/공예",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
-  {
-   "id": "362188",
-   "title": "산돌구름 레터링 공모전 「내가 좋아하는 한 글 3」",
-   "organizer": "산돌",
-   "url": "https://linkareer.com/activity/362188",
-   "categories": [
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-14",
-   "close_at": 1797260399999
-  },
   {
    "id": "369705",
    "title": "제13회 부암국제음악콩쿠르",
@@ -679,6 +460,20 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "371329",
+   "title": "2027 관악아트홀 전시실 기획대관사업 공모",
+   "organizer": "관악문화재단",
+   "url": "https://linkareer.com/activity/371329",
+   "categories": [
+    "건축/건설/인테리어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "371155",
@@ -1323,6 +1118,21 @@
    "close_at": 1798297199999
   },
   {
+   "id": "371391",
+   "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+   "organizer": "스마트크리에이터",
+   "url": "https://linkareer.com/activity/371391",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
+  },
+  {
    "id": "370824",
    "title": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
    "organizer": "국민연금공단 국민연금연구원",
@@ -1626,6 +1436,20 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "371377",
+   "title": "2026 예원예술대 인권 공모전",
+   "organizer": "예원예술대학",
+   "url": "https://linkareer.com/activity/371377",
+   "categories": [
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "370826",
@@ -2629,6 +2453,21 @@
    "close_at": 1799247599999
   },
   {
+   "id": "371415",
+   "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+   "organizer": "(주)인공지능팩토리",
+   "url": "https://linkareer.com/activity/371415",
+   "categories": [
+    "과학/공학",
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-07",
+   "close_at": 1799333999999
+  },
+  {
    "id": "371146",
    "title": "CICA 미술관 국제전 “Text-ure 2027” 공모",
    "organizer": "CICA Museum",
@@ -2876,6 +2715,35 @@
    ],
    "deadline": "2027-01-10",
    "close_at": 1799593199999
+  },
+  {
+   "id": "371109",
+   "title": "[왕건카레] 전국 AI 숏폼 공모전",
+   "organizer": "수라메이커즈",
+   "url": "https://linkareer.com/activity/371109",
+   "categories": [
+    "광고/마케팅",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-11",
+   "close_at": 1799679599999
+  },
+  {
+   "id": "371324",
+   "title": "G20 인천 유치 응원 영상 공모전",
+   "organizer": "인천테크노파크",
+   "url": "https://linkareer.com/activity/371324",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
   },
   {
    "id": "370781",
@@ -3396,6 +3264,21 @@
    ],
    "deadline": "2027-01-31",
    "close_at": 1801407599999
+  },
+  {
+   "id": "371254",
+   "title": "2027 대구핫페스티벌 퍼레이드 참가자 모집",
+   "organizer": "대구광역시",
+   "url": "https://linkareer.com/activity/371254",
+   "categories": [
+    "기타",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-01",
+   "close_at": 1801493999999
   },
   {
    "id": "366319",
