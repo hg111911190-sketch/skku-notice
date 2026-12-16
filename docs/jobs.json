@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:59",
+ "updated": "2026-12-17 02:20",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -87,65 +87,6 @@
    "basis": "본문",
    "source_name": "학교 공지",
    "first_seen": "2026-12-16 14:59",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-368819",
-   "source": "linkareer",
-   "company": "DB글로벌칩",
-   "title": "[DB글로벌칩] 경력사원 및 인턴 공개채용",
-   "url": "https://linkareer.com/activity/368819",
-   "apply_url": "https://www.dbglobalchip.com/kr/index.php",
-   "start": "2026-12-03",
-   "end": "2026-12-16",
-   "fields": [
-    "전기/전자/반도체"
-   ],
-   "auto": "",
-   "areas": [
-    "hw"
-   ],
-   "jobs": [
-    "전기/전자/반도체"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-04 13:26",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-369674",
-   "source": "linkareer",
-   "company": "크라운제과",
-   "title": "[크라운제과] 채용연계형(인턴) 설비팀 사원모집",
-   "url": "https://linkareer.com/activity/369674",
-   "apply_url": "https://www.crown.co.kr/recruit/application",
-   "start": "2026-12-04",
-   "end": "2026-12-16",
-   "fields": [
-    "설비/기계유지보수"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [
-    "설비/기계유지보수",
-    "설비"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-07 22:39",
    "also": []
   },
   {
@@ -473,6 +414,37 @@
   },
   {
    "general": false,
+   "id": "lk-371695",
+   "source": "linkareer",
+   "company": "GC녹십자",
+   "title": "[GC녹십자] 2027년 상반기 채용전제형 인턴 및 1Q 경력직 대규모 채용(~1/3)",
+   "url": "https://linkareer.com/activity/371695",
+   "apply_url": "",
+   "start": "2026-12-17",
+   "end": "2027-01-03",
+   "fields": [
+    "생산/공정관리",
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "생산/공정관리",
+    "품질관리(QC/QA)"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "타 모집 공고와 동시에 ABS 불가합니다. * 졸업(예정)자ㆍ신입의 경우 합격 후 즉시 출근 가능자 * 취",
+   "basis": "OCR",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-17 02:20",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-371461",
    "source": "linkareer",
    "company": "두산퓨얼셀",
@@ -556,33 +528,6 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "jss-107219",
-   "source": "jasoseol",
-   "company": "에이피알",
-   "title": "[품질] 뷰티디바이스 수입검사 담당 채용연계형 인턴사원 모집",
-   "url": "https://jasoseol.com/recruit/107219",
-   "apply_url": "https://apr-careers.com/",
-   "start": "2026-11-12",
-   "end": "2027-01-10",
-   "fields": [
-    "뷰티디바이스 수입검사 담당"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질"
-   ],
-   "intern_type": "",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-11-13 05:00",
    "also": []
   },
   {
@@ -674,33 +619,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-12 02:14",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-364052",
-   "source": "linkareer",
-   "company": "주식회사 에이피알",
-   "title": "[품질] 뷰티디바이스 수입검사 담당 채용연계형 인턴사원 모집",
-   "url": "https://linkareer.com/activity/364052",
-   "apply_url": "https://apr-careers.com/",
-   "start": "2026-11-12",
-   "end": "2027-02-10",
-   "fields": [
-    "전체"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-12 20:23",
    "also": []
   },
   {
@@ -879,42 +797,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-16 14:59",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-364846",
-   "source": "linkareer",
-   "company": "화신",
-   "title": "[화신] 2026 화신그룹 채용연계형 인턴 채용",
-   "url": "https://linkareer.com/activity/364846",
-   "apply_url": "https://www.hwashin.co.kr/kr/main.do",
-   "start": "2026-11-16",
-   "end": "2026-12-16",
-   "fields": [
-    "마케팅기획/전략",
-    "생산/공정관리",
-    "품질관리(QC/QA)",
-    "설비/기계유지보수",
-    "전체"
-   ],
-   "auto": "기타 자동차",
-   "areas": [
-    "auto",
-    "prod"
-   ],
-   "jobs": [
-    "생산/공정관리",
-    "품질관리(QC/QA)",
-    "설비/기계유지보수"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "- 인턴 자격요건 학사 이상 (기졸업자 또는 ’27년 2월 졸업예정자) 산업안전기사 및 간호사 면허 동시 보",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-17 04:39",
    "also": []
   },
   {
