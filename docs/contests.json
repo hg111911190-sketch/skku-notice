@@ -1,92 +1,7 @@
 {
- "updated": "2026-12-16 14:20",
+ "updated": "2026-12-17 01:27",
  "source_ok": true,
  "items": [
-  {
-   "id": "370768",
-   "title": "[한국산림복지진흥원] 2026년 대국민 ESG 아이디어 공모전",
-   "organizer": "한국산림복지진흥원",
-   "url": "https://linkareer.com/activity/370768",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
-   "id": "370691",
-   "title": "[오뚜기] 2027 컵라면 바닥 응원문구 공모전",
-   "organizer": "오뚜기",
-   "url": "https://linkareer.com/activity/370691",
-   "categories": [
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
-   "id": "370231",
-   "title": "2026 안성 아트굿즈 공모전",
-   "organizer": "안성시",
-   "url": "https://linkareer.com/activity/370231",
-   "categories": [
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
-   "id": "369280",
-   "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
-   "organizer": "수원시청소년청년재단",
-   "url": "https://linkareer.com/activity/369280",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
-   "id": "366665",
-   "title": "제1회 AI 영상 공모전 (AI가 상상하는 중국)",
-   "organizer": "공자아카데미㈜ / 서울공자아카데미",
-   "url": "https://linkareer.com/activity/366665",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
-  {
-   "id": "344560",
-   "title": "2026 코리아 시즌 레이스",
-   "organizer": "(사)대한생활체육연맹",
-   "url": "https://linkareer.com/activity/344560",
-   "categories": [
-    "예체능/패션",
-    "전시/페스티벌"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-16",
-   "close_at": 1797433199999
-  },
   {
    "id": "370903",
    "title": "ax해커톤 1기",
@@ -330,6 +245,21 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "371730",
+   "title": "2027 K-IBC 대학생 국제 창업 경진대회",
+   "organizer": "국제지도자연합",
+   "url": "https://linkareer.com/activity/371730",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "371329",
@@ -623,6 +553,20 @@
    ],
    "deadline": "2026-12-20",
    "close_at": 1797778799999
+  },
+  {
+   "id": "371671",
+   "title": "양동시장 브랜드슬로건 공모전",
+   "organizer": "(재)광주광역시경제진흥상생일자리재단",
+   "url": "https://linkareer.com/activity/371671",
+   "categories": [
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-21",
+   "close_at": 1797865199999
   },
   {
    "id": "370831",
@@ -1293,6 +1237,21 @@
    "close_at": 1798556399999
   },
   {
+   "id": "371712",
+   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+   "organizer": "Dobogo (Fana AI)",
+   "url": "https://linkareer.com/activity/371712",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-30",
+   "close_at": 1798642799999
+  },
+  {
    "id": "371579",
    "title": "2028년 신설 공립 초등학교 교명 공모",
    "organizer": "제주시교육지원청",
@@ -1348,6 +1307,49 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "371726",
+   "title": "2026 브랜뉴뮤직 온라인 오디션",
+   "organizer": "브랜뉴뮤직",
+   "url": "https://linkareer.com/activity/371726",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "371722",
+   "title": "메타비치 해변 초대전",
+   "organizer": "메타비치 양양",
+   "url": "https://linkareer.com/activity/371722",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "371669",
+   "title": "워홀메이트 홍보영상 공모전",
+   "organizer": "워홀메이트",
+   "url": "https://linkareer.com/activity/371669",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "371583",
@@ -2452,6 +2454,22 @@
    "close_at": 1799420399999
   },
   {
+   "id": "371727",
+   "title": "제 1회 에임무비 AI 영화 공모전",
+   "organizer": "에임무비",
+   "url": "https://linkareer.com/activity/371727",
+   "categories": [
+    "사진/영상/UCC",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
    "id": "371582",
    "title": "모찌가드 제1회 전국 딴짓 변명대회",
    "organizer": "프랙탈 인터랙트",
@@ -2685,6 +2703,21 @@
    ],
    "deadline": "2027-01-11",
    "close_at": 1799679599999
+  },
+  {
+   "id": "371728",
+   "title": "『수필가』 2027년 봄호 신인등단 작품 공모전",
+   "organizer": "주식회사 수필가",
+   "url": "https://linkareer.com/activity/371728",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
   },
   {
    "id": "371324",
@@ -2961,6 +2994,20 @@
    ],
    "deadline": "2027-01-26",
    "close_at": 1800975599999
+  },
+  {
+   "id": "371723",
+   "title": "2027 DOAM OPEN CALL: 도암갤러리 기획 공모",
+   "organizer": "도암갤러리",
+   "url": "https://linkareer.com/activity/371723",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-29",
+   "close_at": 1801234799999
   },
   {
    "id": "370822",
@@ -3339,6 +3386,20 @@
    "close_at": 1802703599999
   },
   {
+   "id": "371731",
+   "title": "한미클래식 영재 음악 콩쿨",
+   "organizer": "노바예술단",
+   "url": "https://linkareer.com/activity/371731",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-16",
+   "close_at": 1802789999999
+  },
+  {
    "id": "370294",
    "title": "2027 뉴욕미래써밋 국제음악콩쿠르",
    "organizer": "소리아트공연기획",
@@ -3539,6 +3600,20 @@
    ],
    "deadline": "2027-03-16",
    "close_at": 1805209199999
+  },
+  {
+   "id": "371732",
+   "title": "2027 제1회 대한민국 국제 성악 콩쿠르",
+   "organizer": "(사)뉴서울오페라단",
+   "url": "https://linkareer.com/activity/371732",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-25",
+   "close_at": 1805986799999
   },
   {
    "id": "370821",
