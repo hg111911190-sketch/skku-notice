@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:02",
+ "updated": "2026-12-16 14:59",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -38,35 +38,6 @@
  "items": [
   {
    "general": false,
-   "id": "lk-370297",
-   "source": "linkareer",
-   "company": "LG전자",
-   "title": "[LG전자] [생산기술원] 체험형 HR 인턴 모집",
-   "url": "https://linkareer.com/activity/370297",
-   "apply_url": "https://www.lge.co.kr/home",
-   "start": "2026-12-07",
-   "end": "2026-12-16",
-   "fields": [
-    "인사/채용/노무"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [
-    "생산기술"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "ok",
-   "reason": "재학생 지원 가능",
-   "evidence": "능하신 분께서 지원 바랍니다. [담당업무] 대학생의 새로운 시선으로 생산기술원의 채용 브랜딩 콘텐츠",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-10 06:13",
-   "also": []
-  },
-  {
-   "general": false,
    "id": "lk-367559",
    "source": "linkareer",
    "company": "주식회사 세코아",
@@ -93,6 +64,29 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-30 09:23",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "school-skku-142902",
+   "source": "school",
+   "company": "학교 공지",
+   "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902",
+   "apply_url": "",
+   "start": "2026-12-16",
+   "end": "",
+   "fields": [],
+   "auto": "",
+   "areas": [],
+   "jobs": [],
+   "intern_type": "학교 공지",
+   "status": "ok",
+   "reason": "2학기 이상 이수 (현재 5학기 이수, 6학기 중)",
+   "evidence": "참가자격을 충족하는 자 ▷ 2학년 이상 재학생(2학기 이상 이수자) ▷ 2027-1학기 등록 가능자 ▷",
+   "basis": "본문",
+   "source_name": "학교 공지",
+   "first_seen": "2026-12-16 14:59",
    "also": []
   },
   {
@@ -479,6 +473,35 @@
   },
   {
    "general": false,
+   "id": "lk-371461",
+   "source": "linkareer",
+   "company": "두산퓨얼셀",
+   "title": "[두산퓨얼셀] 연료전지 현장정비 인턴 채용",
+   "url": "https://linkareer.com/activity/371461",
+   "apply_url": "https://www.doosanfuelcell.com/kr",
+   "start": "2026-12-14",
+   "end": "2027-01-03",
+   "fields": [
+    "설비/기계유지보수"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "설비/기계유지보수"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-16 14:59",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-355055",
    "source": "linkareer",
    "company": "카카오스타일",
@@ -828,6 +851,34 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-14 23:19",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-371510",
+   "source": "linkareer",
+   "company": "스킨푸드",
+   "title": "[스킨푸드] [인턴/강남] 스킨푸드 화장품 품질관리 인턴 채용",
+   "url": "https://linkareer.com/activity/371510",
+   "apply_url": "https://www.theskinfood.com/",
+   "start": "2026-12-15",
+   "end": "2027-03-15",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)",
+    "품질"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-16 14:59",
    "also": []
   },
   {
