@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:42",
+ "updated": "2026-12-17 19:41",
  "source_ok": true,
  "items": [
   {
@@ -555,6 +555,20 @@
    "close_at": 1797778799999
   },
   {
+   "id": "371971",
+   "title": "세종사이버대학교 유튜버학과 AI숏폼 공모전",
+   "organizer": "세종사이버대 유튜버학과",
+   "url": "https://linkareer.com/activity/371971",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-21",
+   "close_at": 1797865199999
+  },
+  {
    "id": "371671",
    "title": "양동시장 브랜드슬로건 공모전",
    "organizer": "(재)광주광역시경제진흥상생일자리재단",
@@ -715,6 +729,48 @@
    ],
    "deadline": "2026-12-22",
    "close_at": 1797951599999
+  },
+  {
+   "id": "371960",
+   "title": "2026 청년 1인가구 건강레시피북 활용 조리 영상 공모전",
+   "organizer": "보건복지부",
+   "url": "https://linkareer.com/activity/371960",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
+  },
+  {
+   "id": "371935",
+   "title": "[동우농산/그린너트] 팔로워 0명도 OK! 숏폼 크리에이터 모집",
+   "organizer": "동우농산",
+   "url": "https://linkareer.com/activity/371935",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
+  },
+  {
+   "id": "371725",
+   "title": "2026 청년 1인가구 건강레시피북 활용 조리 영상 공모전",
+   "organizer": "보건복지부",
+   "url": "https://linkareer.com/activity/371725",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
   },
   {
    "id": "370450",
@@ -1237,10 +1293,40 @@
    "close_at": 1798556399999
   },
   {
+   "id": "371962",
+   "title": "파워그래핀동전패치 단상자 디자인 공모전",
+   "organizer": "주식회사 금산패드",
+   "url": "https://linkareer.com/activity/371962",
+   "categories": [
+    "광고/마케팅",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-30",
+   "close_at": 1798642799999
+  },
+  {
    "id": "371712",
    "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
    "organizer": "Dobogo (Fana AI)",
    "url": "https://linkareer.com/activity/371712",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-30",
+   "close_at": 1798642799999
+  },
+  {
+   "id": "371697",
+   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+   "organizer": "Fanaai",
+   "url": "https://linkareer.com/activity/371697",
    "categories": [
     "사진/영상/UCC"
    ],
@@ -1307,6 +1393,50 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "371973",
+   "title": "2026학년도 나는 이렇게 공부했다! 회계·세법 비밀 노트 공모전",
+   "organizer": "세종사이버대학교",
+   "url": "https://linkareer.com/activity/371973",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "371932",
+   "title": "[환경재단] 함께 쓰는 기후 웹소설 이벤트",
+   "organizer": "환경재단",
+   "url": "https://linkareer.com/activity/371932",
+   "categories": [
+    "디자인/순수미술/공예",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "371829",
+   "title": "제 2회 화이트샌즈 우양산 패턴 디자인 공모",
+   "organizer": "화이트샌즈",
+   "url": "https://linkareer.com/activity/371829",
+   "categories": [
+    "예체능/패션",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "371726",
@@ -2196,6 +2326,20 @@
    "close_at": 1798901999999
   },
   {
+   "id": "371943",
+   "title": "프뢰벨 가족사랑 공모전",
+   "organizer": "프뢰벨",
+   "url": "https://linkareer.com/activity/371943",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
+  },
+  {
    "id": "371152",
    "title": "제22회 서울국제음악콩쿠르",
    "organizer": "동아일보사",
@@ -2266,6 +2410,20 @@
    ],
    "deadline": "2027-01-04",
    "close_at": 1799074799999
+  },
+  {
+   "id": "371980",
+   "title": "제21회 쿨투라 신인상 모집",
+   "organizer": "쿨투라",
+   "url": "https://linkareer.com/activity/371980",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-05",
+   "close_at": 1799161199999
   },
   {
    "id": "367347",
@@ -2475,6 +2633,21 @@
    "organizer": "프랙탈 인터랙트",
    "url": "https://linkareer.com/activity/371582",
    "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
+   "id": "371504",
+   "title": "모찌가드 제1회 전국 딴짓 변명대회",
+   "organizer": "프랙탈 인터랙트",
+   "url": "https://linkareer.com/activity/371504",
+   "categories": [
+    "기획/아이디어",
     "사진/영상/UCC"
    ],
    "targets": [
