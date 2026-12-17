@@ -1,63 +1,20 @@
 {
- "updated": "2026-12-17 19:41",
+ "updated": "2026-12-18 01:59",
  "source_ok": true,
  "items": [
   {
-   "id": "370903",
-   "title": "ax해커톤 1기",
-   "organizer": "나무서원(홈그라운드247)",
-   "url": "https://linkareer.com/activity/370903",
+   "id": "372083",
+   "title": "2027년 혜안재단 제2기 미래장학생 모집",
+   "organizer": "재단법인 혜안재단",
+   "url": "https://linkareer.com/activity/372083",
    "categories": [
-    "기획/아이디어"
+    "기타"
    ],
    "targets": [
     "대학생"
    ],
-   "deadline": "2026-12-17",
-   "close_at": 1797519599999
-  },
-  {
-   "id": "370296",
-   "title": "HAIRSTRO 숏폼 챌린지 공모전",
-   "organizer": "한국테라케어",
-   "url": "https://linkareer.com/activity/370296",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-17",
-   "close_at": 1797519599999
-  },
-  {
-   "id": "365510",
-   "title": "[(재)영월문화관광재단] 제60회 단종문화제 슬로건 공모전",
-   "organizer": "(재)영월문화관광재단",
-   "url": "https://linkareer.com/activity/365510",
-   "categories": [
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-17",
-   "close_at": 1797519599999
-  },
-  {
-   "id": "356292",
-   "title": "제3회 ON MUSE 실용음악콩쿨",
-   "organizer": "ICDI",
-   "url": "https://linkareer.com/activity/356292",
-   "categories": [
-    "예체능/패션"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-17",
-   "close_at": 1797519599999
+   "deadline": "2026-12-18",
+   "close_at": 1797605999999
   },
   {
    "id": "369864",
@@ -245,6 +202,20 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "372080",
+   "title": "감다쌀 릴스 챌린지",
+   "organizer": "사단법인 한국쌀산업연합회",
+   "url": "https://linkareer.com/activity/372080",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "371730",
@@ -553,6 +524,20 @@
    ],
    "deadline": "2026-12-20",
    "close_at": 1797778799999
+  },
+  {
+   "id": "372081",
+   "title": "Sh수협보험 12월 인스타그램 이벤트 <복이의 잃어버린 산타 모자를 찾아라!>",
+   "organizer": "Sh수협보험",
+   "url": "https://linkareer.com/activity/372081",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-21",
+   "close_at": 1797865199999
   },
   {
    "id": "371971",
@@ -1002,6 +987,20 @@
    "close_at": 1798297199999
   },
   {
+   "id": "372071",
+   "title": "[부산국제단편영화제] 오퍼레이션 키노 16기 참가자 모집",
+   "organizer": "부산국제단편영화제",
+   "url": "https://linkareer.com/activity/372071",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
+  },
+  {
    "id": "371391",
    "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
    "organizer": "스마트크리에이터",
@@ -1102,6 +1101,21 @@
    ],
    "deadline": "2026-12-27",
    "close_at": 1798383599999
+  },
+  {
+   "id": "372075",
+   "title": "TH ENM 걸그룹 오디션",
+   "organizer": "TH ENM",
+   "url": "https://linkareer.com/activity/372075",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "청소년",
+    "대학생"
+   ],
+   "deadline": "2026-12-28",
+   "close_at": 1798469999999
   },
   {
    "id": "371581",
@@ -2326,6 +2340,20 @@
    "close_at": 1798901999999
   },
   {
+   "id": "372076",
+   "title": "프뢰벨 창립 50주년 기념 가족사랑 공모전",
+   "organizer": "프뢰벨",
+   "url": "https://linkareer.com/activity/372076",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
+  },
+  {
    "id": "371943",
    "title": "프뢰벨 가족사랑 공모전",
    "organizer": "프뢰벨",
@@ -2612,6 +2640,21 @@
    "close_at": 1799420399999
   },
   {
+   "id": "372070",
+   "title": "제25회 시작신인상 공모전",
+   "organizer": "(주)천년의시작",
+   "url": "https://linkareer.com/activity/372070",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
    "id": "371727",
    "title": "제 1회 에임무비 AI 영화 공모전",
    "organizer": "에임무비",
@@ -2848,6 +2891,21 @@
    "close_at": 1799593199999
   },
   {
+   "id": "372069",
+   "title": "GenRank.com 개발·영상 공모전 2027",
+   "organizer": "주식회사 어크로스",
+   "url": "https://linkareer.com/activity/372069",
+   "categories": [
+    "캐릭터/만화/게임",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-11",
+   "close_at": 1799679599999
+  },
+  {
    "id": "371109",
    "title": "[왕건카레] 전국 AI 숏폼 공모전",
    "organizer": "수라메이커즈",
@@ -3081,6 +3139,20 @@
    "close_at": 1800284399999
   },
   {
+   "id": "372072",
+   "title": "2027년 1월 시인투데이 월간 작품상·신인상 공모",
+   "organizer": "한국문예미디어",
+   "url": "https://linkareer.com/activity/372072",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-20",
+   "close_at": 1800457199999
+  },
+  {
    "id": "359172",
    "title": "[대한구강보건협회] 제59회 2026 구강보건 작품 공모전",
    "organizer": "대한구강보건협회",
@@ -3138,6 +3210,36 @@
    ],
    "deadline": "2027-01-22",
    "close_at": 1800629999999
+  },
+  {
+   "id": "372086",
+   "title": "2026, 2027 브릴리언트 인터내셔널 뮤직 콩쿠르",
+   "organizer": "브릴리언트 인터내셔널 뮤직 콩쿠르",
+   "url": "https://linkareer.com/activity/372086",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-23",
+   "close_at": 1800716399999
+  },
+  {
+   "id": "372084",
+   "title": "인간관계 유통기한",
+   "organizer": "루프웍스",
+   "url": "https://linkareer.com/activity/372084",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-24",
+   "close_at": 1800802799999
   },
   {
    "id": "368167",
@@ -3531,6 +3633,20 @@
    "close_at": 1801925999999
   },
   {
+   "id": "372074",
+   "title": "'숏~폼나는 빙판생활' 숏폼 공모전",
+   "organizer": "서울특별시체육회",
+   "url": "https://linkareer.com/activity/372074",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-09",
+   "close_at": 1802185199999
+  },
+  {
    "id": "368664",
    "title": "Scientific Figure 학생상 과학 논문 그림 공모",
    "organizer": "Scientific Figure",
@@ -3643,6 +3759,20 @@
    ],
    "deadline": "2027-02-24",
    "close_at": 1803481199999
+  },
+  {
+   "id": "372077",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "organizer": "컴투스",
+   "url": "https://linkareer.com/activity/372077",
+   "categories": [
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-25",
+   "close_at": 1803567599999
   },
   {
    "id": "370492",
