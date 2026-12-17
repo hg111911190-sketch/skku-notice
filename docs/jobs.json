@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:13",
+ "updated": "2026-12-17 15:01",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -124,45 +124,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-12 08:39",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-368621",
-   "source": "linkareer",
-   "company": "한전원자력연료",
-   "title": "[한전원자력연료] 2026년도 하반기 신입직원 채용",
-   "url": "https://linkareer.com/activity/368621",
-   "apply_url": "https://www.knfc.co.kr/",
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "fields": [
-    "사무/문서관리",
-    "전체",
-    "AI/ML엔지니어",
-    "QA/기술지원",
-    "설비/기계유지보수",
-    "전기/전자/반도체",
-    "기계설계/CAD",
-    "전체"
-   ],
-   "auto": "",
-   "areas": [
-    "prod",
-    "power",
-    "hw"
-   ],
-   "jobs": [
-    "설비/기계유지보수",
-    "전기/전자/반도체"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-03 11:29",
    "also": []
   },
   {
