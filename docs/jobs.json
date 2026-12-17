@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 15:01",
+ "updated": "2026-12-17 22:17",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -87,43 +87,6 @@
    "basis": "본문",
    "source_name": "학교 공지",
    "first_seen": "2026-12-16 14:59",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-370845",
-   "source": "linkareer",
-   "company": "한국생산기술연구원",
-   "title": "[한국생산기술연구원] 2026년 제39차 직원(체험형인턴) 공개채용",
-   "url": "https://linkareer.com/activity/370845",
-   "apply_url": "https://www.kitech.re.kr/",
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "fields": [
-    "사무/문서관리",
-    "생산/공정관리",
-    "전체",
-    "전기/전자/반도체",
-    "화학/에너지/환경",
-    "바이오/제약연구개발",
-    "전체"
-   ],
-   "auto": "",
-   "areas": [
-    "prod",
-    "hw"
-   ],
-   "jobs": [
-    "생산/공정관리",
-    "전기/전자/반도체"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-12 08:39",
    "also": []
   },
   {
@@ -758,6 +721,64 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-16 14:59",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-371987",
+   "source": "linkareer",
+   "company": "주식회사 더파운더즈",
+   "title": "[더파운더즈] 일본 B2C 출고/배송 지원 단기 인턴",
+   "url": "https://linkareer.com/activity/371987",
+   "apply_url": "https://thefounders.careers/",
+   "start": "2026-12-17",
+   "end": "2027-03-17",
+   "fields": [
+    "무역사무/수출입/통관",
+    "구매/자재관리",
+    "물류/SCM관리",
+    "배송/운송/화물"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "구매/자재관리"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-17 22:17",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-371931",
+   "source": "linkareer",
+   "company": "오비맥주",
+   "title": "[오비맥주] 이천공장 품질보증팀 기술직 정규직 전환형 인턴 채용",
+   "url": "https://linkareer.com/activity/371931",
+   "apply_url": "https://www.ob.co.kr/",
+   "start": "2026-12-17",
+   "end": "2026-12-20",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)",
+    "품질"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "no",
+   "reason": "졸업자 대상",
+   "evidence": "기기 관리 및 유지보수 [자격요건] • 전문 학사 이상 • 교대근무 및 주/야간 근무 가능한 자 [우",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-17 22:17",
    "also": []
   },
   {
