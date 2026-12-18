@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:05",
+ "updated": "2026-12-18 15:00",
  "source_ok": true,
  "items": [
   {
@@ -202,6 +202,20 @@
    ],
    "deadline": "2026-12-18",
    "close_at": 1797605999999
+  },
+  {
+   "id": "372170",
+   "title": "2026 인천시민과 함께하는 성탄트리 사진공모전",
+   "organizer": "인천광역시기독교총연합회",
+   "url": "https://linkareer.com/activity/372170",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-20",
+   "close_at": 1797778799999
   },
   {
    "id": "372080",
@@ -870,6 +884,20 @@
    ],
    "deadline": "2026-12-24",
    "close_at": 1798124399999
+  },
+  {
+   "id": "372228",
+   "title": "청년이음 | 서천 청년정책 아이디어 공모전",
+   "organizer": "서천군",
+   "url": "https://linkareer.com/activity/372228",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-25",
+   "close_at": 1798210799999
   },
   {
    "id": "370823",
@@ -2921,6 +2949,64 @@
    "close_at": 1799679599999
   },
   {
+   "id": "372183",
+   "title": "영월문화관광재단 CI 로고 디자인 공모전",
+   "organizer": "링커리어",
+   "url": "https://linkareer.com/activity/372183",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-12",
+   "close_at": 1799765999999
+  },
+  {
+   "id": "372184",
+   "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+   "organizer": "부산앵커센터",
+   "url": "https://linkareer.com/activity/372184",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
+   "id": "372178",
+   "title": "[주한 네덜란드 대사관] 네덜란드인 박연 조선 도착 400주년 기념 로고 디자인 공모전",
+   "organizer": "주한 네덜란드 대사관",
+   "url": "https://linkareer.com/activity/372178",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
+   "id": "372177",
+   "title": "[주한이스라엘대사관] 마스코트 캐릭터 공모전",
+   "organizer": "주한이스라엘대사관",
+   "url": "https://linkareer.com/activity/372177",
+   "categories": [
+    "디자인/순수미술/공예",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
    "id": "371728",
    "title": "『수필가』 2027년 봄호 신인등단 작품 공모전",
    "organizer": "주식회사 수필가",
@@ -3325,6 +3411,20 @@
    ],
    "deadline": "2027-01-30",
    "close_at": 1801321199999
+  },
+  {
+   "id": "372188",
+   "title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
+   "organizer": "남이섬",
+   "url": "https://linkareer.com/activity/372188",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
   },
   {
    "id": "371585",
