@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 15:00",
+ "updated": "2026-12-18 21:00",
  "source_ok": true,
  "items": [
   {
@@ -299,22 +299,6 @@
    ],
    "targets": [
     "대상 제한 없음"
-   ],
-   "deadline": "2026-12-20",
-   "close_at": 1797778799999
-  },
-  {
-   "id": "370690",
-   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
-   "organizer": "베이글코드",
-   "url": "https://linkareer.com/activity/370690",
-   "categories": [
-    "캐릭터/만화/게임",
-    "과학/공학"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
    ],
    "deadline": "2026-12-20",
    "close_at": 1797778799999
@@ -730,6 +714,20 @@
    "close_at": 1797951599999
   },
   {
+   "id": "372136",
+   "title": "[동우농산/그린너트] 팔로워 0명도 OK! 숏폼 크리에이터 모집",
+   "organizer": "동우농산(주)",
+   "url": "https://linkareer.com/activity/372136",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-23",
+   "close_at": 1798037999999
+  },
+  {
    "id": "371960",
    "title": "2026 청년 1인가구 건강레시피북 활용 조리 영상 공모전",
    "organizer": "보건복지부",
@@ -1015,6 +1013,20 @@
    "close_at": 1798297199999
   },
   {
+   "id": "372275",
+   "title": "2026 Winter | 제4회 ICANEWS 국제 논문대회",
+   "organizer": "ICANEWS Global Research",
+   "url": "https://linkareer.com/activity/372275",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
+  },
+  {
    "id": "372071",
    "title": "[부산국제단편영화제] 오퍼레이션 키노 16기 참가자 모집",
    "organizer": "부산국제단편영화제",
@@ -1054,6 +1066,22 @@
    ],
    "targets": [
     "대학생"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
+  },
+  {
+   "id": "370690",
+   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "organizer": "베이글코드",
+   "url": "https://linkareer.com/activity/370690",
+   "categories": [
+    "캐릭터/만화/게임",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
    ],
    "deadline": "2026-12-27",
    "close_at": 1798383599999
@@ -2366,6 +2394,20 @@
    ],
    "deadline": "2027-01-02",
    "close_at": 1798901999999
+  },
+  {
+   "id": "372231",
+   "title": "2027년 서귀포시 스타트업타운 입주기업 3기 모집 (~01/03)",
+   "organizer": "재단법인 넥스트챌린지",
+   "url": "https://linkareer.com/activity/372231",
+   "categories": [
+    "창업"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
   },
   {
    "id": "372076",
