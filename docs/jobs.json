@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:41",
+ "updated": "2026-12-18 18:44",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -751,6 +751,40 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-17 22:17",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-372192",
+   "source": "linkareer",
+   "company": "씨드앤",
+   "title": "[씨드앤] R&D 인턴",
+   "url": "https://linkareer.com/activity/372192",
+   "apply_url": "https://www.seedn.co.kr/",
+   "start": "2026-12-18",
+   "end": "2027-03-18",
+   "fields": [
+    "AI/ML엔지니어",
+    "전기/전자/반도체",
+    "화학/에너지/환경",
+    "기계설계/CAD",
+    "건축/인테리어설계",
+    "전기/소방/설비"
+   ],
+   "auto": "",
+   "areas": [
+    "hw"
+   ],
+   "jobs": [
+    "전기/전자/반도체"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
+   "evidence": "자 하시는 분 ㆍ2년제 이상 대학을 졸업하셨거나 졸업 예정이신 분 ㆍ도메인 지식 및 논리적 사고와 데이터",
+   "basis": "OCR",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-18 18:44",
    "also": []
   },
   {
