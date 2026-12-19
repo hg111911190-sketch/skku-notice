@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 14:53",
+ "updated": "2026-12-19 20:10",
  "sources": [
   {
    "id": "skku",
@@ -29,13 +29,24 @@
  "items": [
   {
    "source": "skku",
+   "id": "skku-142828",
+   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
+   "category": "채용/모집",
+   "dept": "이상준",
+   "date": "2026-12-19",
+   "views": 10264,
+   "pinned": true
+  },
+  {
+   "source": "skku",
    "id": "skku-142951",
    "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집 (~12/21(월) 14:00)",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142951",
    "category": "채용/모집",
    "dept": "박성철",
    "date": "2026-12-18",
-   "views": 36402,
+   "views": 39745,
    "pinned": true
   },
   {
@@ -46,7 +57,7 @@
    "category": "행사/세미나",
    "dept": "김시은",
    "date": "2026-12-18",
-   "views": 6827,
+   "views": 7154,
    "pinned": false
   },
   {
@@ -57,7 +68,7 @@
    "category": "채용/모집",
    "dept": "라호윤",
    "date": "2026-12-18",
-   "views": 3450,
+   "views": 4050,
    "pinned": false
   },
   {
@@ -68,7 +79,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-18",
-   "views": 2716,
+   "views": 3219,
    "pinned": false
   },
   {
@@ -79,7 +90,7 @@
    "category": "채용/모집",
    "dept": "대학혁신과공유센터",
    "date": "2026-12-18",
-   "views": 70198,
+   "views": 71185,
    "pinned": false
   },
   {
@@ -90,7 +101,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-18",
-   "views": 5625,
+   "views": 6463,
    "pinned": false
   },
   {
@@ -101,7 +112,7 @@
    "category": "채용/모집",
    "dept": "조현우",
    "date": "2026-12-18",
-   "views": 5542,
+   "views": 6459,
    "pinned": false
   },
   {
@@ -112,7 +123,7 @@
    "category": "채용/모집",
    "dept": "민효원",
    "date": "2026-12-18",
-   "views": 85623,
+   "views": 86544,
    "pinned": false
   },
   {
@@ -123,7 +134,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-18",
-   "views": 3521,
+   "views": 3947,
    "pinned": false
   },
   {
@@ -134,7 +145,7 @@
    "category": "채용/모집",
    "dept": "김유리",
    "date": "2026-12-18",
-   "views": 5477,
+   "views": 5699,
    "pinned": false
   },
   {
@@ -145,7 +156,7 @@
    "category": "채용/모집",
    "dept": "김유리",
    "date": "2026-12-18",
-   "views": 4161,
+   "views": 4689,
    "pinned": false
   },
   {
@@ -156,7 +167,7 @@
    "category": "일반",
    "dept": "트랜스미디어연구소",
    "date": "2026-12-17",
-   "views": 25787,
+   "views": 28488,
    "pinned": true
   },
   {
@@ -167,7 +178,7 @@
    "category": "채용/모집",
    "dept": "트랜스미디어연구소",
    "date": "2026-12-17",
-   "views": 33278,
+   "views": 36874,
    "pinned": true
   },
   {
@@ -178,7 +189,7 @@
    "category": "학사",
    "dept": "조현우",
    "date": "2026-12-17",
-   "views": 43743,
+   "views": 47370,
    "pinned": true
   },
   {
@@ -189,7 +200,7 @@
    "category": "채용/모집",
    "dept": "디지털교육혁신원",
    "date": "2026-12-17",
-   "views": 150362,
+   "views": 151799,
    "pinned": false
   },
   {
@@ -200,7 +211,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-17",
-   "views": 5532,
+   "views": 6078,
    "pinned": false
   },
   {
@@ -211,7 +222,7 @@
    "category": "행사/세미나",
    "dept": "연구기획팀",
    "date": "2026-12-17",
-   "views": 4735,
+   "views": 5081,
    "pinned": false
   },
   {
@@ -222,7 +233,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-17",
-   "views": 5650,
+   "views": 5938,
    "pinned": false
   },
   {
@@ -233,7 +244,7 @@
    "category": "채용/모집",
    "dept": "장예슬",
    "date": "2026-12-17",
-   "views": 5652,
+   "views": 6132,
    "pinned": false
   },
   {
@@ -244,7 +255,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-17",
-   "views": 3783,
+   "views": 3927,
    "pinned": false
   },
   {
@@ -255,7 +266,7 @@
    "category": "장학",
    "dept": "국제교류팀",
    "date": "2026-12-17",
-   "views": 5174,
+   "views": 5419,
    "pinned": false
   },
   {
@@ -266,18 +277,7 @@
    "category": "장학",
    "dept": "의료인공지능융합인재양성사업단",
    "date": "2026-12-17",
-   "views": 29533,
-   "pinned": false
-  },
-  {
-   "source": "skku",
-   "id": "skku-142828",
-   "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
-   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
-   "category": "채용/모집",
-   "dept": "이상준",
-   "date": "2026-12-17",
-   "views": 9063,
+   "views": 29778,
    "pinned": false
   },
   {
@@ -288,7 +288,7 @@
    "category": "채용/모집",
    "dept": "학생지원팀",
    "date": "2026-12-17",
-   "views": 3321,
+   "views": 3465,
    "pinned": false
   },
   {
@@ -299,7 +299,7 @@
    "category": "채용/모집",
    "dept": "총괄지원팀",
    "date": "2026-12-17",
-   "views": 4934,
+   "views": 5197,
    "pinned": false
   },
   {
@@ -310,7 +310,7 @@
    "category": "채용/모집",
    "dept": "총괄지원팀",
    "date": "2026-12-17",
-   "views": 4143,
+   "views": 4431,
    "pinned": false
   },
   {
@@ -321,7 +321,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-12-17",
-   "views": 712,
+   "views": 741,
    "pinned": false
   },
   {
@@ -332,7 +332,7 @@
    "category": "채용/모집",
    "dept": "이유진",
    "date": "2026-12-16",
-   "views": 65857,
+   "views": 69398,
    "pinned": true
   },
   {
@@ -343,7 +343,7 @@
    "category": "채용/모집",
    "dept": "김도연",
    "date": "2026-12-16",
-   "views": 69889,
+   "views": 73834,
    "pinned": true
   },
   {
@@ -354,7 +354,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-16",
-   "views": 5157,
+   "views": 5335,
    "pinned": false
   },
   {
@@ -365,7 +365,7 @@
    "category": "채용/모집",
    "dept": "견재현",
    "date": "2026-12-16",
-   "views": 33113,
+   "views": 33437,
    "pinned": false
   },
   {
@@ -376,7 +376,7 @@
    "category": "행사/세미나",
    "dept": "학생지원팀",
    "date": "2026-12-16",
-   "views": 33328,
+   "views": 33906,
    "pinned": false
   },
   {
@@ -387,7 +387,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-16",
-   "views": 6059,
+   "views": 6251,
    "pinned": false
   },
   {
@@ -398,7 +398,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-16",
-   "views": 5746,
+   "views": 6027,
    "pinned": false
   },
   {
@@ -409,7 +409,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-16",
-   "views": 5781,
+   "views": 5979,
    "pinned": false
   },
   {
@@ -420,7 +420,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-16",
-   "views": 22315,
+   "views": 22757,
    "pinned": false
   },
   {
@@ -431,7 +431,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-16",
-   "views": 30682,
+   "views": 31016,
    "pinned": false
   },
   {
@@ -442,7 +442,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-12-16",
-   "views": 517,
+   "views": 541,
    "pinned": false
   },
   {
@@ -453,7 +453,7 @@
    "category": "채용/모집",
    "dept": "안치복",
    "date": "2026-12-15",
-   "views": 90873,
+   "views": 95032,
    "pinned": true
   },
   {
@@ -464,7 +464,7 @@
    "category": "채용/모집",
    "dept": "박현준",
    "date": "2026-12-15",
-   "views": 107041,
+   "views": 110728,
    "pinned": true
   },
   {
@@ -475,8 +475,19 @@
    "category": "채용/모집",
    "dept": "홍수경",
    "date": "2026-12-15",
-   "views": 125543,
+   "views": 129252,
    "pinned": true
+  },
+  {
+   "source": "skku",
+   "id": "skku-142898",
+   "title": "2027년도 DB김준기문화재단 \"드림리더\" 장학생 모집 안내",
+   "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142898",
+   "category": "장학",
+   "dept": "성균관대학교 장학담당",
+   "date": "2026-12-15",
+   "views": 11881,
+   "pinned": false
   },
   {
    "source": "eee",
@@ -486,7 +497,7 @@
    "category": "취업",
    "dept": "전자전기공학부",
    "date": "2026-12-15",
-   "views": 1293,
+   "views": 1381,
    "pinned": false
   },
   {
@@ -497,7 +508,7 @@
    "category": "채용/모집",
    "dept": "이준석",
    "date": "2026-12-14",
-   "views": 123629,
+   "views": 127494,
    "pinned": true
   },
   {
@@ -508,7 +519,7 @@
    "category": "행사/세미나",
    "dept": "최가람",
    "date": "2026-12-14",
-   "views": 196307,
+   "views": 199758,
    "pinned": true
   },
   {
@@ -519,7 +530,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-12-14",
-   "views": 952,
+   "views": 978,
    "pinned": false
   },
   {
@@ -530,7 +541,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-12-14",
-   "views": 2141,
+   "views": 2183,
    "pinned": true
   },
   {
@@ -541,7 +552,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-12-14",
-   "views": 7681,
+   "views": 7819,
    "pinned": true
   },
   {
@@ -552,7 +563,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-11",
-   "views": 156084,
+   "views": 159381,
    "pinned": true
   },
   {
@@ -563,7 +574,7 @@
    "category": "채용/모집",
    "dept": "박찬환",
    "date": "2026-12-11",
-   "views": 164299,
+   "views": 167676,
    "pinned": true
   },
   {
@@ -574,7 +585,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-12-11",
-   "views": 1058,
+   "views": 1081,
    "pinned": false
   },
   {
@@ -585,7 +596,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-12-11",
-   "views": 5008,
+   "views": 5038,
    "pinned": false
   },
   {
@@ -596,7 +607,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-12-07",
-   "views": 5707,
+   "views": 5752,
    "pinned": false
   },
   {
@@ -607,7 +618,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-11-30",
-   "views": 1466,
+   "views": 1479,
    "pinned": false
   },
   {
@@ -618,7 +629,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-26",
-   "views": 3491,
+   "views": 3501,
    "pinned": false
   },
   {
@@ -629,7 +640,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 3325,
+   "views": 3382,
    "pinned": false
   },
   {
@@ -640,7 +651,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 1826,
+   "views": 1834,
    "pinned": false
   },
   {
@@ -651,7 +662,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-25",
-   "views": 5238,
+   "views": 5276,
    "pinned": false
   },
   {
@@ -662,7 +673,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-25",
-   "views": 4940,
+   "views": 4954,
    "pinned": false
   },
   {
@@ -673,7 +684,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-24",
-   "views": 3168,
+   "views": 3186,
    "pinned": false
   },
   {
@@ -684,7 +695,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-18",
-   "views": 2200,
+   "views": 2211,
    "pinned": false
   },
   {
@@ -695,7 +706,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-16",
-   "views": 6123,
+   "views": 6140,
    "pinned": false
   },
   {
@@ -706,7 +717,7 @@
    "category": "행사/세미나",
    "dept": "전자전기공학부",
    "date": "2026-11-12",
-   "views": 1836,
+   "views": 1846,
    "pinned": false
   },
   {
@@ -717,7 +728,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-12",
-   "views": 714,
+   "views": 726,
    "pinned": false
   },
   {
@@ -728,7 +739,7 @@
    "category": "장학",
    "dept": "admin",
    "date": "2026-11-11",
-   "views": 4348,
+   "views": 4372,
    "pinned": false
   },
   {
@@ -739,7 +750,7 @@
    "category": "채용/모집",
    "dept": "전자전기공학부",
    "date": "2026-11-11",
-   "views": 4056,
+   "views": 4083,
    "pinned": false
   },
   {
@@ -750,7 +761,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-10",
-   "views": 1560,
+   "views": 1568,
    "pinned": false
   },
   {
@@ -761,7 +772,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-10",
-   "views": 7525,
+   "views": 7562,
    "pinned": false
   },
   {
@@ -772,7 +783,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-11-09",
-   "views": 1824,
+   "views": 1833,
    "pinned": false
   },
   {
@@ -783,7 +794,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-09",
-   "views": 1050,
+   "views": 1053,
    "pinned": false
   },
   {
@@ -794,7 +805,7 @@
    "category": "",
    "dept": "미래차부트캠프사업",
    "date": "2026-11-04",
-   "views": 286,
+   "views": 288,
    "pinned": false
   },
   {
@@ -805,7 +816,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-11-04",
-   "views": 282,
+   "views": 286,
    "pinned": false
   },
   {
@@ -816,7 +827,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-11-03",
-   "views": 2545,
+   "views": 2553,
    "pinned": false
   },
   {
@@ -827,7 +838,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-30",
-   "views": 5464,
+   "views": 5482,
    "pinned": false
   },
   {
@@ -838,7 +849,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-10-30",
-   "views": 3895,
+   "views": 3901,
    "pinned": false
   },
   {
@@ -849,7 +860,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-30",
-   "views": 1534,
+   "views": 1562,
    "pinned": false
   },
   {
@@ -860,7 +871,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-29",
-   "views": 2650,
+   "views": 2658,
    "pinned": false
   },
   {
@@ -871,7 +882,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-23",
-   "views": 9358,
+   "views": 9404,
    "pinned": true
   },
   {
@@ -882,7 +893,7 @@
    "category": "취업",
    "dept": "전자전기공학부",
    "date": "2026-10-23",
-   "views": 3698,
+   "views": 3706,
    "pinned": false
   },
   {
@@ -893,7 +904,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-22",
-   "views": 677,
+   "views": 686,
    "pinned": false
   },
   {
@@ -904,7 +915,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-22",
-   "views": 407,
+   "views": 409,
    "pinned": false
   },
   {
@@ -915,7 +926,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-10-19",
-   "views": 7460,
+   "views": 7509,
    "pinned": false
   },
   {
@@ -926,7 +937,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-19",
-   "views": 6554,
+   "views": 6561,
    "pinned": false
   },
   {
@@ -937,7 +948,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-16",
-   "views": 12418,
+   "views": 12462,
    "pinned": true
   },
   {
@@ -948,7 +959,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-16",
-   "views": 12251,
+   "views": 12277,
    "pinned": true
   },
   {
@@ -959,7 +970,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-13",
-   "views": 1225,
+   "views": 1228,
    "pinned": false
   },
   {
@@ -970,7 +981,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-12",
-   "views": 2119,
+   "views": 2124,
    "pinned": false
   },
   {
@@ -981,7 +992,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-10-12",
-   "views": 2165,
+   "views": 2167,
    "pinned": false
   },
   {
@@ -992,7 +1003,7 @@
    "category": "",
    "dept": "IT융합연구원",
    "date": "2026-10-07",
-   "views": 329,
+   "views": 330,
    "pinned": false
   },
   {
@@ -1003,7 +1014,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-09-23",
-   "views": 10493,
+   "views": 10529,
    "pinned": false
   },
   {
@@ -1014,7 +1025,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-23",
-   "views": 2773,
+   "views": 2776,
    "pinned": false
   },
   {
@@ -1036,7 +1047,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 2293,
+   "views": 2295,
    "pinned": false
   },
   {
@@ -1047,7 +1058,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 2805,
+   "views": 2807,
    "pinned": false
   },
   {
@@ -1058,7 +1069,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 2112,
+   "views": 2118,
    "pinned": false
   },
   {
@@ -1069,7 +1080,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-09-21",
-   "views": 6712,
+   "views": 6717,
    "pinned": false
   },
   {
@@ -1091,7 +1102,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 16129,
+   "views": 16160,
    "pinned": true
   },
   {
@@ -1102,7 +1113,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 14376,
+   "views": 14421,
    "pinned": true
   },
   {
@@ -1113,7 +1124,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-09-16",
-   "views": 13651,
+   "views": 13691,
    "pinned": true
   },
   {
@@ -1124,7 +1135,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-09-15",
-   "views": 10672,
+   "views": 10712,
    "pinned": false
   },
   {
@@ -1135,7 +1146,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-09-14",
-   "views": 4481,
+   "views": 4485,
    "pinned": false
   },
   {
@@ -1157,7 +1168,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-09-10",
-   "views": 13300,
+   "views": 13320,
    "pinned": true
   },
   {
@@ -1168,7 +1179,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-09-10",
-   "views": 1256,
+   "views": 1258,
    "pinned": false
   },
   {
@@ -1179,7 +1190,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-09-09",
-   "views": 13137,
+   "views": 13155,
    "pinned": true
   },
   {
@@ -1212,7 +1223,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-09-07",
-   "views": 5540,
+   "views": 5544,
    "pinned": false
   },
   {
@@ -1245,7 +1256,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-08-24",
-   "views": 801,
+   "views": 803,
    "pinned": false
   },
   {
@@ -1278,7 +1289,7 @@
    "category": "채용/모집",
    "dept": "ice",
    "date": "2026-08-18",
-   "views": 10122,
+   "views": 10126,
    "pinned": false
   },
   {
@@ -1300,7 +1311,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-08-14",
-   "views": 3794,
+   "views": 3798,
    "pinned": false
   },
   {
@@ -1344,7 +1355,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-08-11",
-   "views": 3775,
+   "views": 3782,
    "pinned": false
   },
   {
@@ -1366,7 +1377,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-07-20",
-   "views": 2429,
+   "views": 2437,
    "pinned": false
   },
   {
@@ -1377,7 +1388,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-07-16",
-   "views": 839,
+   "views": 841,
    "pinned": false
   },
   {
@@ -1399,7 +1410,7 @@
    "category": "",
    "dept": "ice",
    "date": "2026-06-02",
-   "views": 5034,
+   "views": 5042,
    "pinned": false
   },
   {
@@ -1410,7 +1421,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-29",
-   "views": 2818,
+   "views": 2822,
    "pinned": false
   },
   {
@@ -1421,7 +1432,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-22",
-   "views": 3869,
+   "views": 3872,
    "pinned": false
   },
   {
@@ -1432,7 +1443,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-05-21",
-   "views": 1750,
+   "views": 1752,
    "pinned": false
   },
   {
@@ -1487,7 +1498,7 @@
    "category": "",
    "dept": "정보통신대학",
    "date": "2026-05-04",
-   "views": 4300,
+   "views": 4304,
    "pinned": false
   },
   {
@@ -1498,7 +1509,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-04-09",
-   "views": 6049,
+   "views": 6053,
    "pinned": false
   },
   {
@@ -1509,7 +1520,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-04-07",
-   "views": 11552,
+   "views": 11556,
    "pinned": false
   },
   {
@@ -1520,7 +1531,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-04-01",
-   "views": 5266,
+   "views": 5270,
    "pinned": false
   },
   {
@@ -1542,7 +1553,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-03-19",
-   "views": 3506,
+   "views": 3507,
    "pinned": false
   },
   {
@@ -1564,7 +1575,7 @@
    "category": "일반",
    "dept": "정보통신대학",
    "date": "2026-03-04",
-   "views": 3612,
+   "views": 3616,
    "pinned": false
   },
   {
@@ -1575,7 +1586,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-02-27",
-   "views": 2757,
+   "views": 2761,
    "pinned": false
   },
   {
