@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19 21:21",
+ "updated": "2026-12-20 04:08",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
-  "semesters_done": 5
+  "semesters_done": 6
  },
  "ocr": true,
  "sources": [
@@ -82,7 +82,7 @@
    "jobs": [],
    "intern_type": "학교 공지",
    "status": "ok",
-   "reason": "2학기 이상 이수 (현재 5학기 이수, 6학기 중)",
+   "reason": "2학기 이상 이수 (현재 6학기 이수, 7학기 중)",
    "evidence": "참가자격을 충족하는 자 ▷ 2학년 이상 재학생(2학기 이상 이수자) ▷ 2027-1학기 등록 가능자 ▷",
    "basis": "본문",
    "source_name": "학교 공지",
