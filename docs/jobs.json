@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:28",
+ "updated": "2026-12-21 04:22",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -87,36 +87,6 @@
    "basis": "본문",
    "source_name": "학교 공지",
    "first_seen": "2026-12-16 14:59",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-370833",
-   "source": "linkareer",
-   "company": "셰플러코리아",
-   "title": "[셰플러코리아] 12월 수시 채용",
-   "url": "https://linkareer.com/activity/370833",
-   "apply_url": "https://www.vitesco-technologies.com/",
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "fields": [
-    "인사/채용/노무",
-    "생산/공정관리"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [
-    "생산/공정관리"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "졸업예정자 대상 (졸업 시기 미기재)",
-   "evidence": "ts 기계/전기/전자공학 또는 관련학과 학사 이상 졸업예정자 지원 가능 MS OFFICE 및 CAD 활용능력",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-12 08:39",
    "also": []
   },
   {
@@ -689,69 +659,6 @@
    "source_name": "링커리어",
    "first_seen": "2026-12-18 18:44",
    "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-371931",
-   "source": "linkareer",
-   "company": "오비맥주",
-   "title": "[오비맥주] 이천공장 품질보증팀 기술직 정규직 전환형 인턴 채용",
-   "url": "https://linkareer.com/activity/371931",
-   "apply_url": "https://www.ob.co.kr/",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "fields": [
-    "품질관리(QC/QA)"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질관리(QC/QA)",
-    "품질"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "졸업자 대상",
-   "evidence": "기기 관리 및 유지보수 [자격요건] • 전문 학사 이상 • 교대근무 및 주/야간 근무 가능한 자 [우",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-17 22:17",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-370702",
-   "source": "linkareer",
-   "company": "케이씨텍",
-   "title": "[케이씨텍] [채용연계형 인턴] 반도체 Cleaning 장비 공정 담당자(이천/청주/용인)",
-   "url": "https://linkareer.com/activity/370702",
-   "apply_url": "",
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "fields": [
-    "전체"
-   ],
-   "auto": "",
-   "areas": [
-    "prod"
-   ],
-   "jobs": [
-    "반도체",
-    "공정"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "2027년 2월 졸업예정 대상",
-   "evidence": "수행 [자격요건] - 4년제 정규대학 졸업(2027년 2월 예정 포함) 화학공학·신소반도체재·기계/전자공학",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-11 14:56",
-   "also": [
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107647"
-    }
-   ]
   },
   {
    "general": false,
