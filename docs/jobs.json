@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:27",
+ "updated": "2026-12-21 19:44",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -36,6 +36,33 @@
   "emb": "임베디드"
  },
  "items": [
+  {
+   "general": false,
+   "id": "lk-372608",
+   "source": "linkareer",
+   "company": "기아",
+   "title": "[기아] 2026 기아 기술직 인턴 K",
+   "url": "https://linkareer.com/activity/372608",
+   "apply_url": "https://www.kia.com/kr",
+   "start": "2026-12-18",
+   "end": "2026-12-28",
+   "fields": [
+    "기계/자동차/조선"
+   ],
+   "auto": "현대자동차그룹",
+   "areas": [
+    "auto"
+   ],
+   "jobs": [],
+   "intern_type": "체험형 인턴",
+   "status": "ok",
+   "reason": "학력 무관 (고졸 이상)",
+   "evidence": "교육 및 서비스센터 현장실습 [자격요건] ● 고등학교 졸업 이상의 학력을 보유한 분 ● 본 인턴K 전 과정 참여",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-21 19:44",
+   "also": []
+  },
   {
    "general": false,
    "id": "lk-367559",
@@ -117,6 +144,33 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-372447",
+   "source": "linkareer",
+   "company": "대한항공씨앤디서비스",
+   "title": "[대한항공 C&D] 2027년 상반기 일반직 채용전환형 인턴 수시채용",
+   "url": "https://linkareer.com/activity/372447",
+   "apply_url": "https://www.koreanaircnd.com/",
+   "start": "2026-12-17",
+   "end": "2026-12-27",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-21 19:44",
    "also": []
   },
   {
