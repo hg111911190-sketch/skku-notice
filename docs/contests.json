@@ -1,93 +1,7 @@
 {
- "updated": "2026-12-21 15:34",
+ "updated": "2026-12-22 01:24",
  "source_ok": true,
  "items": [
-  {
-   "id": "372081",
-   "title": "Sh수협보험 12월 인스타그램 이벤트 <복이의 잃어버린 산타 모자를 찾아라!>",
-   "organizer": "Sh수협보험",
-   "url": "https://linkareer.com/activity/372081",
-   "categories": [
-    "기타"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
-  {
-   "id": "371971",
-   "title": "세종사이버대학교 유튜버학과 AI숏폼 공모전",
-   "organizer": "세종사이버대 유튜버학과",
-   "url": "https://linkareer.com/activity/371971",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
-  {
-   "id": "371671",
-   "title": "양동시장 브랜드슬로건 공모전",
-   "organizer": "(재)광주광역시경제진흥상생일자리재단",
-   "url": "https://linkareer.com/activity/371671",
-   "categories": [
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
-  {
-   "id": "370831",
-   "title": "남원 IC 명칭 변경 시민 의견 수렴 이벤트",
-   "organizer": "남원시",
-   "url": "https://linkareer.com/activity/370831",
-   "categories": [
-    "네이밍/슬로건"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
-  {
-   "id": "370751",
-   "title": "굿즈 창업 꿈나무 모집! 연무랑길 올빼미 굿즈 팝업",
-   "organizer": "맨땅에헤딩즈",
-   "url": "https://linkareer.com/activity/370751",
-   "categories": [
-    "기획/아이디어",
-    "광고/마케팅"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
-  {
-   "id": "369171",
-   "title": "2026 LangChain Personal Agent Hackathon",
-   "organizer": "(주)인공지능팩토리",
-   "url": "https://linkareer.com/activity/369171",
-   "categories": [
-    "기획/아이디어",
-    "과학/공학"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-21",
-   "close_at": 1797865199999
-  },
   {
    "id": "371038",
    "title": "제16차 미래 건강전략 포럼",
@@ -638,6 +552,20 @@
    "close_at": 1798383599999
   },
   {
+   "id": "372699",
+   "title": "2027 제주들불축제 전국 아이디어 공모",
+   "organizer": "제주들불축제사무국",
+   "url": "https://linkareer.com/activity/372699",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-28",
+   "close_at": 1798469999999
+  },
+  {
    "id": "372075",
    "title": "TH ENM 걸그룹 오디션",
    "organizer": "TH ENM",
@@ -842,6 +770,20 @@
    "close_at": 1798556399999
   },
   {
+   "id": "372689",
+   "title": "2027년 하반기 개관 예정 소사도서관 명칭 공모",
+   "organizer": "부천시",
+   "url": "https://linkareer.com/activity/372689",
+   "categories": [
+    "네이밍/슬로건"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-30",
+   "close_at": 1798642799999
+  },
+  {
    "id": "371962",
    "title": "파워그래핀동전패치 단상자 디자인 공모전",
    "organizer": "주식회사 금산패드",
@@ -942,6 +884,20 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "372681",
+   "title": "2027 상주곶감축제 상주 곶감 디저트 다식 경연대회",
+   "organizer": "상주시",
+   "url": "https://linkareer.com/activity/372681",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "371973",
@@ -1903,6 +1859,21 @@
    "close_at": 1798988399999
   },
   {
+   "id": "371963",
+   "title": "EY한영-JA Growth to Professional 2027 대학생 참가자  모집",
+   "organizer": "사단법인제이에이코리아",
+   "url": "https://linkareer.com/activity/371963",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
+  },
+  {
    "id": "371943",
    "title": "프뢰벨 가족사랑 공모전",
    "organizer": "프뢰벨",
@@ -2528,6 +2499,35 @@
    "close_at": 1799765999999
   },
   {
+   "id": "372691",
+   "title": "제15회 디아스포라영화제 출품작 공모",
+   "organizer": "인천광역시",
+   "url": "https://linkareer.com/activity/372691",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
+   "id": "372551",
+   "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+   "organizer": "부산앵커센터",
+   "url": "https://linkareer.com/activity/372551",
+   "categories": [
+    "사진/영상/UCC",
+    "기타"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-15",
+   "close_at": 1800025199999
+  },
+  {
    "id": "372184",
    "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
    "organizer": "부산앵커센터",
@@ -2702,6 +2702,21 @@
    "close_at": 1800025199999
   },
   {
+   "id": "372611",
+   "title": "대성 AI영상광고 공모전",
+   "organizer": "대성히트에너시스",
+   "url": "https://linkareer.com/activity/372611",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
+  },
+  {
    "id": "371088",
    "title": "제88회 시샘 송년 시낭송회 제15회 백석시노래말꽃놀이 최종회",
    "organizer": "시샘시낭송협회",
@@ -2760,6 +2775,20 @@
    "close_at": 1800197999999
   },
   {
+   "id": "372710",
+   "title": "탄소공(Zero)감(減) 비법 공모",
+   "organizer": "서울특별시 도봉구",
+   "url": "https://linkareer.com/activity/372710",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-18",
+   "close_at": 1800284399999
+  },
+  {
    "id": "371158",
    "title": "2027년 천만문화재단 CHUNMAN ART for YOUNG 공모",
    "organizer": "재단법인 천만문화재단",
@@ -2788,6 +2817,21 @@
    ],
    "deadline": "2027-01-18",
    "close_at": 1800284399999
+  },
+  {
+   "id": "372369",
+   "title": "2027년 혜안재단 제2기 미래장학생 모집",
+   "organizer": "재단법인 혜안재단",
+   "url": "https://linkareer.com/activity/372369",
+   "categories": [
+    "학술",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-20",
+   "close_at": 1800457199999
   },
   {
    "id": "372072",
@@ -3426,6 +3470,21 @@
    "close_at": 1803481199999
   },
   {
+   "id": "372407",
+   "title": "(18만원-돈의 설계자 시즌1. 가칭)을 위한 웹툰 캐릭터 & 네이밍 공모전",
+   "organizer": "(주)스페이스피플",
+   "url": "https://linkareer.com/activity/372407",
+   "categories": [
+    "네이밍/슬로건",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-25",
+   "close_at": 1803567599999
+  },
+  {
    "id": "370492",
    "title": "[스페이스피플] 웹툰 캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
    "organizer": "스페이스피플",
@@ -3624,6 +3683,20 @@
    ],
    "deadline": "2027-03-31",
    "close_at": 1806505199999
+  },
+  {
+   "id": "372690",
+   "title": "2027 고래마라톤",
+   "organizer": "울산광역시 남구육상연맹",
+   "url": "https://linkareer.com/activity/372690",
+   "categories": [
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-04-11",
+   "close_at": 1807455599999
   },
   {
    "id": "371150",
