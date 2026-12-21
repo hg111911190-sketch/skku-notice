@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:56",
+ "updated": "2026-12-21 15:34",
  "source_ok": true,
  "items": [
   {
@@ -1989,6 +1989,20 @@
    "close_at": 1799074799999
   },
   {
+   "id": "372531",
+   "title": "제5회 서울예술상 스팍 포커스상 후보작 공모",
+   "organizer": "서울문화재단",
+   "url": "https://linkareer.com/activity/372531",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-05",
+   "close_at": 1799161199999
+  },
+  {
    "id": "371980",
    "title": "제21회 쿨투라 신인상 모집",
    "organizer": "쿨투라",
@@ -2438,6 +2452,21 @@
    ],
    "deadline": "2027-01-10",
    "close_at": 1799593199999
+  },
+  {
+   "id": "372238",
+   "title": "[VIVID] AI 영상 창작 공모전 RE:PLAY 2.5 (총상금 800만원)",
+   "organizer": "ARKaiN(아캐인)",
+   "url": "https://linkareer.com/activity/372238",
+   "categories": [
+    "기획/아이디어",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-11",
+   "close_at": 1799679599999
   },
   {
    "id": "372069",
@@ -3397,20 +3426,6 @@
    "close_at": 1803481199999
   },
   {
-   "id": "372077",
-   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
-   "organizer": "컴투스",
-   "url": "https://linkareer.com/activity/372077",
-   "categories": [
-    "캐릭터/만화/게임"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2027-02-25",
-   "close_at": 1803567599999
-  },
-  {
    "id": "370492",
    "title": "[스페이스피플] 웹툰 캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
    "organizer": "스페이스피플",
@@ -3510,6 +3525,20 @@
    ],
    "deadline": "2027-03-01",
    "close_at": 1803913199999
+  },
+  {
+   "id": "372522",
+   "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집",
+   "organizer": "(사)도이치음악협회",
+   "url": "https://linkareer.com/activity/372522",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-07",
+   "close_at": 1804431599999
   },
   {
    "id": "370818",
