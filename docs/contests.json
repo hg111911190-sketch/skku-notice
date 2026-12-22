@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 13:38",
+ "updated": "2026-12-22 21:16",
  "source_ok": true,
  "items": [
   {
@@ -884,6 +884,34 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "372864",
+   "title": "[주캄보디아 대한민국대사관] 한-캄보디아 재수교 30주년 기념 로고 공모전",
+   "organizer": "주캄보디아 대한민국대사관",
+   "url": "https://linkareer.com/activity/372864",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "372771",
+   "title": "2027 상주곶감축제 상주곶감 디저트 다식 경연대회",
+   "organizer": "상주시곶감축제추진위원회",
+   "url": "https://linkareer.com/activity/372771",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "372681",
@@ -1829,6 +1857,22 @@
    ],
    "deadline": "2027-01-02",
    "close_at": 1798901999999
+  },
+  {
+   "id": "372944",
+   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "organizer": "(주)스타트런",
+   "url": "https://linkareer.com/activity/372944",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
   },
   {
    "id": "372231",
@@ -3022,6 +3066,20 @@
    "close_at": 1801321199999
   },
   {
+   "id": "372865",
+   "title": "2027 중환자실 사랑방 기고문 및 사진 공모",
+   "organizer": "대한중환자의학회",
+   "url": "https://linkareer.com/activity/372865",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
    "id": "372188",
    "title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
    "organizer": "남이섬",
@@ -3293,6 +3351,22 @@
    ],
    "deadline": "2027-02-01",
    "close_at": 1801493999999
+  },
+  {
+   "id": "372856",
+   "title": "한솔제지 제9회 인스퍼어워드(9th INSPER Awards)",
+   "organizer": "한솔제지(주)",
+   "url": "https://linkareer.com/activity/372856",
+   "categories": [
+    "광고/마케팅",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-02-04",
+   "close_at": 1801753199999
   },
   {
    "id": "371578",
