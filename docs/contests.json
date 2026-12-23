@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:00",
+ "updated": "2026-12-23 14:01",
  "source_ok": true,
  "items": [
   {
@@ -165,6 +165,21 @@
    "categories": [
     "기획/아이디어",
     "과학/공학"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-24",
+   "close_at": 1798124399999
+  },
+  {
+   "id": "365130",
+   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
+   "organizer": "비디에이아이(BDAI)",
+   "url": "https://linkareer.com/activity/365130",
+   "categories": [
+    "과학/공학",
+    "학술"
    ],
    "targets": [
     "대학생"
@@ -2100,6 +2115,22 @@
    "close_at": 1799333999999
   },
   {
+   "id": "373090",
+   "title": "[시흥시] 2027년 봄편 「쓰담글판」 문안 공모",
+   "organizer": "시흥시",
+   "url": "https://linkareer.com/activity/373090",
+   "categories": [
+    "네이밍/슬로건",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-08",
+   "close_at": 1799420399999
+  },
+  {
    "id": "366054",
    "title": "2027 에몬스 장학생 [19기] 모집",
    "organizer": "주식회사 에몬스가구",
@@ -2277,21 +2308,6 @@
    "close_at": 1799593199999
   },
   {
-   "id": "365130",
-   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-   "organizer": "비디에이아이(BDAI)",
-   "url": "https://linkareer.com/activity/365130",
-   "categories": [
-    "과학/공학",
-    "학술"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2027-01-10",
-   "close_at": 1799593199999
-  },
-  {
    "id": "365114",
    "title": "AI 역사 콘텐츠 공모전",
    "organizer": "이오고대사연구소",
@@ -2437,6 +2453,20 @@
    ],
    "deadline": "2027-01-12",
    "close_at": 1799765999999
+  },
+  {
+   "id": "373043",
+   "title": "2027 창작뮤지컬 <청산> 배역·아역·앙상블 공개 오디션",
+   "organizer": "씨프렌즈",
+   "url": "https://linkareer.com/activity/373043",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-13",
+   "close_at": 1799852399999
   },
   {
    "id": "372691",
@@ -2960,6 +2990,20 @@
    ],
    "deadline": "2027-01-30",
    "close_at": 1801321199999
+  },
+  {
+   "id": "373113",
+   "title": "파세오 브랜드 패키지 디자인 공모전",
+   "organizer": "모나리자",
+   "url": "https://linkareer.com/activity/373113",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
   },
   {
    "id": "372865",
