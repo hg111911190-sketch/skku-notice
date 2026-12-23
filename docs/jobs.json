@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:27",
+ "updated": "2026-12-23 19:15",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -698,6 +698,36 @@
   },
   {
    "general": false,
+   "id": "lk-373073",
+   "source": "linkareer",
+   "company": "주식회사 더파운더즈",
+   "title": "[ANUA] SCM 품질팀 QA 단기인턴",
+   "url": "https://linkareer.com/activity/373073",
+   "apply_url": "https://thefounders.careers/",
+   "start": "2026-12-23",
+   "end": "2027-03-23",
+   "fields": [
+    "품질관리(QC/QA)",
+    "물류/SCM관리"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)",
+    "품질",
+    "scm"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "OCR",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-23 19:15",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-373039",
    "source": "linkareer",
    "company": "주식회사 라라스윗",
@@ -776,6 +806,33 @@
      "url": "https://jasoseol.com/recruit/106748"
     }
    ]
+  },
+  {
+   "general": false,
+   "id": "lk-373107",
+   "source": "linkareer",
+   "company": "바이오노트",
+   "title": "[바이오노트] [계약직/경력무관] QA1팀 인재채용_12월",
+   "url": "https://linkareer.com/activity/373107",
+   "apply_url": "https://www.bionote.co.kr/",
+   "start": "2026-12-23",
+   "end": "2027-01-03",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "no",
+   "reason": "졸업자 대상",
+   "evidence": "부적합/일탈 업무 담당자 [지원자격] - 학사 이상 - 생명과학 계열 전공자 - MS Offi",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-23 19:15",
+   "also": []
   },
   {
    "general": false,
