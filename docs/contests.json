@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 14:01",
+ "updated": "2026-12-23 21:00",
  "source_ok": true,
  "items": [
   {
@@ -315,6 +315,20 @@
    ],
    "deadline": "2026-12-26",
    "close_at": 1798297199999
+  },
+  {
+   "id": "373223",
+   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+   "organizer": "(주)애드플래닛커뮤니케이션",
+   "url": "https://linkareer.com/activity/373223",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-27",
+   "close_at": 1798383599999
   },
   {
    "id": "372275",
@@ -795,6 +809,21 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "373174",
+   "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
+   "organizer": "남서울대학교 교양대학",
+   "url": "https://linkareer.com/activity/373174",
+   "categories": [
+    "광고/마케팅",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "372864",
@@ -2469,6 +2498,20 @@
    "close_at": 1799852399999
   },
   {
+   "id": "373195",
+   "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
+   "organizer": "플레디스엔터테인먼트 / 데프실용음악학원",
+   "url": "https://linkareer.com/activity/373195",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-14",
+   "close_at": 1799938799999
+  },
+  {
    "id": "372691",
    "title": "제15회 디아스포라영화제 출품작 공모",
    "organizer": "인천광역시",
@@ -2672,6 +2715,21 @@
    "close_at": 1800025199999
   },
   {
+   "id": "373206",
+   "title": "[한국교원대학교 교육박물관] 2026 특별기획전 연계 공모전 '나의 교실 이야기'",
+   "organizer": "한국교원대학교 교육박물관",
+   "url": "https://linkareer.com/activity/373206",
+   "categories": [
+    "문학/시나리오",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
+  },
+  {
    "id": "372611",
    "title": "대성 AI영상광고 공모전",
    "organizer": "대성히트에너시스",
@@ -2789,6 +2847,20 @@
    "close_at": 1800284399999
   },
   {
+   "id": "373198",
+   "title": "「경기도의회와 나」 도민 수기 공모전",
+   "organizer": "경기도의회",
+   "url": "https://linkareer.com/activity/373198",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-20",
+   "close_at": 1800457199999
+  },
+  {
    "id": "372369",
    "title": "2027년 혜안재단 제2기 미래장학생 모집",
    "organizer": "재단법인 혜안재단",
@@ -2830,21 +2902,6 @@
    ],
    "deadline": "2027-01-20",
    "close_at": 1800457199999
-  },
-  {
-   "id": "371394",
-   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
-   "organizer": "키움증권",
-   "url": "https://linkareer.com/activity/371394",
-   "categories": [
-    "과학/공학",
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2027-01-22",
-   "close_at": 1800629999999
   },
   {
    "id": "371042",
@@ -3264,6 +3321,21 @@
    "close_at": 1801407599999
   },
   {
+   "id": "373143",
+   "title": "청년 예술가 도전 프로젝트  BOOST 100",
+   "organizer": "재단법인 엠앤제이문화복지재단",
+   "url": "https://linkareer.com/activity/373143",
+   "categories": [
+    "디자인/순수미술/공예",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-01",
+   "close_at": 1801493999999
+  },
+  {
    "id": "371254",
    "title": "2027 대구핫페스티벌 퍼레이드 참가자 모집",
    "organizer": "대구광역시",
@@ -3505,6 +3577,21 @@
    "url": "https://linkareer.com/activity/370492",
    "categories": [
     "네이밍/슬로건",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-25",
+   "close_at": 1803567599999
+  },
+  {
+   "id": "369913",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 ‘컴:온’",
+   "organizer": "컴투스",
+   "url": "https://linkareer.com/activity/369913",
+   "categories": [
+    "기획/아이디어",
     "캐릭터/만화/게임"
    ],
    "targets": [
@@ -3782,6 +3869,21 @@
    ],
    "deadline": "2027-05-05",
    "close_at": 1809529199999
+  },
+  {
+   "id": "373173",
+   "title": "[길벗어린이] 제3회 길벗어린이 민들레그림책상 공모전",
+   "organizer": "길벗어린이",
+   "url": "https://linkareer.com/activity/373173",
+   "categories": [
+    "디자인/순수미술/공예",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-05-31",
+   "close_at": 1811775599999
   },
   {
    "id": "359794",
