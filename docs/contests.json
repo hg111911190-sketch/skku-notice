@@ -1,65 +1,7 @@
 {
- "updated": "2026-12-24 20:00",
+ "updated": "2026-12-25 03:00",
  "source_ok": true,
  "items": [
-  {
-   "id": "369738",
-   "title": "2027 공익·인권 모의재판 경연대회 개최 공고",
-   "organizer": "서울대학교 법학전문대학원",
-   "url": "https://linkareer.com/activity/369738",
-   "categories": [
-    "학술"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-24",
-   "close_at": 1798124399999
-  },
-  {
-   "id": "369474",
-   "title": "2026 지역 중소기업 숏폼 영상 공모전",
-   "organizer": "중소벤처기업부",
-   "url": "https://linkareer.com/activity/369474",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-24",
-   "close_at": 1798124399999
-  },
-  {
-   "id": "365700",
-   "title": "제 3회 스마트그리드 아이디어 공모전",
-   "organizer": "한국스마트그리드협회",
-   "url": "https://linkareer.com/activity/365700",
-   "categories": [
-    "기획/아이디어",
-    "과학/공학"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-24",
-   "close_at": 1798124399999
-  },
-  {
-   "id": "365130",
-   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-   "organizer": "비디에이아이(BDAI)",
-   "url": "https://linkareer.com/activity/365130",
-   "categories": [
-    "과학/공학",
-    "학술"
-   ],
-   "targets": [
-    "대학생"
-   ],
-   "deadline": "2026-12-24",
-   "close_at": 1798124399999
-  },
   {
    "id": "372228",
    "title": "청년이음 | 서천 청년정책 아이디어 공모전",
@@ -1110,6 +1052,20 @@
    "url": "https://linkareer.com/activity/368182",
    "categories": [
     "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
+  },
+  {
+   "id": "368121",
+   "title": "제23회 속뜻사전 꽃잎달기 사진 콘테스트",
+   "organizer": "(주)속뜻사전교육출판사",
+   "url": "https://linkareer.com/activity/368121",
+   "categories": [
+    "사진/영상/UCC"
    ],
    "targets": [
     "대상 제한 없음"
@@ -2982,6 +2938,20 @@
    ],
    "deadline": "2027-01-24",
    "close_at": 1800802799999
+  },
+  {
+   "id": "373403",
+   "title": "마이웨이북스 출간 작가 프로젝트",
+   "organizer": "마이웨이북스",
+   "url": "https://linkareer.com/activity/373403",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-25",
+   "close_at": 1800889199999
   },
   {
    "id": "373305",
