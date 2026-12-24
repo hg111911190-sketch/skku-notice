@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 12:54",
+ "updated": "2026-12-24 20:00",
  "source_ok": true,
  "items": [
   {
@@ -2090,6 +2090,22 @@
    "close_at": 1799420399999
   },
   {
+   "id": "373563",
+   "title": "[중원대학교 지역발전연구소] 2027 괴산축제 상징물 디자인 공모전",
+   "organizer": "중원대학교 지역발전연구소",
+   "url": "https://linkareer.com/activity/373563",
+   "categories": [
+    "디자인/순수미술/공예",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
    "id": "373390",
    "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
    "organizer": "makeitall",
@@ -2427,6 +2443,20 @@
    ],
    "deadline": "2027-01-12",
    "close_at": 1799765999999
+  },
+  {
+   "id": "373522",
+   "title": "2027년 서귀포시 스타트업베이 입주기업 9기 추가 모집(~1/13)",
+   "organizer": "재단법인 넥스트챌린지",
+   "url": "https://linkareer.com/activity/373522",
+   "categories": [
+    "창업"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-13",
+   "close_at": 1799852399999
   },
   {
    "id": "373043",
@@ -3053,6 +3083,21 @@
    "close_at": 1801321199999
   },
   {
+   "id": "373517",
+   "title": "영화 <고딩형사> 공식 홍보 크리에이터 모집!",
+   "organizer": "(주)퓨어글로벌",
+   "url": "https://linkareer.com/activity/373517",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
    "id": "373367",
    "title": "파세오 브랜드 패키지 디자인 공모전",
    "organizer": "모나리자",
@@ -3340,6 +3385,20 @@
    "close_at": 1801407599999
   },
   {
+   "id": "373515",
+   "title": "애니메이션 〈인생의 계단〉 BGM 공모전 | 레모네이션",
+   "organizer": "(주)레몬사운드",
+   "url": "https://linkareer.com/activity/373515",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-01",
+   "close_at": 1801493999999
+  },
+  {
    "id": "373143",
    "title": "청년 예술가 도전 프로젝트  BOOST 100",
    "organizer": "재단법인 엠앤제이문화복지재단",
@@ -3459,6 +3518,21 @@
    ],
    "deadline": "2027-02-09",
    "close_at": 1802185199999
+  },
+  {
+   "id": "373526",
+   "title": "[SBS A&T] 크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
+   "organizer": "SBS A&T",
+   "url": "https://linkareer.com/activity/373526",
+   "categories": [
+    "사진/영상/UCC",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-14",
+   "close_at": 1802617199999
   },
   {
    "id": "368664",
