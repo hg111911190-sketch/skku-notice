@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:31",
+ "updated": "2026-12-24 19:31",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -70,6 +70,33 @@
   },
   {
    "general": false,
+   "id": "lk-373401",
+   "source": "linkareer",
+   "company": "국토건설",
+   "title": "본사 구매팀 사무보조 모집 (신입·초보 가능)",
+   "url": "https://linkareer.com/activity/373401",
+   "apply_url": "",
+   "start": "2026-12-24",
+   "end": "2026-12-31",
+   "fields": [
+    "사무/문서관리"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "구매"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "ok",
+   "reason": "재학생 지원 가능",
+   "evidence": "수행할 수 있는 업무입니다. 자격요건 학력 학력무관 근무조건 급여 면접 후 급여 결정, 회사",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-24 19:31",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-367559",
    "source": "linkareer",
    "company": "주식회사 세코아",
@@ -96,6 +123,35 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-30 09:23",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-373436",
+   "source": "linkareer",
+   "company": "카카오모빌리티",
+   "title": "[Assistant] 자율주행개발팀 데이터 라벨링 업무 보조",
+   "url": "https://linkareer.com/activity/373436",
+   "apply_url": "https://www.kakaomobility.com/",
+   "start": "2026-12-24",
+   "end": "2027-03-24",
+   "fields": [
+    "데이터분석"
+   ],
+   "auto": "",
+   "areas": [
+    "auto"
+   ],
+   "jobs": [
+    "자율주행"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "ok",
+   "reason": "재학생 지원 가능",
+   "evidence": "구로구 디지털로31길 61) 자격요건 학력 학력무관 근무조건 급여 회사 내규에 따름 근무지역",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-24 19:31",
    "also": []
   },
   {
@@ -456,36 +512,6 @@
   },
   {
    "general": false,
-   "id": "lk-364203",
-   "source": "linkareer",
-   "company": "주식회사 더파운더즈",
-   "title": "[ANUA] SCM 품질팀 단기인턴",
-   "url": "https://linkareer.com/activity/364203",
-   "apply_url": "",
-   "start": "2026-11-13",
-   "end": "2027-02-11",
-   "fields": [
-    "구매/자재관리",
-    "물류/SCM관리"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "구매/자재관리",
-    "품질",
-    "scm"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-15 21:02",
-   "also": []
-  },
-  {
-   "general": false,
    "id": "lk-370054",
    "source": "linkareer",
    "company": "지디케이화장품",
@@ -751,6 +777,36 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-12-23 10:27",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-373430",
+   "source": "linkareer",
+   "company": "주식회사 글루가",
+   "title": "[ohora] 생산설비 보전 인턴(공고 졸업생 우대)",
+   "url": "https://linkareer.com/activity/373430",
+   "apply_url": "https://www.ohora.kr/",
+   "start": "2026-12-24",
+   "end": "2027-03-24",
+   "fields": [
+    "설비/기계유지보수"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "설비/기계유지보수",
+    "설비"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "공고가 이미지라 자격 미확인 (OCR 대기)",
+   "evidence": "",
+   "basis": "제목",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-24 19:31",
    "also": []
   },
   {
