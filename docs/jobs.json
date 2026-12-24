@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 19:31",
+ "updated": "2026-12-25 03:50",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -417,6 +417,33 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "jss-107783",
+   "source": "jasoseol",
+   "company": "아나로그 디바이스 한국",
+   "title": "[NASDAQ 미국 반도체사] 신입, 인턴, 계약 사원 모집",
+   "url": "https://jasoseol.com/recruit/107783",
+   "apply_url": "https://www.analog.com/",
+   "start": "2026-12-23",
+   "end": "2027-01-15",
+   "fields": [
+    "Sales Admin"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "반도체"
+   ],
+   "intern_type": "",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "자소설닷컴",
+   "first_seen": "2026-12-25 03:50",
    "also": []
   },
   {
