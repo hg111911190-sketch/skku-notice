@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:36",
+ "updated": "2026-12-24 12:54",
  "source_ok": true,
  "items": [
   {
@@ -682,6 +682,20 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "373398",
+   "title": "[상하이일보] 상하이 영상 공모전",
+   "organizer": "상하이일보",
+   "url": "https://linkareer.com/activity/373398",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "373174",
@@ -1625,6 +1639,20 @@
    "close_at": 1798729199999
   },
   {
+   "id": "373444",
+   "title": "FHFP 2027 메인 포스터 디자인 공모전",
+   "organizer": "fhfp",
+   "url": "https://linkareer.com/activity/373444",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-01",
+   "close_at": 1798815599999
+  },
+  {
    "id": "370697",
    "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
    "organizer": "우석대학교",
@@ -2060,6 +2088,21 @@
    ],
    "deadline": "2027-01-08",
    "close_at": 1799420399999
+  },
+  {
+   "id": "373390",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "organizer": "makeitall",
+   "url": "https://linkareer.com/activity/373390",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
   },
   {
    "id": "373314",
@@ -3010,6 +3053,21 @@
    "close_at": 1801321199999
   },
   {
+   "id": "373367",
+   "title": "파세오 브랜드 패키지 디자인 공모전",
+   "organizer": "모나리자",
+   "url": "https://linkareer.com/activity/373367",
+   "categories": [
+    "디자인/순수미술/공예",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
    "id": "373113",
    "title": "파세오 브랜드 패키지 디자인 공모전",
    "organizer": "모나리자",
@@ -3488,6 +3546,20 @@
    "close_at": 1802962799999
   },
   {
+   "id": "373400",
+   "title": "[충청음악제] 제1회 충청음악제 음악콩쿠르",
+   "organizer": "충청음악제",
+   "url": "https://linkareer.com/activity/373400",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-23",
+   "close_at": 1803394799999
+  },
+  {
    "id": "371148",
    "title": "56회 동백대상국제음악콩쿠르",
    "organizer": "(사)한국문화예술진흥회",
@@ -3646,6 +3718,20 @@
    ],
    "deadline": "2027-03-01",
    "close_at": 1803913199999
+  },
+  {
+   "id": "373447",
+   "title": "2027 제2회 KCO 신진 작곡 공모전",
+   "organizer": "코리안챔버오케스트라",
+   "url": "https://linkareer.com/activity/373447",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-02",
+   "close_at": 1803999599999
   },
   {
    "id": "372522",
