@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 19:42",
+ "updated": "2026-12-26 03:45",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -25,7 +25,7 @@
   {
    "id": "tollgate",
    "name": "현장실습 시스템",
-   "ok": true
+   "ok": false
   }
  ],
  "areas": {
