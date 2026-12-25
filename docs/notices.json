@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-25 18:39",
+ "updated": "2026-12-26 02:04",
  "sources": [
   {
    "id": "skku",
    "name": "학교 공지",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-   "ok": true
+   "ok": false
   },
   {
    "id": "ice",
    "name": "정보통신대학",
    "url": "https://ice.skku.edu/ice/notice.do",
-   "ok": true
+   "ok": false
   },
   {
    "id": "eee",
    "name": "전자전기공학부",
    "url": "https://eee.skku.edu/eee/notice.do",
-   "ok": true
+   "ok": false
   },
   {
    "id": "futurecar",
    "name": "미래자동차",
    "url": "https://swb.skku.edu/futurecar/notice.do",
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
