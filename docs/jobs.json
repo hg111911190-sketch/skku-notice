@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 22:28",
+ "updated": "2026-12-28 04:51",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -152,90 +152,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-24 19:31",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-353255",
-   "source": "linkareer",
-   "company": "경창산업",
-   "title": "[경창산업] 품질보증1팀 - 신입/경력(3년↑)",
-   "url": "https://linkareer.com/activity/353255",
-   "apply_url": "https://www.kc.co.kr/kci/index.do",
-   "start": "2026-09-28",
-   "end": "2026-12-27",
-   "fields": [
-    "품질관리(QC/QA)"
-   ],
-   "auto": "기타 자동차",
-   "areas": [
-    "auto"
-   ],
-   "jobs": [
-    "품질관리(QC/QA)",
-    "품질"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-01 13:38",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-372447",
-   "source": "linkareer",
-   "company": "대한항공씨앤디서비스",
-   "title": "[대한항공 C&D] 2027년 상반기 일반직 채용전환형 인턴 수시채용",
-   "url": "https://linkareer.com/activity/372447",
-   "apply_url": "https://www.koreanaircnd.com/",
-   "start": "2026-12-17",
-   "end": "2026-12-27",
-   "fields": [
-    "품질관리(QC/QA)"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질관리(QC/QA)"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-21 19:44",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-353393",
-   "source": "linkareer",
-   "company": "크몽",
-   "title": "[크몽] 서비스 품질 담당자 (1년 인턴십)",
-   "url": "https://linkareer.com/activity/353393",
-   "apply_url": "https://kmong.com/",
-   "start": "2026-09-28",
-   "end": "2026-12-27",
-   "fields": [
-    "IT기획/PM/PO"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "품질"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-01 13:38",
    "also": []
   },
   {
