@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28 10:55",
+ "updated": "2026-12-28 18:06",
  "source_ok": true,
  "items": [
+  {
+   "id": "373670",
+   "title": "미우새 2기 공모전",
+   "organizer": "theloginlab | 로그인 연구소",
+   "url": "https://linkareer.com/activity/373670",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2026-12-28",
+   "close_at": 1798469999999
+  },
   {
    "id": "372699",
    "title": "2027 제주들불축제 전국 아이디어 공모",
@@ -349,6 +364,20 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "373896",
+   "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+   "organizer": "국립경국대학교",
+   "url": "https://linkareer.com/activity/373896",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "373398",
@@ -1483,6 +1512,21 @@
    "close_at": 1798988399999
   },
   {
+   "id": "373954",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "organizer": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-04",
+   "close_at": 1799074799999
+  },
+  {
    "id": "369866",
    "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
    "organizer": "모두출판",
@@ -1813,6 +1857,20 @@
    ],
    "deadline": "2027-01-08",
    "close_at": 1799420399999
+  },
+  {
+   "id": "373968",
+   "title": "[미시즈모델] 2027 제14회 한복쇼모델 선발대회 참가자 모집",
+   "organizer": "주식회사 미시즈모델",
+   "url": "https://linkareer.com/activity/373968",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-09",
+   "close_at": 1799506799999
   },
   {
    "id": "373563",
@@ -2213,6 +2271,34 @@
    "close_at": 1799852399999
   },
   {
+   "id": "373876",
+   "title": "[밸류파인더 X 한국투자신탁운용] 제1회 ACE ETF 대학생 리서치 챌린지 대회",
+   "organizer": "밸류파인더",
+   "url": "https://linkareer.com/activity/373876",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-14",
+   "close_at": 1799938799999
+  },
+  {
+   "id": "373621",
+   "title": "제 1회 밸류파인더 X 한국투자신탁운용 ACE ETF 대학생 리서치 챌린지 대회: ACE를 찾아라! ACE ETF에서 발견하는 새로운 투자 기회",
+   "organizer": "독립리서치 밸류파인더",
+   "url": "https://linkareer.com/activity/373621",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-14",
+   "close_at": 1799938799999
+  },
+  {
    "id": "373195",
    "title": "2027 플레디스엔터테인먼트(PLEDIS) 아이돌 공개 오디션",
    "organizer": "플레디스엔터테인먼트 / 데프실용음악학원",
@@ -2562,6 +2648,20 @@
    "close_at": 1800197999999
   },
   {
+   "id": "373875",
+   "title": "[쇼봄] 비보이를 사랑한 발레리나 FOREVER 영화 OST 가수·아이돌·밴드 공개 오디션",
+   "organizer": "쇼봄",
+   "url": "https://linkareer.com/activity/373875",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-18",
+   "close_at": 1800284399999
+  },
+  {
    "id": "372710",
    "title": "탄소공(Zero)감(減) 비법 공모",
    "organizer": "서울특별시 도봉구",
@@ -2663,6 +2763,35 @@
    "close_at": 1800457199999
   },
   {
+   "id": "373923",
+   "title": "[세종사이버대학교 문예창작학과] 북적북적(BOOK+積) 스토리 공모전",
+   "organizer": "세종사이버대학교 문예창작학과",
+   "url": "https://linkareer.com/activity/373923",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-21",
+   "close_at": 1800543599999
+  },
+  {
+   "id": "371394",
+   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "organizer": "키움증권",
+   "url": "https://linkareer.com/activity/371394",
+   "categories": [
+    "과학/공학",
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-22",
+   "close_at": 1800629999999
+  },
+  {
    "id": "371042",
    "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
    "organizer": "한국토지주택공사",
@@ -2706,6 +2835,36 @@
    ],
    "deadline": "2027-01-23",
    "close_at": 1800716399999
+  },
+  {
+   "id": "373868",
+   "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "organizer": "감성사운드",
+   "url": "https://linkareer.com/activity/373868",
+   "categories": [
+    "예체능/패션",
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-24",
+   "close_at": 1800802799999
+  },
+  {
+   "id": "373580",
+   "title": "[감성사운드] AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "organizer": "감성사운드",
+   "url": "https://linkareer.com/activity/373580",
+   "categories": [
+    "기획/아이디어",
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-24",
+   "close_at": 1800802799999
   },
   {
    "id": "372084",
@@ -2849,6 +3008,37 @@
    ],
    "deadline": "2027-01-30",
    "close_at": 1801321199999
+  },
+  {
+   "id": "373981",
+   "title": "제1회 AI 문해력 경진대회",
+   "organizer": "국제AI실무자격검정원",
+   "url": "https://linkareer.com/activity/373981",
+   "categories": [
+    "학술",
+    "기타"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
+  },
+  {
+   "id": "373517",
+   "title": "영화 <고딩형사> 공식 홍보 크리에이터 모집!",
+   "organizer": "(주)퓨어글로벌",
+   "url": "https://linkareer.com/activity/373517",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
   },
   {
    "id": "373367",
@@ -3373,6 +3563,36 @@
    "close_at": 1802962799999
   },
   {
+   "id": "373919",
+   "title": "[GSC 글로벌영어말하기대회 운영위원회] 제1회 GSC 글로벌영어말하기대회 참가자 모집",
+   "organizer": "GSC 글로벌영어말하기대회 운영위원회",
+   "url": "https://linkareer.com/activity/373919",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-22",
+   "close_at": 1803308399999
+  },
+  {
+   "id": "373677",
+   "title": "[BNW ARTS] 제1회 GSC 글로벌영어말하기대회 대학·일반부 참가자 모집 (개인·듀오)",
+   "organizer": "곰과늑대공연기획컴퍼니",
+   "url": "https://linkareer.com/activity/373677",
+   "categories": [
+    "전시/페스티벌",
+    "학술"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-02-22",
+   "close_at": 1803308399999
+  },
+  {
    "id": "373400",
    "title": "[충청음악제] 제1회 충청음악제 음악콩쿠르",
    "organizer": "충청음악제",
@@ -3591,6 +3811,36 @@
    "close_at": 1804431599999
   },
   {
+   "id": "373903",
+   "title": "우분투하우스 AI영상 공모전",
+   "organizer": "주식회사 우분투하우스",
+   "url": "https://linkareer.com/activity/373903",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-10",
+   "close_at": 1804690799999
+  },
+  {
+   "id": "373629",
+   "title": "우분투하우스 AI 영상 공모전",
+   "organizer": "우분투하우스",
+   "url": "https://linkareer.com/activity/373629",
+   "categories": [
+    "사진/영상/UCC",
+    "광고/마케팅"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-03-10",
+   "close_at": 1804690799999
+  },
+  {
    "id": "370818",
    "title": "ZNOMUSIC 레이블 싱어송라이터 모집",
    "organizer": "ZNOMUSIC",
@@ -3689,6 +3939,20 @@
    ],
    "deadline": "2027-03-31",
    "close_at": 1806505199999
+  },
+  {
+   "id": "373902",
+   "title": "Prisma Art Prize – 21st Edition (Year 6)",
+   "organizer": "Il Varco srl (IL VARCO)",
+   "url": "https://linkareer.com/activity/373902",
+   "categories": [
+    "기획/아이디어"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-04-02",
+   "close_at": 1806677999999
   },
   {
    "id": "372690",
