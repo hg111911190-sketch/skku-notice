@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 20:41",
+ "updated": "2026-12-29 07:34",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -36,33 +36,6 @@
   "emb": "임베디드"
  },
  "items": [
-  {
-   "general": false,
-   "id": "jss-107618",
-   "source": "jasoseol",
-   "company": "기아",
-   "title": "2026 기술직 인턴K 모집",
-   "url": "https://jasoseol.com/recruit/107618",
-   "apply_url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N3&recuCls=23",
-   "start": "2026-12-18",
-   "end": "2026-12-28",
-   "fields": [
-    "기술직 인턴K"
-   ],
-   "auto": "현대자동차그룹",
-   "areas": [
-    "auto"
-   ],
-   "jobs": [],
-   "intern_type": "",
-   "status": "ok",
-   "reason": "학력 무관 (고졸 이상)",
-   "evidence": "3~4월 FOF ※전형절차및 일정 변동 가능 고등학교 졸업 이상의 학력을 보유한 분 본 인텐(< 전 과정 참여 가",
-   "basis": "OCR",
-   "source_name": "자소설닷컴",
-   "first_seen": "2026-12-28 10:15",
-   "also": []
-  },
   {
    "general": false,
    "id": "lk-367559",
@@ -364,7 +337,12 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-28 20:41",
-   "also": []
+   "also": [
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107789"
+    }
+   ]
   },
   {
    "general": false,
