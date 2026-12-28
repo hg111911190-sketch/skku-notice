@@ -1,151 +1,7 @@
 {
- "updated": "2026-12-28 18:06",
+ "updated": "2026-12-29 04:47",
  "source_ok": true,
  "items": [
-  {
-   "id": "373670",
-   "title": "미우새 2기 공모전",
-   "organizer": "theloginlab | 로그인 연구소",
-   "url": "https://linkareer.com/activity/373670",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "372699",
-   "title": "2027 제주들불축제 전국 아이디어 공모",
-   "organizer": "제주들불축제사무국",
-   "url": "https://linkareer.com/activity/372699",
-   "categories": [
-    "기획/아이디어"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "372075",
-   "title": "TH ENM 걸그룹 오디션",
-   "organizer": "TH ENM",
-   "url": "https://linkareer.com/activity/372075",
-   "categories": [
-    "예체능/패션"
-   ],
-   "targets": [
-    "청소년",
-    "대학생"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "371581",
-   "title": "27년 문학고을 계간지 상반기 등단 신인 문학상 공모 <제 92회 1차 공모> (엘리트 문학의 산실 / 등단의 길잡이)",
-   "organizer": "문학고을/문학고을출판사",
-   "url": "https://linkareer.com/activity/371581",
-   "categories": [
-    "문학/시나리오"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "369897",
-   "title": "[원광대학교 앵커사업단] 곤충요리 숏폼 공모전",
-   "organizer": "원광대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/369897",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "368655",
-   "title": "대구 평화시장 닭똥집명물거리 SNS 숏폼 공모전",
-   "organizer": "디즈마케팅",
-   "url": "https://linkareer.com/activity/368655",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "367508",
-   "title": "2027년 메카이브 Y.Class 신규 청년작가 모집 안내",
-   "organizer": "한국잡월드",
-   "url": "https://linkareer.com/activity/367508",
-   "categories": [
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "366552",
-   "title": "[국가유산청] 2027 국가유산 재난안전 공모전",
-   "organizer": "국가유산청",
-   "url": "https://linkareer.com/activity/366552",
-   "categories": [
-    "사진/영상/UCC",
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "364654",
-   "title": "2026년 홍천군 지역 홍보 유튜브 공모전",
-   "organizer": "한림성심대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/364654",
-   "categories": [
-    "사진/영상/UCC"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
-  {
-   "id": "358648",
-   "title": "[한옥건축학회] 2026 제14회 한옥 디자인 국제 공모전",
-   "organizer": "한옥건축학회",
-   "url": "https://linkareer.com/activity/358648",
-   "categories": [
-    "건축/건설/인테리어"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2026-12-28",
-   "close_at": 1798469999999
-  },
   {
    "id": "371143",
    "title": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future",
@@ -364,6 +220,21 @@
    ],
    "deadline": "2026-12-30",
    "close_at": 1798642799999
+  },
+  {
+   "id": "374092",
+   "title": "AI로 여는 새로운 건축의 상상",
+   "organizer": "한국여성건축가협회",
+   "url": "https://linkareer.com/activity/374092",
+   "categories": [
+    "건축/건설/인테리어",
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2026-12-31",
+   "close_at": 1798729199999
   },
   {
    "id": "373896",
@@ -1873,6 +1744,20 @@
    "close_at": 1799506799999
   },
   {
+   "id": "374090",
+   "title": "제7회 한국수어의 날 디자인 공모전",
+   "organizer": "한국농아인협회",
+   "url": "https://linkareer.com/activity/374090",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
    "id": "373563",
    "title": "[중원대학교 지역발전연구소] 2027 괴산축제 상징물 디자인 공모전",
    "organizer": "중원대학교 지역발전연구소",
@@ -2835,6 +2720,20 @@
    ],
    "deadline": "2027-01-23",
    "close_at": 1800716399999
+  },
+  {
+   "id": "374072",
+   "title": "별거 아닌 경험 공모전 (총상금 30만원, 50자부터 응모)",
+   "organizer": "취뽀",
+   "url": "https://linkareer.com/activity/374072",
+   "categories": [
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-24",
+   "close_at": 1800802799999
   },
   {
    "id": "373868",
@@ -4083,6 +3982,34 @@
    "close_at": 1812553199999
   },
   {
+   "id": "374088",
+   "title": "2027 아원아트 전국음악콩쿠르",
+   "organizer": "아원아트컴퍼니",
+   "url": "https://linkareer.com/activity/374088",
+   "categories": [
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-06-26",
+   "close_at": 1814021999999
+  },
+  {
+   "id": "374087",
+   "title": "2027 전국 영어말하기대회 (WEC English Speech Contest)",
+   "organizer": "세계언어교육사",
+   "url": "https://linkareer.com/activity/374087",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-08-28",
+   "close_at": 1819465199999
+  },
+  {
    "id": "363609",
    "title": "2027년 제14회 LS ELECTRIC배 전국수중사진공모전",
    "organizer": "(사)대한수중·핀수영협회",
@@ -4109,6 +4036,20 @@
    ],
    "deadline": "2027-09-30",
    "close_at": 1822316399999
+  },
+  {
+   "id": "374085",
+   "title": "2027 WEC 영어말하기대회 대전",
+   "organizer": "세계언어교육사",
+   "url": "https://linkareer.com/activity/374085",
+   "categories": [
+    "학술"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-11-06",
+   "close_at": 1825513199999
   },
   {
    "id": "360251",
