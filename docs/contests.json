@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 04:47",
+ "updated": "2026-12-29 11:49",
  "source_ok": true,
  "items": [
   {
@@ -1612,6 +1612,22 @@
    "close_at": 1799247599999
   },
   {
+   "id": "374129",
+   "title": "[대전청년내일재단 외] 대전 청년 I×R LAB 참가팀 모집 (팀 활동비 60만 원)",
+   "organizer": "지역과인재주식회사",
+   "url": "https://linkareer.com/activity/374129",
+   "categories": [
+    "기획/아이디어",
+    "창업"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-07",
+   "close_at": 1799333999999
+  },
+  {
    "id": "371415",
    "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
    "organizer": "(주)인공지능팩토리",
@@ -2429,6 +2445,20 @@
    ],
    "deadline": "2027-01-15",
    "close_at": 1800025199999
+  },
+  {
+   "id": "374112",
+   "title": "대구국제개발협력센터 2026 대구·경북 SDGs 영상공모전",
+   "organizer": "대국국제개발협력센터",
+   "url": "https://linkareer.com/activity/374112",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
   },
   {
    "id": "373206",
