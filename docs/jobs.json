@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:16",
+ "updated": "2026-12-30 02:20",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -780,6 +780,34 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-29 16:16",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-374313",
+   "source": "linkareer",
+   "company": "주식회사 에이피알",
+   "title": "[품질] 중국 현지 품질관리 채용연계형 인턴사원 모집",
+   "url": "https://linkareer.com/activity/374313",
+   "apply_url": "https://apr-careers.com/",
+   "start": "2026-12-29",
+   "end": "2027-03-29",
+   "fields": [
+    "품질관리(QC/QA)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "품질관리(QC/QA)",
+    "품질"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "OCR",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-30 02:20",
    "also": []
   },
   {
