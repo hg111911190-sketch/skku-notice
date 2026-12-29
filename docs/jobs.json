@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:34",
+ "updated": "2026-12-29 16:16",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -36,6 +36,33 @@
   "emb": "임베디드"
  },
  "items": [
+  {
+   "general": false,
+   "id": "lk-374193",
+   "source": "linkareer",
+   "company": "네이버랩스",
+   "title": "[네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+   "url": "https://linkareer.com/activity/374193",
+   "apply_url": "https://www.naverlabs.com/",
+   "start": "2026-12-29",
+   "end": "2027-01-17",
+   "fields": [
+    "기계설계/CAD"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "로봇"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "ok",
+   "reason": "6학기 이상 이수 (현재 6학기 이수, 7학기 중)",
+   "evidence": "구성 [자격요건] ﻿· 기계·전자 관련 학부 6학기 수료 이상 (휴학생 및 졸업생, 석사과정 지원가능)",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-29 16:16",
+   "also": []
+  },
   {
    "general": false,
    "id": "lk-367559",
@@ -726,6 +753,33 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-12-28 20:41",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "lk-374118",
+   "source": "linkareer",
+   "company": "주식회사 더파운더즈",
+   "title": "[ANUA] 글로벌 SCM&물류 운영 인턴 (발주·수출)",
+   "url": "https://linkareer.com/activity/374118",
+   "apply_url": "https://thefounders.careers/",
+   "start": "2026-12-29",
+   "end": "2027-03-29",
+   "fields": [
+    "물류/SCM관리"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "scm"
+   ],
+   "intern_type": "체험형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-29 16:16",
    "also": []
   },
   {
