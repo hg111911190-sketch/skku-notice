@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 09:03",
+ "updated": "2026-12-30 14:00",
  "source_ok": true,
  "items": [
   {
@@ -1551,6 +1551,20 @@
    "close_at": 1799247599999
   },
   {
+   "id": "374534",
+   "title": "[보껨뉴스] 제3회 보드게임 사진공모전",
+   "organizer": "보껨뉴스",
+   "url": "https://linkareer.com/activity/374534",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-07",
+   "close_at": 1799333999999
+  },
+  {
    "id": "374129",
    "title": "[대전청년내일재단 외] 대전 청년 I×R LAB 참가팀 모집 (팀 활동비 60만 원)",
    "organizer": "지역과인재주식회사",
@@ -2384,6 +2398,20 @@
    ],
    "deadline": "2027-01-15",
    "close_at": 1800025199999
+  },
+  {
+   "id": "374501",
+   "title": "『문재인의 필사노트』 손글씨 공모전",
+   "organizer": "평산책방",
+   "url": "https://linkareer.com/activity/374501",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
   },
   {
    "id": "374112",
