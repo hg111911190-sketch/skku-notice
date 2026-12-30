@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 03:27",
+ "updated": "2026-12-30 09:03",
  "source_ok": true,
  "items": [
   {
@@ -1217,22 +1217,6 @@
    ],
    "targets": [
     "대상 제한 없음"
-   ],
-   "deadline": "2027-01-03",
-   "close_at": 1798988399999
-  },
-  {
-   "id": "372944",
-   "title": "[참가자 모집] CAU AI 창업 해커톤",
-   "organizer": "(주)스타트런",
-   "url": "https://linkareer.com/activity/372944",
-   "categories": [
-    "기획/아이디어",
-    "창업"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
    ],
    "deadline": "2027-01-03",
    "close_at": 1798988399999
