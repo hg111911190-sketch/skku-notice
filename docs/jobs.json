@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 15:40",
+ "updated": "2026-12-31 02:04",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -136,9 +136,7 @@
     "물류/SCM관리"
    ],
    "auto": "",
-   "areas": [
-    "prod"
-   ],
+   "areas": [],
    "jobs": [
     "scm"
    ],
@@ -149,12 +147,7 @@
    "basis": "OCR",
    "source_name": "링커리어",
    "first_seen": "2026-12-04 23:57",
-   "also": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/369107"
-    }
-   ]
+   "also": []
   },
   {
    "general": false,
@@ -334,6 +327,42 @@
   },
   {
    "general": false,
+   "id": "lk-374685",
+   "source": "linkareer",
+   "company": "한일시멘트",
+   "title": "[한일시멘트] 2027년 채용연계형 대졸 인턴사원/경력직 공개 채용",
+   "url": "https://linkareer.com/activity/374685",
+   "apply_url": "https://www.hanilcement.com/html/mi_01.html",
+   "start": "2026-12-30",
+   "end": "2027-01-10",
+   "fields": [
+    "경영기획/전략",
+    "영업관리/기획",
+    "생산/공정관리",
+    "설비/기계유지보수",
+    "전체",
+    "환경/플랜트",
+    "전체"
+   ],
+   "auto": "",
+   "areas": [
+    "prod"
+   ],
+   "jobs": [
+    "생산/공정관리",
+    "설비/기계유지보수"
+   ],
+   "intern_type": "채용연계형 인턴",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
+   "basis": "본문",
+   "source_name": "링커리어",
+   "first_seen": "2026-12-31 02:04",
+   "also": []
+  },
+  {
+   "general": false,
    "id": "lk-374033",
    "source": "linkareer",
    "company": "국방기술진흥연구소",
@@ -364,12 +393,7 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-28 20:41",
-   "also": [
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/107789"
-    }
-   ]
+   "also": []
   },
   {
    "general": false,
@@ -602,36 +626,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-16 14:59",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-371987",
-   "source": "linkareer",
-   "company": "주식회사 더파운더즈",
-   "title": "[더파운더즈] 일본 B2C 출고/배송 지원 단기 인턴",
-   "url": "https://linkareer.com/activity/371987",
-   "apply_url": "https://thefounders.careers/",
-   "start": "2026-12-17",
-   "end": "2027-03-17",
-   "fields": [
-    "무역사무/수출입/통관",
-    "구매/자재관리",
-    "물류/SCM관리",
-    "배송/운송/화물"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "구매/자재관리"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-17 22:17",
    "also": []
   },
   {
