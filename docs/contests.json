@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 14:00",
+ "updated": "2026-12-30 21:29",
  "source_ok": true,
  "items": [
   {
@@ -1207,6 +1207,21 @@
    "close_at": 1798901999999
   },
   {
+   "id": "374514",
+   "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
+   "organizer": "주식회사 휘테커",
+   "url": "https://linkareer.com/activity/374514",
+   "categories": [
+    "기획/아이디어",
+    "예체능/패션"
+   ],
+   "targets": [
+    "대학생"
+   ],
+   "deadline": "2027-01-03",
+   "close_at": 1798988399999
+  },
+  {
    "id": "374325",
    "title": "2026 세종한두리캠퍼스 브랜드 디자인 공모전",
    "organizer": "고려대학교 세종앵커사업단",
@@ -1314,21 +1329,6 @@
    "categories": [
     "문학/시나리오",
     "기타"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2027-01-04",
-   "close_at": 1799074799999
-  },
-  {
-   "id": "373954",
-   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
-   "organizer": "국립공주대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/373954",
-   "categories": [
-    "기획/아이디어",
-    "창업"
    ],
    "targets": [
     "대상 제한 없음"
@@ -1640,6 +1640,21 @@
    "close_at": 1799333999999
   },
   {
+   "id": "374626",
+   "title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
+   "organizer": "(사)한국화랑협회",
+   "url": "https://linkareer.com/activity/374626",
+   "categories": [
+    "기획/아이디어",
+    "문학/시나리오"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-08",
+   "close_at": 1799420399999
+  },
+  {
    "id": "373090",
    "title": "[시흥시] 2027년 봄편 「쓰담글판」 문안 공모",
    "organizer": "시흥시",
@@ -1719,6 +1734,21 @@
    "url": "https://linkareer.com/activity/374090",
    "categories": [
     "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
+  },
+  {
+   "id": "373954",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "organizer": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "categories": [
+    "기획/아이디어",
+    "창업"
    ],
    "targets": [
     "대상 제한 없음"
@@ -2083,6 +2113,20 @@
    "close_at": 1799679599999
   },
   {
+   "id": "374668",
+   "title": "누수몬스터 누수 이야기 공모전",
+   "organizer": "누수몬스터",
+   "url": "https://linkareer.com/activity/374668",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-12",
+   "close_at": 1799765999999
+  },
+  {
    "id": "372183",
    "title": "영월문화관광재단 CI 로고 디자인 공모전",
    "organizer": "링커리어",
@@ -2398,6 +2442,21 @@
    ],
    "deadline": "2027-01-15",
    "close_at": 1800025199999
+  },
+  {
+   "id": "374502",
+   "title": "휴이온 공모전",
+   "organizer": "휴이온 코리아",
+   "url": "https://linkareer.com/activity/374502",
+   "categories": [
+    "디자인/순수미술/공예",
+    "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-17",
+   "close_at": 1800197999999
   },
   {
    "id": "374501",
@@ -3359,6 +3418,20 @@
    "close_at": 1801753199999
   },
   {
+   "id": "374663",
+   "title": "[부산] 2027 MERGE? 개인전 지원 작가 공모",
+   "organizer": "복합문화예술공간 MERGE?",
+   "url": "https://linkareer.com/activity/374663",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-05",
+   "close_at": 1801839599999
+  },
+  {
    "id": "363049",
    "title": "1등 경품이 무려 bhc 치킨 1년 이용권! ㅣ bhc 뚝닭댄스챌린지",
    "organizer": "bhc",
@@ -3386,6 +3459,21 @@
    ],
    "deadline": "2027-02-09",
    "close_at": 1802185199999
+  },
+  {
+   "id": "374679",
+   "title": "2027 DBEW Award (제2회 DBEW Award)",
+   "organizer": "국민대학교",
+   "url": "https://linkareer.com/activity/374679",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-02-14",
+   "close_at": 1802617199999
   },
   {
    "id": "373526",
@@ -3636,6 +3724,20 @@
    "close_at": 1803653999999
   },
   {
+   "id": "374673",
+   "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+   "organizer": "주식회사 맛쏀푸드",
+   "url": "https://linkareer.com/activity/374673",
+   "categories": [
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-02-28",
+   "close_at": 1803826799999
+  },
+  {
    "id": "371151",
    "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
    "organizer": "키위웹툰",
@@ -3781,6 +3883,21 @@
    "close_at": 1804777199999
   },
   {
+   "id": "374666",
+   "title": "제1회 프리미어 국제 음악콩쿠르 (2027)",
+   "organizer": "디아트원(TheArtOne)",
+   "url": "https://linkareer.com/activity/374666",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-15",
+   "close_at": 1805122799999
+  },
+  {
    "id": "370825",
    "title": "제3회 디오오케스트라 영아티스트 콩쿠르",
    "organizer": "사단법인 디오오케스트라",
@@ -3866,6 +3983,20 @@
    "close_at": 1806505199999
   },
   {
+   "id": "374674",
+   "title": "제21회 Prisma Art Prize 국제 미술 공모",
+   "organizer": "Il Varco srls",
+   "url": "https://linkareer.com/activity/374674",
+   "categories": [
+    "디자인/순수미술/공예"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-04-02",
+   "close_at": 1806677999999
+  },
+  {
    "id": "373902",
    "title": "Prisma Art Prize – 21st Edition (Year 6)",
    "organizer": "Il Varco srl (IL VARCO)",
@@ -3878,6 +4009,22 @@
    ],
    "deadline": "2027-04-02",
    "close_at": 1806677999999
+  },
+  {
+   "id": "374665",
+   "title": "디아트원 협연자 콩쿠르 (2027)",
+   "organizer": "디아트원(TheArtOne)",
+   "url": "https://linkareer.com/activity/374665",
+   "categories": [
+    "예체능/패션",
+    "전시/페스티벌"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-04-03",
+   "close_at": 1806764399999
   },
   {
    "id": "372690",
@@ -3906,6 +4053,20 @@
    ],
    "deadline": "2027-04-12",
    "close_at": 1807541999999
+  },
+  {
+   "id": "374664",
+   "title": "제1회 프리미어 아마추어 전국 콩쿠르 (2027)",
+   "organizer": "디아트원(TheArtOne)",
+   "url": "https://linkareer.com/activity/374664",
+   "categories": [
+    "예체능/패션"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-04-14",
+   "close_at": 1807714799999
   },
   {
    "id": "373307",
