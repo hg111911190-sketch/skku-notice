@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 09:55",
+ "updated": "2026-12-31 16:35",
  "source_ok": true,
  "items": [
   {
@@ -1405,6 +1405,20 @@
    ],
    "deadline": "2027-01-05",
    "close_at": 1799161199999
+  },
+  {
+   "id": "374853",
+   "title": "[LG유플러스] 5G SA 네트워크 슬라이싱 무료 체험단 모집",
+   "organizer": "LG유플러스",
+   "url": "https://linkareer.com/activity/374853",
+   "categories": [
+    "기타"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-06",
+   "close_at": 1799247599999
   },
   {
    "id": "371149",
@@ -2848,6 +2862,21 @@
    ],
    "deadline": "2027-01-30",
    "close_at": 1801321199999
+  },
+  {
+   "id": "374790",
+   "title": "[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험",
+   "organizer": "㈜피자이노베이션",
+   "url": "https://linkareer.com/activity/374790",
+   "categories": [
+    "광고/마케팅",
+    "사진/영상/UCC"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-01-31",
+   "close_at": 1801407599999
   },
   {
    "id": "373981",
