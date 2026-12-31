@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 15:35",
+ "updated": "2027-01-01 02:16",
  "profile": {
   "grad": "2028년 2월",
   "grade": 3,
@@ -120,62 +120,6 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-24 19:31",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-369149",
-   "source": "linkareer",
-   "company": "딥다이브",
-   "title": "[베시리] SCM 운영 지원 인턴",
-   "url": "https://linkareer.com/activity/369149",
-   "apply_url": "",
-   "start": "2026-12-04",
-   "end": "2026-12-31",
-   "fields": [
-    "물류/SCM관리"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "scm"
-   ],
-   "intern_type": "체험형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "OCR",
-   "source_name": "링커리어",
-   "first_seen": "2026-12-04 23:57",
-   "also": []
-  },
-  {
-   "general": false,
-   "id": "lk-365699",
-   "source": "linkareer",
-   "company": "케이시크릿",
-   "title": "[케이시크릿] 글로벌 화장품 유통 Operation Manager 인턴 채용",
-   "url": "https://linkareer.com/activity/365699",
-   "apply_url": "https://ksecret.co.kr/",
-   "start": "2026-11-19",
-   "end": "2026-12-31",
-   "fields": [
-    "구매/자재관리",
-    "물류/SCM관리",
-    "배송/운송/화물"
-   ],
-   "auto": "",
-   "areas": [],
-   "jobs": [
-    "구매/자재관리"
-   ],
-   "intern_type": "채용연계형 인턴",
-   "status": "check",
-   "reason": "지원 자격 정보 없음",
-   "evidence": "",
-   "basis": "본문",
-   "source_name": "링커리어",
-   "first_seen": "2026-11-19 20:48",
    "also": []
   },
   {
@@ -359,7 +303,12 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-31 02:04",
-   "also": []
+   "also": [
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107838"
+    }
+   ]
   },
   {
    "general": false,
@@ -393,7 +342,12 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-12-28 20:41",
-   "also": []
+   "also": [
+    {
+     "name": "자소설닷컴",
+     "url": "https://jasoseol.com/recruit/107789"
+    }
+   ]
   },
   {
    "general": false,
@@ -833,57 +787,30 @@
   },
   {
    "general": false,
-   "id": "lk-357245",
+   "id": "lk-374919",
    "source": "linkareer",
-   "company": "이노션",
-   "title": "[이노션] 앱 서비스 기획",
-   "url": "https://linkareer.com/activity/357245",
-   "apply_url": "",
-   "start": "2026-10-15",
-   "end": "2026-12-31",
+   "company": "올리브인터내셔널",
+   "title": "[올리브인터내셔널] [SCM본부] 물류 운영 지원 인턴 (채용연계형)",
+   "url": "https://linkareer.com/activity/374919",
+   "apply_url": "https://www.oliveinternational.co.kr/",
+   "start": "2026-12-31",
+   "end": "2027-03-31",
    "fields": [
-    "전체"
+    "물류/SCM관리"
    ],
-   "auto": "현대자동차그룹",
+   "auto": "",
    "areas": [],
-   "jobs": [],
+   "jobs": [
+    "scm"
+   ],
    "intern_type": "채용연계형 인턴",
-   "status": "no",
-   "reason": "졸업자 대상",
-   "evidence": "문] - 앱 서비스 기획 [지원자격] - 학사 이상 - Figma를 활용한 와이어프레임/화면 기획",
+   "status": "check",
+   "reason": "지원 자격 정보 없음",
+   "evidence": "",
    "basis": "본문",
    "source_name": "링커리어",
-   "first_seen": "2026-11-01 13:38",
-   "also": [
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/357183"
-    },
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/357166"
-    },
-    {
-     "name": "링커리어",
-     "url": "https://linkareer.com/activity/350281"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/106741"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/106743"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/106746"
-    },
-    {
-     "name": "자소설닷컴",
-     "url": "https://jasoseol.com/recruit/106748"
-    }
-   ]
+   "first_seen": "2027-01-01 02:16",
+   "also": []
   },
   {
    "general": false,
@@ -978,6 +905,34 @@
    "basis": "본문",
    "source_name": "링커리어",
    "first_seen": "2026-11-01 13:38",
+   "also": []
+  },
+  {
+   "general": false,
+   "id": "jss-107834",
+   "source": "jasoseol",
+   "company": "신보",
+   "title": "2027 4기 채용연계형 인턴십",
+   "url": "https://jasoseol.com/recruit/107834",
+   "apply_url": "https://shinbonet.careerlink.kr/",
+   "start": "2027-01-04",
+   "end": "2027-01-17",
+   "fields": [
+    "공무·설계_반도체(평택) ",
+    "예산견적·적산_본사(서울)"
+   ],
+   "auto": "",
+   "areas": [],
+   "jobs": [
+    "반도체"
+   ],
+   "intern_type": "",
+   "status": "no",
+   "reason": "졸업자 대상",
+   "evidence": ".careerlink.kr) 지원서 작성 국내외 학사학위 이상 기졸업자 및 2027년 3월 입 } 소지",
+   "basis": "OCR",
+   "source_name": "자소설닷컴",
+   "first_seen": "2027-01-01 02:16",
    "also": []
   },
   {
