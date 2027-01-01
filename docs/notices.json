@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 10:18",
+ "updated": "2027-01-01 12:25",
  "sources": [
   {
    "id": "skku",
@@ -35,7 +35,7 @@
    "category": "장학",
    "dept": "학생지원팀",
    "date": "2026-12-31",
-   "views": 3125,
+   "views": 3275,
    "pinned": false
   },
   {
@@ -46,7 +46,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-31",
-   "views": 1914,
+   "views": 2022,
    "pinned": false
   },
   {
@@ -57,7 +57,7 @@
    "category": "행사/세미나",
    "dept": "성균인성교육센터",
    "date": "2026-12-31",
-   "views": 1683,
+   "views": 1749,
    "pinned": false
   },
   {
@@ -68,7 +68,7 @@
    "category": "채용/모집",
    "dept": "교무팀",
    "date": "2026-12-31",
-   "views": 56485,
+   "views": 56593,
    "pinned": false
   },
   {
@@ -79,7 +79,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-31",
-   "views": 2409,
+   "views": 2487,
    "pinned": false
   },
   {
@@ -90,7 +90,7 @@
    "category": "채용/모집",
    "dept": "대학혁신과공유센터",
    "date": "2026-12-31",
-   "views": 19341,
+   "views": 19407,
    "pinned": false
   },
   {
@@ -101,7 +101,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-31",
-   "views": 4938,
+   "views": 5034,
    "pinned": false
   },
   {
@@ -112,7 +112,7 @@
    "category": "채용/모집",
    "dept": "이준석",
    "date": "2026-12-31",
-   "views": 10640,
+   "views": 10700,
    "pinned": false
   },
   {
@@ -134,7 +134,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-30",
-   "views": 5117,
+   "views": 5231,
    "pinned": false
   },
   {
@@ -145,7 +145,7 @@
    "category": "일반",
    "dept": "조용우",
    "date": "2026-12-30",
-   "views": 3082,
+   "views": 3166,
    "pinned": false
   },
   {
@@ -156,7 +156,7 @@
    "category": "채용/모집",
    "dept": "박찬환",
    "date": "2026-12-30",
-   "views": 250270,
+   "views": 250306,
    "pinned": false
   },
   {
@@ -167,7 +167,7 @@
    "category": "일반",
    "dept": "김창연",
    "date": "2026-12-30",
-   "views": 2505,
+   "views": 2529,
    "pinned": false
   },
   {
@@ -178,7 +178,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-30",
-   "views": 2848,
+   "views": 2890,
    "pinned": false
   },
   {
@@ -189,7 +189,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 26104,
+   "views": 26110,
    "pinned": false
   },
   {
@@ -200,7 +200,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 27858,
+   "views": 27888,
    "pinned": false
   },
   {
@@ -211,7 +211,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 34009,
+   "views": 34033,
    "pinned": false
   },
   {
@@ -233,7 +233,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 21799,
+   "views": 21817,
    "pinned": false
   },
   {
@@ -244,7 +244,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 21640,
+   "views": 21646,
    "pinned": false
   },
   {
@@ -255,7 +255,7 @@
    "category": "행사/세미나",
    "dept": "학생성공센터행정실",
    "date": "2026-12-30",
-   "views": 46621,
+   "views": 46627,
    "pinned": false
   },
   {
@@ -266,7 +266,7 @@
    "category": "행사/세미나",
    "dept": "양자정보연구지원센터",
    "date": "2026-12-30",
-   "views": 1219,
+   "views": 1225,
    "pinned": false
   },
   {
@@ -277,7 +277,7 @@
    "category": "채용/모집",
    "dept": "홍다예",
    "date": "2026-12-30",
-   "views": 1709,
+   "views": 1733,
    "pinned": false
   },
   {
@@ -288,7 +288,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-30",
-   "views": 1656,
+   "views": 1668,
    "pinned": false
   },
   {
@@ -299,7 +299,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-30",
-   "views": 7121,
+   "views": 7163,
    "pinned": false
   },
   {
@@ -310,7 +310,7 @@
    "category": "일반",
    "dept": "최민규",
    "date": "2026-12-30",
-   "views": 2952,
+   "views": 2964,
    "pinned": false
   },
   {
@@ -321,7 +321,7 @@
    "category": "채용/모집",
    "dept": "대학혁신과공유센터",
    "date": "2026-12-30",
-   "views": 4053,
+   "views": 4065,
    "pinned": false
   },
   {
@@ -332,7 +332,7 @@
    "category": "채용/모집",
    "dept": "김유리",
    "date": "2026-12-30",
-   "views": 2238,
+   "views": 2274,
    "pinned": false
   },
   {
@@ -343,7 +343,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-30",
-   "views": 3757,
+   "views": 3787,
    "pinned": false
   },
   {
@@ -354,7 +354,7 @@
    "category": "채용/모집",
    "dept": "김도연",
    "date": "2026-12-30",
-   "views": 4516,
+   "views": 4528,
    "pinned": false
   },
   {
@@ -365,7 +365,7 @@
    "category": "행사/세미나",
    "dept": "문종만",
    "date": "2026-12-30",
-   "views": 3377,
+   "views": 3401,
    "pinned": false
   },
   {
@@ -387,7 +387,7 @@
    "category": "채용/모집",
    "dept": "지속가능 ICT 미래인재교육연구단",
    "date": "2026-12-29",
-   "views": 2534,
+   "views": 2540,
    "pinned": false
   },
   {
@@ -398,7 +398,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-29",
-   "views": 4838,
+   "views": 4850,
    "pinned": false
   },
   {
@@ -409,7 +409,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-29",
-   "views": 9548,
+   "views": 9590,
    "pinned": false
   },
   {
@@ -420,7 +420,7 @@
    "category": "장학",
    "dept": "국제교류팀",
    "date": "2026-12-29",
-   "views": 13849,
+   "views": 13885,
    "pinned": false
   },
   {
@@ -431,7 +431,7 @@
    "category": "채용/모집",
    "dept": "이상준",
    "date": "2026-12-29",
-   "views": 2917,
+   "views": 2923,
    "pinned": false
   },
   {
@@ -442,7 +442,7 @@
    "category": "채용/모집",
    "dept": "정승혜",
    "date": "2026-12-29",
-   "views": 2041,
+   "views": 2059,
    "pinned": false
   },
   {
@@ -453,7 +453,7 @@
    "category": "채용/모집",
    "dept": "김도연",
    "date": "2026-12-29",
-   "views": 3941,
+   "views": 3959,
    "pinned": false
   },
   {
@@ -475,7 +475,7 @@
    "category": "채용/모집",
    "dept": "최은혜",
    "date": "2026-12-28",
-   "views": 2810,
+   "views": 2816,
    "pinned": false
   },
   {
@@ -486,7 +486,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-28",
-   "views": 5715,
+   "views": 5739,
    "pinned": false
   },
   {
@@ -497,7 +497,7 @@
    "category": "장학",
    "dept": "학생지원팀",
    "date": "2026-12-28",
-   "views": 6399,
+   "views": 6429,
    "pinned": false
   },
   {
@@ -508,7 +508,7 @@
    "category": "학사",
    "dept": "학부대학",
    "date": "2026-12-28",
-   "views": 14161,
+   "views": 14221,
    "pinned": false
   },
   {
@@ -519,7 +519,7 @@
    "category": "장학",
    "dept": "학생지원팀",
    "date": "2026-12-28",
-   "views": 3350,
+   "views": 3362,
    "pinned": false
   },
   {
@@ -530,7 +530,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-28",
-   "views": 8774,
+   "views": 8798,
    "pinned": false
   },
   {
@@ -541,7 +541,7 @@
    "category": "채용/모집",
    "dept": "인공지능대학원",
    "date": "2026-12-28",
-   "views": 14514,
+   "views": 14538,
    "pinned": false
   },
   {
@@ -563,7 +563,7 @@
    "category": "채용/모집",
    "dept": "김유리",
    "date": "2026-12-28",
-   "views": 18922,
+   "views": 18928,
    "pinned": false
   },
   {
@@ -585,7 +585,7 @@
    "category": "행사/세미나",
    "dept": "안승우",
    "date": "2026-12-25",
-   "views": 5063,
+   "views": 5069,
    "pinned": false
   },
   {
@@ -596,7 +596,7 @@
    "category": "채용/모집",
    "dept": "홍보팀",
    "date": "2026-12-24",
-   "views": 13141,
+   "views": 13147,
    "pinned": false
   },
   {
@@ -607,7 +607,7 @@
    "category": "채용/모집",
    "dept": "박인선",
    "date": "2026-12-24",
-   "views": 6877,
+   "views": 6883,
    "pinned": false
   },
   {
@@ -618,7 +618,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-24",
-   "views": 56032,
+   "views": 56080,
    "pinned": false
   },
   {
@@ -629,7 +629,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-24",
-   "views": 15366,
+   "views": 15396,
    "pinned": false
   },
   {
@@ -640,7 +640,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-24",
-   "views": 12159,
+   "views": 12183,
    "pinned": false
   },
   {
@@ -651,7 +651,7 @@
    "category": "일반",
    "dept": "국제교류팀",
    "date": "2026-12-24",
-   "views": 9845,
+   "views": 9863,
    "pinned": false
   },
   {
@@ -662,7 +662,7 @@
    "category": "일반",
    "dept": "학생지원팀",
    "date": "2026-12-23",
-   "views": 9721,
+   "views": 9745,
    "pinned": false
   },
   {
@@ -673,7 +673,7 @@
    "category": "취업",
    "dept": "김문호",
    "date": "2026-12-23",
-   "views": 13270,
+   "views": 13294,
    "pinned": false
   },
   {
@@ -684,7 +684,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-23",
-   "views": 109008,
+   "views": 109026,
    "pinned": false
   },
   {
@@ -695,7 +695,7 @@
    "category": "채용/모집",
    "dept": "정보통신/소프트웨어/공과대학행정실",
    "date": "2026-12-23",
-   "views": 9146,
+   "views": 9176,
    "pinned": false
   },
   {
@@ -706,7 +706,7 @@
    "category": "채용/모집",
    "dept": "교육과미래연구소",
    "date": "2026-12-23",
-   "views": 28065,
+   "views": 28077,
    "pinned": false
   },
   {
@@ -717,7 +717,7 @@
    "category": "채용/모집",
    "dept": "민효원",
    "date": "2026-12-23",
-   "views": 10405,
+   "views": 10441,
    "pinned": false
   },
   {
@@ -728,7 +728,7 @@
    "category": "채용/모집",
    "dept": "대학혁신과공유센터",
    "date": "2026-12-23",
-   "views": 91880,
+   "views": 91892,
    "pinned": false
   },
   {
@@ -750,7 +750,7 @@
    "category": "채용/모집",
    "dept": "송재갑",
    "date": "2026-12-23",
-   "views": 6588,
+   "views": 6594,
    "pinned": false
   },
   {
@@ -761,7 +761,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-23",
-   "views": 10129,
+   "views": 10153,
    "pinned": false
   },
   {
@@ -772,7 +772,7 @@
    "category": "채용/모집",
    "dept": "이지혜",
    "date": "2026-12-22",
-   "views": 11252,
+   "views": 11258,
    "pinned": false
   },
   {
@@ -794,7 +794,7 @@
    "category": "채용/모집",
    "dept": "총괄지원팀",
    "date": "2026-12-22",
-   "views": 7772,
+   "views": 7778,
    "pinned": false
   },
   {
@@ -805,7 +805,7 @@
    "category": "채용/모집",
    "dept": "학생지원팀",
    "date": "2026-12-22",
-   "views": 8358,
+   "views": 8364,
    "pinned": false
   },
   {
@@ -816,7 +816,7 @@
    "category": "채용/모집",
    "dept": "정상은",
    "date": "2026-12-22",
-   "views": 6880,
+   "views": 6886,
    "pinned": false
   },
   {
@@ -827,7 +827,7 @@
    "category": "행사/세미나",
    "dept": "동아시아학술원",
    "date": "2026-12-22",
-   "views": 6578,
+   "views": 6584,
    "pinned": false
   },
   {
@@ -871,7 +871,7 @@
    "category": "장학",
    "dept": "성현호",
    "date": "2026-12-21",
-   "views": 40398,
+   "views": 40410,
    "pinned": false
   },
   {
@@ -882,7 +882,7 @@
    "category": "일반",
    "dept": "조용우",
    "date": "2026-12-21",
-   "views": 14016,
+   "views": 14028,
    "pinned": false
   },
   {
@@ -904,7 +904,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-21",
-   "views": 13337,
+   "views": 13355,
    "pinned": false
   },
   {
@@ -915,7 +915,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-21",
-   "views": 42588,
+   "views": 42600,
    "pinned": false
   },
   {
@@ -926,7 +926,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-21",
-   "views": 14971,
+   "views": 14989,
    "pinned": false
   },
   {
@@ -937,7 +937,7 @@
    "category": "학사",
    "dept": "교무팀",
    "date": "2026-12-21",
-   "views": 28421,
+   "views": 28427,
    "pinned": false
   },
   {
@@ -959,7 +959,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-21",
-   "views": 7629,
+   "views": 7635,
    "pinned": false
   },
   {
@@ -970,7 +970,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-21",
-   "views": 9450,
+   "views": 9462,
    "pinned": false
   },
   {
@@ -981,7 +981,7 @@
    "category": "채용/모집",
    "dept": "삼성융합의과학원",
    "date": "2026-12-21",
-   "views": 10083,
+   "views": 10089,
    "pinned": false
   },
   {
@@ -992,7 +992,7 @@
    "category": "채용/모집",
    "dept": "이상준",
    "date": "2026-12-19",
-   "views": 70252,
+   "views": 70270,
    "pinned": false
   },
   {
@@ -1003,7 +1003,7 @@
    "category": "채용/모집",
    "dept": "박성철",
    "date": "2026-12-18",
-   "views": 113912,
+   "views": 113924,
    "pinned": false
   },
   {
@@ -1025,7 +1025,7 @@
    "category": "채용/모집",
    "dept": "라호윤",
    "date": "2026-12-18",
-   "views": 15098,
+   "views": 15110,
    "pinned": false
   },
   {
@@ -1036,7 +1036,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-18",
-   "views": 10804,
+   "views": 10810,
    "pinned": false
   },
   {
@@ -1047,7 +1047,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-18",
-   "views": 24369,
+   "views": 24387,
    "pinned": false
   },
   {
@@ -1058,7 +1058,7 @@
    "category": "채용/모집",
    "dept": "조현우",
    "date": "2026-12-18",
-   "views": 18680,
+   "views": 18704,
    "pinned": false
   },
   {
@@ -1069,7 +1069,7 @@
    "category": "채용/모집",
    "dept": "민효원",
    "date": "2026-12-18",
-   "views": 106735,
+   "views": 106753,
    "pinned": false
   },
   {
@@ -1080,7 +1080,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-18",
-   "views": 11057,
+   "views": 11069,
    "pinned": false
   },
   {
@@ -1091,7 +1091,7 @@
    "category": "채용/모집",
    "dept": "김유리",
    "date": "2026-12-18",
-   "views": 13014,
+   "views": 13020,
    "pinned": false
   },
   {
@@ -1102,7 +1102,7 @@
    "category": "채용/모집",
    "dept": "디지털교육혁신원",
    "date": "2026-12-17",
-   "views": 176486,
+   "views": 176504,
    "pinned": false
   },
   {
@@ -1113,7 +1113,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-17",
-   "views": 25779,
+   "views": 25809,
    "pinned": false
   },
   {
@@ -1124,7 +1124,7 @@
    "category": "행사/세미나",
    "dept": "연구기획팀",
    "date": "2026-12-17",
-   "views": 18532,
+   "views": 18556,
    "pinned": false
   },
   {
@@ -1135,7 +1135,7 @@
    "category": "장학",
    "dept": "성균관대학교 장학담당",
    "date": "2026-12-17",
-   "views": 20140,
+   "views": 20152,
    "pinned": false
   },
   {
@@ -1146,7 +1146,7 @@
    "category": "채용/모집",
    "dept": "장예슬",
    "date": "2026-12-17",
-   "views": 24742,
+   "views": 24790,
    "pinned": false
   },
   {
@@ -1157,7 +1157,7 @@
    "category": "취업",
    "dept": "조현영",
    "date": "2026-12-17",
-   "views": 9983,
+   "views": 9989,
    "pinned": false
   },
   {
@@ -1168,7 +1168,7 @@
    "category": "일반",
    "dept": "트랜스미디어연구소",
    "date": "2026-12-17",
-   "views": 96040,
+   "views": 96058,
    "pinned": false
   },
   {
@@ -1179,7 +1179,7 @@
    "category": "장학",
    "dept": "국제교류팀",
    "date": "2026-12-17",
-   "views": 13240,
+   "views": 13252,
    "pinned": false
   },
   {
@@ -1190,7 +1190,7 @@
    "category": "장학",
    "dept": "의료인공지능융합인재양성사업단",
    "date": "2026-12-17",
-   "views": 39306,
+   "views": 39312,
    "pinned": false
   },
   {
@@ -1201,7 +1201,7 @@
    "category": "채용/모집",
    "dept": "트랜스미디어연구소",
    "date": "2026-12-17",
-   "views": 114655,
+   "views": 114673,
    "pinned": false
   },
   {
@@ -1223,7 +1223,7 @@
    "category": "채용/모집",
    "dept": "총괄지원팀",
    "date": "2026-12-17",
-   "views": 14143,
+   "views": 14161,
    "pinned": false
   },
   {
@@ -1267,7 +1267,7 @@
    "category": "채용/모집",
    "dept": "견재현",
    "date": "2026-12-16",
-   "views": 41345,
+   "views": 41351,
    "pinned": false
   },
   {
@@ -1278,7 +1278,7 @@
    "category": "행사/세미나",
    "dept": "학생지원팀",
    "date": "2026-12-16",
-   "views": 44245,
+   "views": 44257,
    "pinned": false
   },
   {
@@ -1344,7 +1344,7 @@
    "category": "학사",
    "dept": "전자전기공학부",
    "date": "2026-12-14",
-   "views": 13042,
+   "views": 13070,
    "pinned": false
   },
   {
@@ -1410,7 +1410,7 @@
    "category": "채용/모집",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 4446,
+   "views": 4450,
    "pinned": false
   },
   {
@@ -1421,7 +1421,7 @@
    "category": "학사",
    "dept": "정보통신대학",
    "date": "2026-11-25",
-   "views": 2275,
+   "views": 2279,
    "pinned": false
   },
   {
@@ -1597,7 +1597,7 @@
    "category": "장학",
    "dept": "전자전기공학부",
    "date": "2026-11-03",
-   "views": 2877,
+   "views": 2881,
    "pinned": false
   },
   {
@@ -1652,7 +1652,7 @@
    "category": "",
    "dept": "전자전기공학부",
    "date": "2026-10-23",
-   "views": 12266,
+   "views": 12270,
    "pinned": true
   },
   {
@@ -1740,7 +1740,7 @@
    "category": "",
    "dept": "미래차부트캠프사업단",
    "date": "2026-10-13",
-   "views": 1390,
+   "views": 1392,
    "pinned": false
   },
   {
@@ -1960,7 +1960,7 @@
    "category": "채용/모집",
    "dept": "ice",
    "date": "2026-08-18",
-   "views": 10450,
+   "views": 10454,
    "pinned": false
   },
   {
