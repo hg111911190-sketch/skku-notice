@@ -1,37 +1,7 @@
 {
- "updated": "2027-01-01 19:32",
+ "updated": "2027-01-02 03:43",
  "source_ok": true,
  "items": [
-  {
-   "id": "373444",
-   "title": "FHFP 2027 메인 포스터 디자인 공모전",
-   "organizer": "fhfp",
-   "url": "https://linkareer.com/activity/373444",
-   "categories": [
-    "디자인/순수미술/공예"
-   ],
-   "targets": [
-    "대상 제한 없음"
-   ],
-   "deadline": "2027-01-01",
-   "close_at": 1798815599999
-  },
-  {
-   "id": "370697",
-   "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
-   "organizer": "우석대학교",
-   "url": "https://linkareer.com/activity/370697",
-   "categories": [
-    "기획/아이디어",
-    "과학/공학"
-   ],
-   "targets": [
-    "대학생",
-    "직장인/일반인"
-   ],
-   "deadline": "2027-01-01",
-   "close_at": 1798815599999
-  },
   {
    "id": "370190",
    "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
@@ -597,6 +567,22 @@
    ],
    "deadline": "2027-01-09",
    "close_at": 1799506799999
+  },
+  {
+   "id": "374975",
+   "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "organizer": "(주)스위그",
+   "url": "https://linkareer.com/activity/374975",
+   "categories": [
+    "기획/아이디어",
+    "과학/공학"
+   ],
+   "targets": [
+    "대학생",
+    "직장인/일반인"
+   ],
+   "deadline": "2027-01-10",
+   "close_at": 1799593199999
   },
   {
    "id": "374090",
@@ -3123,6 +3109,20 @@
    "categories": [
     "디자인/순수미술/공예",
     "캐릭터/만화/게임"
+   ],
+   "targets": [
+    "대상 제한 없음"
+   ],
+   "deadline": "2027-03-28",
+   "close_at": 1806245999999
+  },
+  {
+   "id": "361494",
+   "title": "2027 제주 국제무용콩쿠르 지역 예선전",
+   "organizer": "제주국제무용제 조직위원회",
+   "url": "https://linkareer.com/activity/361494",
+   "categories": [
+    "예체능/패션"
    ],
    "targets": [
     "대상 제한 없음"
