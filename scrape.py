@@ -18,7 +18,9 @@ SOURCES = [
     {"id": "eee", "name": "전자전기공학부", "url": "https://eee.skku.edu/eee/notice.do"},
     {"id": "futurecar", "name": "미래자동차", "url": "https://swb.skku.edu/futurecar/notice.do"},
 ]
-PAGES = 3          # 게시판당 가져올 페이지 수
+PAGES = 3          # 게시판당 최소한 가져올 페이지 수
+KEEP_DAYS = 14     # 이 기간의 글은 모두 담는다 (글이 많은 게시판은 더 많은 페이지를 읽는다)
+MAX_PAGES = 30     # 게시판당 최대 페이지 수
 PAGE_SIZE = 10     # 페이지당 글 수 (학교 공지는 10개 넘게 요청해도 10개만 준다)
 KST = timezone(timedelta(hours=9))
 OUT = Path(__file__).parent / "docs" / "notices.json"
@@ -76,12 +78,17 @@ def parse(page_html, source):
 
 def scrape_source(source):
     seen, items = set(), []
-    for page in range(PAGES):
+    cutoff = (datetime.now(KST) - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    for page in range(MAX_PAGES):
         url = f'{source["url"]}?mode=list&articleLimit={PAGE_SIZE}&article.offset={page * PAGE_SIZE}'
-        for it in parse(fetch(url), source):
-            if it["id"] not in seen:
-                seen.add(it["id"])
-                items.append(it)
+        got = parse(fetch(url), source)
+        new = [it for it in got if it["id"] not in seen]
+        for it in new:
+            seen.add(it["id"])
+            items.append(it)
+        # 최소 페이지를 읽은 뒤, 새 일반 글이 모두 보관 기간보다 오래됐으면 멈춘다 (고정 글은 날짜가 오래돼도 앞에 남는다)
+        if not new or (page + 1 >= PAGES and all(it["date"] < cutoff for it in new if not it["pinned"])):
+            break
         time.sleep(0.5)
     return items
 
