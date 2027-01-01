@@ -110,6 +110,11 @@ def main():
         all_items += items
         sources.append({"id": src["id"], "name": src["name"], "url": src["url"], "ok": ok})
 
+    # 전부 실패하면 (GitHub 서버에서 학교 접속이 막힌 경우 등) PC 에서 올린 데이터를 덮어쓰지 않는다
+    if not any(s["ok"] for s in sources):
+        print("[warn] 모든 게시판 실패: 저장하지 않음", file=sys.stderr)
+        return
+
     all_items.sort(key=lambda x: x["date"], reverse=True)
     data = {
         "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),

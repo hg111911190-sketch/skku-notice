@@ -368,6 +368,26 @@ def publish_summary(items, now):
     log("[warn] 요약을 GitHub 에 올리지 못했습니다 (다음 실행에서 다시 시도)")
 
 
+def publish_notices():
+    """공지 게시판을 이 PC 에서 수집해 올린다 (GitHub 서버에서는 학교 접속이 안 될 때가 있다)."""
+    files = ("docs/notices.json", "docs/notices.js")
+    pulled = git("pull", "-q", "--rebase", "--autostash")
+    if pulled.returncode:
+        log(f"[warn] git pull 실패: {pulled.stderr.strip()[:200]}")
+    r = subprocess.run([sys.executable, str(ROOT / "scrape.py")], cwd=ROOT, capture_output=True, text=True,
+                       encoding="utf-8", env={**os.environ, "PYTHONIOENCODING": "utf-8"}, creationflags=NO_WINDOW)
+    log("공지 수집: " + " · ".join((r.stdout + r.stderr).strip().splitlines())[-300:])
+    if r.returncode or git("diff", "--quiet", "--", *files).returncode == 0:
+        return
+    git("commit", "-q", "-m", f"공지 갱신 (PC) {datetime.now():%Y-%m-%d %H:%M}", "--", *files)
+    for _ in range(2):
+        if git("push", "-q").returncode == 0:
+            return
+        if git("pull", "-q", "--rebase", "--autostash", "-X", "theirs").returncode:  # 겹치면 방금 수집한 것을 쓴다
+            git("rebase", "--abort")
+    log("[warn] 공지를 GitHub 에 올리지 못했습니다 (다음 실행에서 다시 시도)")
+
+
 def mail_env():
     """keyring 의 메일 설정을 jobs.send 가 읽는 환경변수로 옮긴다. 설정이 없으면 False."""
     import keyring
@@ -402,6 +422,11 @@ def run(dry=False):
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     for k in ("details", "notified", "reminded", "first_seen"):
         cache.setdefault(k, {})
+    if not dry:  # 현장실습 로그인이 실패해도 공지는 갱신되게 먼저 한다
+        try:
+            publish_notices()
+        except Exception as e:
+            log(f"[warn] 공지 수집 실패: {e}")
     userid, password, new = credentials(ask_save=False)
     if new:
         log("저장된 아이디·비밀번호가 없습니다. `python tollgate_local.py probe` 로 한 번 로그인해 저장하세요.")
